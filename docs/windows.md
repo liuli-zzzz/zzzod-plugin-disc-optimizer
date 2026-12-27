@@ -8,4 +8,4 @@
 
 解压目录中也有同版 Python 启动脚本，可选用 Python 3.10 或更高版本运行。程序只监听本机。请勿直接打开 site/index.html。
 
-[项目主页与源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer) · [来源与许可](NOTICE.md)
+[项目主页与源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer) · [来源与许可](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/blob/v0.10.3-beta.1/disc_optimizer/NOTICE.md)
