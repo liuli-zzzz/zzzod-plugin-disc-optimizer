@@ -1,0 +1,3356 @@
+{
+  "last_updated": "2026-12-03",
+  "version": "3.5.0+20904810",
+  "character": {
+    "1011": {
+      "code": "Anby",
+      "rank": 3,
+      "type": 2,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 1,
+      "icon": "IconRole01",
+      "potential": [],
+      "EN": "Anby",
+      "KO": "엔비",
+      "CHS": "安比",
+      "JA": "アンビー"
+    },
+    "1021": {
+      "code": "Nekomata",
+      "rank": 4,
+      "type": 1,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 1,
+      "icon": "IconRole11",
+      "potential": [
+        102100,
+        102101,
+        102102,
+        102103,
+        102104,
+        102105
+      ],
+      "EN": "Nekomata",
+      "KO": "네코마타",
+      "CHS": "猫又",
+      "JA": "猫又"
+    },
+    "1031": {
+      "code": "Nicole",
+      "rank": 3,
+      "type": 4,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 1,
+      "icon": "IconRole12",
+      "potential": [],
+      "EN": "Nicole",
+      "KO": "니콜",
+      "CHS": "妮可",
+      "JA": "ニコ"
+    },
+    "1041": {
+      "code": "Soldier 11",
+      "rank": 4,
+      "type": 1,
+      "element": 201,
+      "hit": 101,
+      "elements": [
+        201
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 5,
+      "icon": "IconRole05",
+      "potential": [
+        104100,
+        104101,
+        104102,
+        104103,
+        104104,
+        104105
+      ],
+      "EN": "Soldier 11",
+      "KO": "「11호」",
+      "CHS": "「11号」",
+      "JA": "「11号」"
+    },
+    "1051": {
+      "code": "Yidhari",
+      "rank": 4,
+      "type": 6,
+      "element": 202,
+      "hit": 102,
+      "elements": [
+        202
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 11,
+      "icon": "IconRole52",
+      "potential": [],
+      "EN": "Yidhari",
+      "KO": "이드하리",
+      "CHS": "伊德海莉",
+      "JA": "イドリー"
+    },
+    "1061": {
+      "code": "Corin",
+      "rank": 3,
+      "type": 1,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 2,
+      "icon": "IconRole09",
+      "potential": [],
+      "EN": "Corin",
+      "KO": "코린",
+      "CHS": "可琳",
+      "JA": "カリン"
+    },
+    "1071": {
+      "code": "Caesar",
+      "rank": 4,
+      "type": 5,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101,
+        102
+      ],
+      "camp": 4,
+      "icon": "IconRole25",
+      "potential": [],
+      "EN": "Caesar",
+      "KO": "카이사르",
+      "CHS": "凯撒",
+      "JA": "シーザー"
+    },
+    "1081": {
+      "code": "Billy",
+      "rank": 3,
+      "type": 1,
+      "element": 200,
+      "hit": 103,
+      "elements": [
+        200
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 1,
+      "icon": "IconRole10",
+      "potential": [],
+      "EN": "Billy",
+      "KO": "빌리",
+      "CHS": "比利",
+      "JA": "ビリー"
+    },
+    "1091": {
+      "code": "Miyabi",
+      "rank": 4,
+      "type": 3,
+      "element": 202,
+      "hit": 101,
+      "elements": [
+        202
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 6,
+      "icon": "IconRole13",
+      "potential": [],
+      "EN": "Miyabi",
+      "spelement": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconFrost.png",
+      "KO": "미야비",
+      "CHS": "雅",
+      "JA": "星見雅"
+    },
+    "1101": {
+      "code": "Koleda",
+      "rank": 4,
+      "type": 2,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 3,
+      "icon": "IconRole14",
+      "potential": [
+        110100,
+        110101,
+        110102,
+        110103,
+        110104,
+        110105
+      ],
+      "EN": "Koleda",
+      "KO": "콜레다",
+      "CHS": "珂蕾妲",
+      "JA": "クレタ"
+    },
+    "1111": {
+      "code": "Anton",
+      "rank": 3,
+      "type": 1,
+      "element": 203,
+      "hit": 103,
+      "elements": [
+        203
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 3,
+      "icon": "IconRole15",
+      "potential": [],
+      "EN": "Anton",
+      "KO": "앤톤",
+      "CHS": "安东",
+      "JA": "アンドー"
+    },
+    "1121": {
+      "code": "Ben",
+      "rank": 3,
+      "type": 5,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 3,
+      "icon": "IconRole16",
+      "potential": [],
+      "EN": "Ben",
+      "KO": "벤",
+      "CHS": "本",
+      "JA": "ベン"
+    },
+    "1131": {
+      "code": "Soukaku",
+      "rank": 3,
+      "type": 4,
+      "element": 202,
+      "hit": 101,
+      "elements": [
+        202
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 6,
+      "icon": "IconRole17",
+      "potential": [],
+      "EN": "Soukaku",
+      "KO": "소우카쿠",
+      "CHS": "苍角",
+      "JA": "蒼角"
+    },
+    "1141": {
+      "code": "Lycaon",
+      "rank": 4,
+      "type": 2,
+      "element": 202,
+      "hit": 102,
+      "elements": [
+        202
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 2,
+      "icon": "IconRole18",
+      "potential": [
+        114100,
+        114101,
+        114102,
+        114103,
+        114104,
+        114105
+      ],
+      "EN": "Lycaon",
+      "KO": "리카온",
+      "CHS": "莱卡恩",
+      "JA": "ライカン"
+    },
+    "1151": {
+      "code": "Lucy",
+      "rank": 3,
+      "type": 4,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 4,
+      "icon": "IconRole27",
+      "potential": [],
+      "EN": "Lucy",
+      "KO": "루시",
+      "CHS": "露西",
+      "JA": "ルーシー"
+    },
+    "1161": {
+      "code": "Lighter",
+      "rank": 4,
+      "type": 2,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 4,
+      "icon": "IconRole26",
+      "potential": [],
+      "EN": "Lighter",
+      "KO": "라이터",
+      "CHS": "莱特",
+      "JA": "ライト"
+    },
+    "1171": {
+      "code": "Burnice",
+      "rank": 4,
+      "type": 3,
+      "element": 201,
+      "hit": 103,
+      "elements": [
+        201
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 4,
+      "icon": "IconRole32",
+      "potential": [
+        117100,
+        117101,
+        117102,
+        117103,
+        117104,
+        117105
+      ],
+      "EN": "Burnice",
+      "KO": "버니스",
+      "CHS": "柏妮思",
+      "JA": "バーニス"
+    },
+    "1181": {
+      "code": "Grace",
+      "rank": 4,
+      "type": 3,
+      "element": 203,
+      "hit": 103,
+      "elements": [
+        203
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 3,
+      "icon": "IconRole20",
+      "potential": [
+        118100,
+        118101,
+        118102,
+        118103,
+        118104,
+        118105
+      ],
+      "EN": "Grace",
+      "KO": "그레이스",
+      "CHS": "格莉丝",
+      "JA": "グレース"
+    },
+    "1191": {
+      "code": "Ellen",
+      "rank": 4,
+      "type": 1,
+      "element": 202,
+      "hit": 101,
+      "elements": [
+        202
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 2,
+      "icon": "IconRole21",
+      "potential": [
+        119100,
+        119101,
+        119102,
+        119103,
+        119104,
+        119105
+      ],
+      "EN": "Ellen",
+      "KO": "엘렌",
+      "CHS": "艾莲",
+      "JA": "エレン"
+    },
+    "1201": {
+      "code": "Harumasa",
+      "rank": 4,
+      "type": 1,
+      "element": 203,
+      "hit": 103,
+      "elements": [
+        203
+      ],
+      "hits": [
+        103,
+        101
+      ],
+      "camp": 6,
+      "icon": "IconRole35",
+      "potential": [
+        120100,
+        120101,
+        120102,
+        120103,
+        120104,
+        120105
+      ],
+      "EN": "Harumasa",
+      "KO": "하루마사",
+      "CHS": "悠真",
+      "JA": "浅羽悠真"
+    },
+    "1211": {
+      "code": "Rina",
+      "rank": 4,
+      "type": 4,
+      "element": 203,
+      "hit": 102,
+      "elements": [
+        203
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 2,
+      "icon": "IconRole22",
+      "potential": [
+        121100,
+        121101,
+        121102,
+        121103,
+        121104,
+        121105
+      ],
+      "EN": "Rina",
+      "KO": "리나",
+      "CHS": "丽娜",
+      "JA": "リナ"
+    },
+    "1221": {
+      "code": "Yanagi",
+      "rank": 4,
+      "type": 3,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 6,
+      "icon": "IconRole31",
+      "potential": [],
+      "EN": "Yanagi",
+      "KO": "야나기",
+      "CHS": "柳",
+      "JA": "月城柳"
+    },
+    "1241": {
+      "code": "Zhu Yuan",
+      "rank": 4,
+      "type": 1,
+      "element": 205,
+      "hit": 103,
+      "elements": [
+        205
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 7,
+      "icon": "IconRole23",
+      "potential": [],
+      "EN": "Zhu Yuan",
+      "KO": "주연",
+      "CHS": "朱鸢",
+      "JA": "朱鳶"
+    },
+    "1251": {
+      "code": "QingYi",
+      "rank": 4,
+      "type": 2,
+      "element": 203,
+      "hit": 102,
+      "elements": [
+        203
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 7,
+      "icon": "IconRole29",
+      "potential": [],
+      "EN": "Qingyi",
+      "KO": "청의",
+      "CHS": "青衣",
+      "JA": "青衣"
+    },
+    "1261": {
+      "code": "Jane",
+      "rank": 4,
+      "type": 3,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 7,
+      "icon": "IconRole24",
+      "potential": [
+        126100,
+        126101,
+        126102,
+        126103,
+        126104,
+        126105
+      ],
+      "EN": "Jane",
+      "KO": "제인",
+      "CHS": "简",
+      "JA": "ジェーン"
+    },
+    "1271": {
+      "code": "Seth",
+      "rank": 3,
+      "type": 5,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 7,
+      "icon": "IconRole30",
+      "potential": [],
+      "EN": "Seth",
+      "KO": "세스",
+      "CHS": "赛斯",
+      "JA": "セス"
+    },
+    "1281": {
+      "code": "Piper",
+      "rank": 3,
+      "type": 3,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 4,
+      "icon": "IconRole28",
+      "potential": [],
+      "EN": "Piper",
+      "KO": "파이퍼",
+      "CHS": "派派",
+      "JA": "パイパー"
+    },
+    "1291": {
+      "code": "Hugo",
+      "rank": 4,
+      "type": 1,
+      "element": 202,
+      "hit": 101,
+      "elements": [
+        202
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 9,
+      "icon": "IconRole42",
+      "potential": [],
+      "EN": "Hugo",
+      "KO": "휴고",
+      "CHS": "雨果",
+      "JA": "ヒューゴ"
+    },
+    "1301": {
+      "code": "Orphie & Magus",
+      "rank": 4,
+      "type": 1,
+      "element": 201,
+      "hit": 103,
+      "elements": [
+        201
+      ],
+      "hits": [
+        103,
+        101
+      ],
+      "camp": 5,
+      "icon": "IconRole49",
+      "potential": [],
+      "EN": "Orphie & Magus",
+      "KO": "오피&「도깨비불」",
+      "CHS": "奥菲丝&「鬼火」",
+      "JA": "オルペウス&「鬼火」"
+    },
+    "1311": {
+      "code": "Astra",
+      "rank": 4,
+      "type": 4,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 8,
+      "icon": "IconRole36",
+      "potential": [],
+      "EN": "Astra Yao",
+      "KO": "아스트라",
+      "CHS": "耀嘉音",
+      "JA": "アストラ"
+    },
+    "1321": {
+      "code": "Evelyn",
+      "rank": 4,
+      "type": 1,
+      "element": 201,
+      "hit": 101,
+      "elements": [
+        201
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 8,
+      "icon": "IconRole37",
+      "potential": [],
+      "EN": "Evelyn",
+      "KO": "이블린",
+      "CHS": "伊芙琳",
+      "JA": "イヴリン"
+    },
+    "1331": {
+      "code": "Vivian",
+      "rank": 4,
+      "type": 3,
+      "element": 205,
+      "hit": 101,
+      "elements": [
+        205
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 9,
+      "icon": "IconRole41",
+      "potential": [
+        133100,
+        133101,
+        133102,
+        133103,
+        133104,
+        133105
+      ],
+      "EN": "Vivian",
+      "KO": "비비안",
+      "CHS": "薇薇安",
+      "JA": "ビビアン"
+    },
+    "1341": {
+      "code": "Zhao",
+      "rank": 4,
+      "type": 5,
+      "element": 202,
+      "hit": 101,
+      "elements": [
+        202
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 12,
+      "icon": "IconRole56",
+      "potential": [],
+      "EN": "Zhao",
+      "KO": "자오",
+      "CHS": "照",
+      "JA": "照"
+    },
+    "1351": {
+      "code": "Pulchra",
+      "rank": 3,
+      "type": 2,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 4,
+      "icon": "IconRole38",
+      "potential": [],
+      "EN": "Pulchra",
+      "KO": "펄크라",
+      "CHS": "波可娜",
+      "JA": "プルクラ"
+    },
+    "1361": {
+      "code": "Trigger",
+      "rank": 4,
+      "type": 2,
+      "element": 203,
+      "hit": 103,
+      "elements": [
+        203
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 5,
+      "icon": "IconRole39",
+      "potential": [],
+      "EN": "Trigger",
+      "KO": "「트리거」",
+      "CHS": "「扳机」",
+      "JA": "「トリガー」"
+    },
+    "1371": {
+      "code": "YiXuan",
+      "rank": 4,
+      "type": 6,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 10,
+      "icon": "IconRole44",
+      "potential": [],
+      "EN": "Yixuan",
+      "spelement": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconAuricInk.png",
+      "KO": "의현",
+      "CHS": "仪玄",
+      "JA": "儀玄"
+    },
+    "1381": {
+      "code": "Soldier 0 - Anby",
+      "rank": 4,
+      "type": 1,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 5,
+      "icon": "IconRole40",
+      "potential": [
+        138100,
+        138101,
+        138102,
+        138103,
+        138104,
+        138105
+      ],
+      "EN": "Soldier 0 - Anby",
+      "KO": "0호·엔비",
+      "CHS": "零号·安比",
+      "JA": "0号・アンビー"
+    },
+    "1391": {
+      "code": "Ju Fufu",
+      "rank": 4,
+      "type": 2,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 10,
+      "icon": "IconRole43",
+      "potential": [
+        139100,
+        139101,
+        139102,
+        139103,
+        139104,
+        139105
+      ],
+      "EN": "Ju Fufu",
+      "KO": "귤복복",
+      "CHS": "橘福福",
+      "JA": "橘福福"
+    },
+    "1401": {
+      "code": "Alice",
+      "rank": 4,
+      "type": 3,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 11,
+      "icon": "IconRole46",
+      "potential": [],
+      "EN": "Alice",
+      "KO": "앨리스",
+      "CHS": "爱丽丝",
+      "JA": "アリス"
+    },
+    "1411": {
+      "code": "Yuzuha",
+      "rank": 4,
+      "type": 4,
+      "element": 200,
+      "hit": 102,
+      "elements": [
+        200
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 11,
+      "icon": "IconRole47",
+      "potential": [],
+      "EN": "Yuzuha",
+      "KO": "유즈하",
+      "CHS": "柚叶",
+      "JA": "浮波柚葉"
+    },
+    "1421": {
+      "code": "Yinhu",
+      "rank": 3,
+      "type": 5,
+      "element": 200,
+      "hit": 102,
+      "elements": [
+        200
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 10,
+      "icon": "IconRole45",
+      "potential": [],
+      "EN": "Pan Yinhu",
+      "KO": "반인호",
+      "CHS": "潘引壶",
+      "JA": "潘引壺"
+    },
+    "1431": {
+      "code": "Ye Shunguang",
+      "rank": 4,
+      "type": 1,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 10,
+      "icon": "IconRole55",
+      "potential": [],
+      "EN": "Ye Shunguang",
+      "spelement": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconHonedEdge.png",
+      "KO": "엽빛나",
+      "CHS": "叶瞬光",
+      "JA": "葉瞬光"
+    },
+    "1441": {
+      "code": "Manato",
+      "rank": 3,
+      "type": 6,
+      "element": 201,
+      "hit": 101,
+      "elements": [
+        201
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 11,
+      "icon": "IconRole51",
+      "potential": [],
+      "EN": "Manato",
+      "KO": "마나토",
+      "CHS": "真斗",
+      "JA": "狛野真斗"
+    },
+    "1451": {
+      "code": "Lucia",
+      "rank": 4,
+      "type": 4,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 11,
+      "icon": "IconRole50",
+      "potential": [],
+      "EN": "Lucia",
+      "KO": "루시아",
+      "CHS": "卢西娅",
+      "JA": "リュシア"
+    },
+    "1461": {
+      "code": "Seed",
+      "rank": 4,
+      "type": 1,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101,
+        102
+      ],
+      "camp": 5,
+      "icon": "IconRole48",
+      "potential": [],
+      "EN": "Seed",
+      "KO": "「시드」",
+      "CHS": "「席德」",
+      "JA": "「シード」"
+    },
+    "1471": {
+      "code": "Banyue",
+      "rank": 4,
+      "type": 6,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 12,
+      "icon": "IconRole53",
+      "potential": [],
+      "EN": "Banyue",
+      "KO": "반악",
+      "CHS": "般岳",
+      "JA": "盤岳"
+    },
+    "1481": {
+      "code": "Dialyn",
+      "rank": 4,
+      "type": 2,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 12,
+      "icon": "IconRole54",
+      "potential": [],
+      "EN": "Dialyn",
+      "KO": "다이아린",
+      "CHS": "琉音",
+      "JA": "ダイアリン"
+    },
+    "1491": {
+      "code": "Sunna",
+      "rank": 4,
+      "type": 4,
+      "element": 200,
+      "hit": 102,
+      "elements": [
+        200
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 13,
+      "icon": "IconRole58",
+      "potential": [],
+      "EN": "Sunna",
+      "KO": "수나",
+      "CHS": "千夏",
+      "JA": "千夏"
+    },
+    "1501": {
+      "code": "Aria",
+      "rank": 4,
+      "type": 3,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 13,
+      "icon": "IconRole57",
+      "potential": [],
+      "EN": "Aria",
+      "KO": "아리아",
+      "CHS": "爱芮",
+      "JA": "アリア"
+    },
+    "1511": {
+      "code": "NangongYu",
+      "rank": 4,
+      "type": 2,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 13,
+      "icon": "IconRole59",
+      "potential": [],
+      "EN": "Nangong Yu",
+      "KO": "남궁우",
+      "CHS": "南宫羽",
+      "JA": "南宮羽"
+    },
+    "1521": {
+      "code": "Cissia",
+      "rank": 4,
+      "type": 1,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 7,
+      "icon": "IconRole60",
+      "potential": [],
+      "EN": "Cissia",
+      "KO": "시시아",
+      "CHS": "希希芙",
+      "JA": "シーシィア"
+    },
+    "1531": {
+      "code": "Starlight - Billy",
+      "rank": 4,
+      "type": 6,
+      "element": 200,
+      "hit": 101,
+      "elements": [
+        200
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 1,
+      "icon": "IconRole62",
+      "potential": [],
+      "EN": "Starlight - Billy",
+      "KO": "스타라이트·빌리",
+      "CHS": "星徽·比利",
+      "JA": "スターライト･ビリー"
+    },
+    "1541": {
+      "code": "Promeia",
+      "rank": 4,
+      "type": 3,
+      "element": 202,
+      "hit": 101,
+      "elements": [
+        202
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 12,
+      "icon": "IconRole61",
+      "potential": [],
+      "EN": "Promeia",
+      "KO": "프로미아",
+      "CHS": "普罗米娅",
+      "JA": "プロメイア"
+    },
+    "1551": {
+      "code": "Pyrois",
+      "rank": 4,
+      "type": 1,
+      "element": 205,
+      "hit": 101,
+      "elements": [
+        205
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 15,
+      "icon": "IconRole63",
+      "potential": [],
+      "EN": "Pyrois",
+      "KO": "피로이스",
+      "CHS": "佩洛伊斯",
+      "JA": "ピュロイス"
+    },
+    "1561": {
+      "code": "Velina",
+      "rank": 4,
+      "type": 3,
+      "element": 204,
+      "hit": 101,
+      "elements": [
+        204
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 16,
+      "icon": "IconRole64",
+      "potential": [],
+      "EN": "Velina",
+      "KO": "벨리나",
+      "CHS": "维琳娜",
+      "JA": "ヴェリナ"
+    },
+    "1571": {
+      "code": "Norma",
+      "rank": 4,
+      "type": 2,
+      "element": 201,
+      "hit": 102,
+      "elements": [
+        201
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 16,
+      "icon": "IconRole65",
+      "potential": [],
+      "EN": "Norma",
+      "KO": "노르마",
+      "CHS": "诺姆",
+      "JA": "ノルムー"
+    },
+    "1581": {
+      "code": "Remielle",
+      "rank": 4,
+      "type": 3,
+      "element": 300,
+      "hit": 101,
+      "elements": [
+        300
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 17,
+      "icon": "IconRole67",
+      "potential": [],
+      "EN": "Remielle",
+      "KO": "레미엘",
+      "CHS": "蕾米埃尔",
+      "JA": "レミエール"
+    },
+    "1591": {
+      "code": "Sigrid",
+      "rank": 4,
+      "type": 1,
+      "element": 202,
+      "hit": 103,
+      "elements": [
+        202
+      ],
+      "hits": [
+        103
+      ],
+      "camp": 16,
+      "icon": "IconRole66",
+      "potential": [],
+      "EN": "Sigrid",
+      "KO": "시그리드",
+      "CHS": "希格莉德",
+      "JA": "シグリッド"
+    },
+    "1601": {
+      "code": "Sunbringer",
+      "rank": 4,
+      "type": 7,
+      "element": 201,
+      "hit": 101,
+      "elements": [
+        201
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 16,
+      "icon": "IconRole1601",
+      "potential": [],
+      "EN": "Sunbringer",
+      "spelement": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconGenesisFlare.png",
+      "KO": "태양을 가져온 자",
+      "CHS": "挽昼",
+      "JA": "サンブリンガー"
+    },
+    "1611": {
+      "code": "Claret",
+      "rank": 4,
+      "type": 7,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101,
+        102
+      ],
+      "camp": 16,
+      "icon": "IconRole1611",
+      "potential": [],
+      "EN": "Claret",
+      "KO": "클라렛",
+      "CHS": "克拉蕾",
+      "JA": "クラレッタ"
+    },
+    "1621": {
+      "code": "Roxy",
+      "rank": 4,
+      "type": 2,
+      "element": 204,
+      "hit": 102,
+      "elements": [
+        204
+      ],
+      "hits": [
+        102
+      ],
+      "camp": 16,
+      "icon": "IconRole68",
+      "potential": [],
+      "EN": "Roxy",
+      "KO": "록시",
+      "CHS": "洛克茜",
+      "JA": "ロクシー"
+    },
+    "1631": {
+      "code": "Severian",
+      "rank": 4,
+      "type": 1,
+      "element": 204,
+      "hit": 101,
+      "elements": [
+        204
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 7,
+      "icon": "IconRole1631",
+      "potential": [],
+      "EN": "Severian",
+      "KO": "세베리안",
+      "CHS": "赛维里安",
+      "JA": "セヴェリアン"
+    },
+    "1641": {
+      "code": "Phoenix",
+      "rank": 4,
+      "type": 3,
+      "element": 201,
+      "hit": 101,
+      "elements": [
+        201
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 12,
+      "icon": "IconRole1641",
+      "potential": [],
+      "EN": "Phoenix",
+      "KO": "피닉스",
+      "CHS": "菲欧妮",
+      "JA": "フィオニー"
+    },
+    "1651": {
+      "code": "Kafka",
+      "rank": 4,
+      "type": 3,
+      "element": 203,
+      "hit": 101,
+      "elements": [
+        203
+      ],
+      "hits": [
+        101
+      ],
+      "camp": 18,
+      "icon": "IconRole1651",
+      "potential": [],
+      "EN": "Kafka",
+      "KO": "카프카",
+      "CHS": "卡芙卡",
+      "JA": "カフカ"
+    },
+    "1661": {
+      "code": "Robin",
+      "rank": 4,
+      "type": 5,
+      "element": 205,
+      "hit": 102,
+      "elements": [
+        205
+      ],
+      "hits": [
+        102,
+        103
+      ],
+      "camp": 18,
+      "icon": "IconRole1661",
+      "potential": [],
+      "EN": "Robin",
+      "KO": "로빈",
+      "CHS": "知更鸟",
+      "JA": "ロビン"
+    },
+    "1671": {
+      "code": "Avatar_Female_Size03_Secilia_En",
+      "rank": 4,
+      "type": 4,
+      "element": 204,
+      "hit": 101,
+      "elements": [
+        204
+      ],
+      "hits": [
+        101,
+        103
+      ],
+      "camp": 13,
+      "icon": "IconRole1671",
+      "potential": [],
+      "EN": "Avatar_Female_Size03_Secilia",
+      "KO": "Avatar_Female_Size03_Secilia",
+      "CHS": "(Test1)塞西莉亚",
+      "JA": "Avatar_Female_Size03_Secilia"
+    }
+  },
+  "weapon": {
+    "12001": {
+      "icon": "Weapon_B_Common_01",
+      "rank": 2,
+      "type": 1,
+      "EN": "[Lunar] Pleniluna",
+      "atk": 475,
+      "sub": "ATK",
+      "KO": "「루나」-보름달",
+      "CHS": "「月相」-望",
+      "JA": "「月相」-望"
+    },
+    "12002": {
+      "icon": "Weapon_B_Common_02",
+      "rank": 2,
+      "type": 1,
+      "EN": "[Lunar] Decrescent",
+      "atk": 475,
+      "sub": "ATK",
+      "KO": "「루나」-그믐달",
+      "CHS": "「月相」-晦",
+      "JA": "「月相」-晦"
+    },
+    "12003": {
+      "icon": "Weapon_B_Common_03",
+      "rank": 2,
+      "type": 1,
+      "EN": "[Lunar] Noviluna",
+      "atk": 475,
+      "sub": "CRIT Rate",
+      "KO": "「루나」-초승달",
+      "CHS": "「月相」-朔",
+      "JA": "「月相」-朔"
+    },
+    "12004": {
+      "icon": "Weapon_B_Common_04",
+      "rank": 2,
+      "type": 4,
+      "EN": "[Reverb] Mark I",
+      "atk": 475,
+      "sub": "ATK",
+      "KO": "「잔향」-Ⅰ형",
+      "CHS": "「残响」-Ⅰ型",
+      "JA": "「残響」-Ⅰ型"
+    },
+    "12005": {
+      "icon": "Weapon_B_Common_05",
+      "rank": 2,
+      "type": 4,
+      "EN": "[Reverb] Mark II",
+      "atk": 475,
+      "sub": "Energy Regen",
+      "KO": "「잔향」-Ⅱ형",
+      "CHS": "「残响」-Ⅱ型",
+      "JA": "「残響」-Ⅱ型"
+    },
+    "12006": {
+      "icon": "Weapon_B_Common_06",
+      "rank": 2,
+      "type": 4,
+      "EN": "[Reverb] Mark III",
+      "atk": 475,
+      "sub": "HP",
+      "KO": "「잔향」-Ⅲ형",
+      "CHS": "「残响」-Ⅲ型",
+      "JA": "「残響」-Ⅲ型"
+    },
+    "12007": {
+      "icon": "Weapon_B_Common_07",
+      "rank": 2,
+      "type": 2,
+      "EN": "[Vortex] Revolver",
+      "atk": 475,
+      "sub": "ATK",
+      "KO": "「급류」-총",
+      "CHS": "「湍流」-铳型",
+      "JA": "「激流」-銃型"
+    },
+    "12008": {
+      "icon": "Weapon_B_Common_08",
+      "rank": 2,
+      "type": 2,
+      "EN": "[Vortex] Arrow",
+      "atk": 475,
+      "sub": "Impact",
+      "KO": "「급류」-화살",
+      "CHS": "「湍流」-矢型",
+      "JA": "「激流」-矢型"
+    },
+    "12009": {
+      "icon": "Weapon_B_Common_09",
+      "rank": 2,
+      "type": 2,
+      "EN": "[Vortex] Hatchet",
+      "atk": 475,
+      "sub": "Energy Regen",
+      "KO": "「급류」-도끼",
+      "CHS": "「湍流」-斧型",
+      "JA": "「激流」-斧型"
+    },
+    "12010": {
+      "icon": "Weapon_B_Common_10",
+      "rank": 2,
+      "type": 3,
+      "EN": "[Magnetic Storm] Alpha",
+      "atk": 475,
+      "sub": "ATK",
+      "KO": "「자기 폭풍」-알파",
+      "CHS": "「电磁暴」-壹式",
+      "JA": "「磁気嵐」-壱式"
+    },
+    "12011": {
+      "icon": "Weapon_B_Common_11",
+      "rank": 2,
+      "type": 3,
+      "EN": "[Magnetic Storm] Bravo",
+      "atk": 475,
+      "sub": "Anomaly Proficiency",
+      "KO": "「자기 폭풍」-브라보",
+      "CHS": "「电磁暴」-贰式",
+      "JA": "「磁気嵐」-弐式"
+    },
+    "12012": {
+      "icon": "Weapon_B_Common_12",
+      "rank": 2,
+      "type": 3,
+      "EN": "[Magnetic Storm] Charlie",
+      "atk": 475,
+      "sub": "PEN Ratio",
+      "KO": "「자기 폭풍」-찰리",
+      "CHS": "「电磁暴」-叁式",
+      "JA": "「磁気嵐」-参式"
+    },
+    "12013": {
+      "icon": "Weapon_B_Common_13",
+      "rank": 2,
+      "type": 5,
+      "EN": "[Identity] Base",
+      "atk": 475,
+      "sub": "DEF",
+      "KO": "「아이덴티티」-베이스",
+      "CHS": "「恒等式」-本格",
+      "JA": "「恒等式」-本格"
+    },
+    "12014": {
+      "icon": "Weapon_B_Common_14",
+      "rank": 2,
+      "type": 5,
+      "EN": "[Identity] Inflection",
+      "atk": 475,
+      "sub": "DEF",
+      "KO": "「아이덴티티」-인플렉션",
+      "CHS": "「恒等式」-变格",
+      "JA": "「恒等式」-変格"
+    },
+    "12015": {
+      "icon": "Weapon_B_Common_15",
+      "rank": 2,
+      "type": 6,
+      "EN": "[Cinder] Cobalt",
+      "atk": 475,
+      "sub": "HP",
+      "KO": "「잿더미」-코발트블루",
+      "CHS": "「灰烬」-钴蓝",
+      "JA": "「灰燼」-蒼藍"
+    },
+    "12016": {
+      "icon": "Weapon_B_Common_16",
+      "rank": 2,
+      "type": 7,
+      "EN": "[Lunar] Semiluna",
+      "atk": 282,
+      "sub": "DEF",
+      "KO": "「루나」-반달",
+      "CHS": "「月相」-弦",
+      "JA": "「月相」-弦"
+    },
+    "13001": {
+      "icon": "Weapon_A_Common_01",
+      "rank": 3,
+      "type": 1,
+      "EN": "Street Superstar",
+      "atk": 594,
+      "sub": "ATK",
+      "KO": "거리의 슈퍼스타",
+      "CHS": "街头巨星",
+      "JA": "ストリートスター"
+    },
+    "13002": {
+      "icon": "Weapon_A_Common_02",
+      "rank": 3,
+      "type": 4,
+      "EN": "Slice of Time",
+      "atk": 594,
+      "sub": "PEN Ratio",
+      "KO": "시간의 파편",
+      "CHS": "时光切片",
+      "JA": "歳月の薄片"
+    },
+    "13003": {
+      "icon": "Weapon_A_Common_03",
+      "rank": 3,
+      "type": 3,
+      "EN": "Rainforest Gourmet",
+      "atk": 594,
+      "sub": "Anomaly Proficiency",
+      "KO": "우림의 식객",
+      "CHS": "雨林饕客",
+      "JA": "密林の食いしん坊"
+    },
+    "13004": {
+      "icon": "Weapon_A_Common_04",
+      "rank": 3,
+      "type": 1,
+      "EN": "Starlight Engine",
+      "atk": 594,
+      "sub": "ATK",
+      "KO": "별빛 엔진",
+      "CHS": "星徽引擎",
+      "JA": "スターライトエンジン"
+    },
+    "13005": {
+      "icon": "Weapon_A_Common_05",
+      "rank": 3,
+      "type": 2,
+      "EN": "Steam Oven",
+      "atk": 594,
+      "sub": "Energy Regen",
+      "KO": "스팀오븐",
+      "CHS": "人为刀俎",
+      "JA": "まな板の鯉"
+    },
+    "13006": {
+      "icon": "Weapon_A_Common_06",
+      "rank": 3,
+      "type": 2,
+      "EN": "Precious Fossilized Core",
+      "atk": 594,
+      "sub": "Impact",
+      "KO": "귀중한 화석 코어",
+      "CHS": "贵重骨核",
+      "JA": "貴重な石化コア"
+    },
+    "13007": {
+      "icon": "Weapon_A_Common_07",
+      "rank": 3,
+      "type": 5,
+      "EN": "Original Transmorpher",
+      "atk": 594,
+      "sub": "HP",
+      "KO": "오리지널 변신 아이템",
+      "CHS": "正版变身器",
+      "JA": "正規版変身装置"
+    },
+    "13008": {
+      "icon": "Weapon_A_Common_08",
+      "rank": 3,
+      "type": 3,
+      "EN": "Weeping Gemini",
+      "atk": 594,
+      "sub": "ATK",
+      "KO": "쌍둥이의 눈물",
+      "CHS": "双生泣星",
+      "JA": "双生の涙"
+    },
+    "13009": {
+      "icon": "Weapon_A_Common_09",
+      "rank": 3,
+      "type": 3,
+      "EN": "Electro-Lip Gloss",
+      "atk": 594,
+      "sub": "Anomaly Proficiency",
+      "KO": "감전 립글로스",
+      "CHS": "触电唇彩",
+      "JA": "電撃リップグロス"
+    },
+    "13010": {
+      "icon": "Weapon_A_Common_10",
+      "rank": 3,
+      "type": 5,
+      "EN": "Bunny Band",
+      "atk": 594,
+      "sub": "DEF",
+      "KO": "버니 밴드",
+      "CHS": "兔能环",
+      "JA": "ラビットチャージャー"
+    },
+    "13011": {
+      "icon": "Weapon_A_Common_11",
+      "rank": 3,
+      "type": 5,
+      "EN": "Spring Embrace",
+      "atk": 594,
+      "sub": "ATK",
+      "KO": "봄날의 포옹",
+      "CHS": "春日融融",
+      "JA": "ホットスプリング"
+    },
+    "13012": {
+      "icon": "Weapon_A_Common_12",
+      "rank": 3,
+      "type": 6,
+      "EN": "Puzzle Sphere",
+      "atk": 594,
+      "sub": "ATK",
+      "KO": "기변의 큐브",
+      "CHS": "幻变魔方",
+      "JA": "魔法の立体パズル"
+    },
+    "13013": {
+      "icon": "Weapon_A_Common_13",
+      "rank": 3,
+      "type": 1,
+      "EN": "Gilded Blossom",
+      "atk": 594,
+      "sub": "ATK",
+      "KO": "도금된 화신풍",
+      "CHS": "鎏金花信",
+      "JA": "金メッキの花信"
+    },
+    "13014": {
+      "icon": "Weapon_A_Common_14",
+      "rank": 3,
+      "type": 6,
+      "EN": "Radiowave Journey",
+      "atk": 594,
+      "sub": "HP",
+      "KO": "일렉트로 워크",
+      "CHS": "电波漫步",
+      "JA": "エレクトロウォーク"
+    },
+    "13015": {
+      "icon": "Weapon_A_Common_15",
+      "rank": 3,
+      "type": 1,
+      "EN": "Marcato Desire",
+      "atk": 594,
+      "sub": "CRIT Rate",
+      "KO": "열망의 악센트",
+      "CHS": "强音热望",
+      "JA": "強音デザイア"
+    },
+    "13016": {
+      "icon": "Weapon_A_Common_16",
+      "rank": 3,
+      "type": 5,
+      "EN": "Reel Projector",
+      "atk": 594,
+      "sub": "Impact",
+      "KO": "조명을 새기는 칼",
+      "CHS": "光影刻刀",
+      "JA": "光と影のカット"
+    },
+    "13017": {
+      "icon": "Weapon_A_Common_17",
+      "rank": 3,
+      "type": 7,
+      "EN": "Catty Luck",
+      "atk": 356,
+      "sub": "DEF",
+      "KO": "묘운이 눈앞에",
+      "CHS": "喵运当头",
+      "JA": "ニャン運到来"
+    },
+    "13018": {
+      "icon": "Weapon_A_Common_18",
+      "rank": 3,
+      "type": 3,
+      "EN": "Boisterous Echoes",
+      "atk": 594,
+      "sub": "Anomaly Proficiency",
+      "KO": "둥둥 메아리",
+      "CHS": "咚哒回声",
+      "JA": "ドンカツエコー"
+    },
+    "13019": {
+      "icon": "Weapon_A_Common_19",
+      "rank": 3,
+      "type": 6,
+      "EN": "Cauldron of Clarity",
+      "atk": 594,
+      "sub": "HP",
+      "KO": "푸른 물결의 솥",
+      "CHS": "青漪灵鼎",
+      "JA": "蒼き波の霊器"
+    },
+    "13020": {
+      "icon": "Weapon_A_Common_20",
+      "rank": 3,
+      "type": 2,
+      "EN": "The Simmering Pot",
+      "atk": 594,
+      "sub": "Impact",
+      "KO": "들끓는 가마솥",
+      "CHS": "炎炙沸釜",
+      "JA": "炎々沸々鍋一丁"
+    },
+    "13021": {
+      "icon": "Weapon_A_Common_21",
+      "rank": 3,
+      "type": 7,
+      "EN": "Bloodmarrow Coffer",
+      "atk": 356,
+      "sub": "CRIT Rate",
+      "KO": "진혈의 비갑",
+      "CHS": "血髓秘匣",
+      "JA": "ブラッドボックス"
+    },
+    "13022": {
+      "icon": "Weapon_A_Common_22",
+      "rank": 3,
+      "type": 7,
+      "EN": "Candlelit Scheme",
+      "atk": 356,
+      "sub": "DEF",
+      "KO": "촛불 트릭",
+      "CHS": "烛光诡计",
+      "JA": "キャンドル・トリック"
+    },
+    "13024": {
+      "icon": "Weapon_A_Common_24",
+      "rank": 3,
+      "type": 4,
+      "EN": "Perfect Audience",
+      "atk": 594,
+      "sub": "CRIT Rate",
+      "KO": "Item_Weapon_A_Common_24_Name",
+      "CHS": "满分观众",
+      "JA": "満点の観客"
+    },
+    "13101": {
+      "icon": "Weapon_A_1011",
+      "rank": 3,
+      "type": 2,
+      "EN": "Demara Battery Mark II",
+      "atk": 624,
+      "sub": "Impact",
+      "KO": "데마라 배터리 Ⅱ형",
+      "CHS": "德玛拉电池Ⅱ型",
+      "JA": "デマラ式電池Ⅱ型"
+    },
+    "13103": {
+      "icon": "Weapon_A_1031",
+      "rank": 3,
+      "type": 4,
+      "EN": "The Vault",
+      "atk": 624,
+      "sub": "Energy Regen",
+      "KO": "보물함",
+      "CHS": "聚宝箱",
+      "JA": "ザ・ボールト"
+    },
+    "13106": {
+      "icon": "Weapon_A_1061",
+      "rank": 3,
+      "type": 1,
+      "EN": "Housekeeper",
+      "atk": 624,
+      "sub": "ATK",
+      "KO": "하우스키퍼",
+      "CHS": "家政员",
+      "JA": "ハウスキーパー"
+    },
+    "13108": {
+      "icon": "Weapon_A_1081",
+      "rank": 3,
+      "type": 1,
+      "EN": "Starlight Engine Replica",
+      "atk": 624,
+      "sub": "ATK",
+      "KO": "별빛 엔진 레플리카",
+      "CHS": "仿制星徽引擎",
+      "JA": "なんちゃってスターライトエンジン"
+    },
+    "13111": {
+      "icon": "Weapon_A_1111",
+      "rank": 3,
+      "type": 1,
+      "EN": "Drill Rig - Red Axis",
+      "atk": 624,
+      "sub": "Energy Regen",
+      "KO": "굴착기-붉은 축",
+      "CHS": "旋钻机-赤轴",
+      "JA": "ドリルリグ-レッドシャフト"
+    },
+    "13112": {
+      "icon": "Weapon_A_1121",
+      "rank": 3,
+      "type": 5,
+      "EN": "Big Cylinder",
+      "atk": 624,
+      "sub": "DEF",
+      "KO": "빅 실린더",
+      "CHS": "比格气缸",
+      "JA": "ビガー・シリンダー"
+    },
+    "13113": {
+      "icon": "Weapon_A_1131",
+      "rank": 3,
+      "type": 4,
+      "EN": "Bashful Demon",
+      "atk": 624,
+      "sub": "ATK",
+      "KO": "수줍은 악마",
+      "CHS": "含羞恶面",
+      "JA": "恥じらう悪面"
+    },
+    "13115": {
+      "icon": "Weapon_A_1151",
+      "rank": 3,
+      "type": 4,
+      "EN": "Kaboom the Cannon",
+      "atk": 624,
+      "sub": "Energy Regen",
+      "KO": "호전적인 꽝꽝이",
+      "CHS": "好斗的阿炮",
+      "JA": "喧嘩腰のボンバルダム"
+    },
+    "13127": {
+      "icon": "Weapon_A_1271",
+      "rank": 3,
+      "type": 5,
+      "EN": "Peacekeeper - Specialized",
+      "atk": 624,
+      "sub": "ATK",
+      "KO": "평화 수호자-특화형",
+      "CHS": "维序者-特化型",
+      "JA": "秩序の守り手・特化型"
+    },
+    "13128": {
+      "icon": "Weapon_A_1281",
+      "rank": 3,
+      "type": 3,
+      "EN": "Roaring Ride",
+      "atk": 624,
+      "sub": "ATK",
+      "KO": "뛰뛰빵빵",
+      "CHS": "轰鸣座驾",
+      "JA": "グロウル・マイ・カー"
+    },
+    "13135": {
+      "icon": "Weapon_A_1351",
+      "rank": 3,
+      "type": 2,
+      "EN": "Box Cutter",
+      "atk": 624,
+      "sub": "Impact",
+      "KO": "커터칼",
+      "CHS": "裁纸刀",
+      "JA": "ペーパーカッター"
+    },
+    "13142": {
+      "icon": "Weapon_A_1421",
+      "rank": 3,
+      "type": 5,
+      "EN": "Tremor Trigram Vessel",
+      "atk": 624,
+      "sub": "ATK",
+      "KO": "진괘를 담은 함",
+      "CHS": "震元奇枢",
+      "JA": "雷鳴が如き八卦"
+    },
+    "13144": {
+      "icon": "Weapon_A_1441",
+      "rank": 3,
+      "type": 6,
+      "EN": "Grill O'Wisp",
+      "atk": 624,
+      "sub": "HP",
+      "KO": "어스름한 밤의 화염",
+      "CHS": "燔火胧夜",
+      "JA": "燔火の朧夜"
+    },
+    "14001": {
+      "icon": "Weapon_S_Common_01",
+      "rank": 3,
+      "type": 1,
+      "EN": "Cannon Rotor",
+      "atk": 594,
+      "sub": "CRIT Rate",
+      "KO": "캐논 로터",
+      "CHS": "加农转子",
+      "JA": "キャノンローラー"
+    },
+    "14002": {
+      "icon": "Weapon_S_Common_02",
+      "rank": 3,
+      "type": 4,
+      "EN": "Unfettered Game Ball",
+      "atk": 594,
+      "sub": "Energy Regen",
+      "KO": "내 맘대로 게임 볼",
+      "CHS": "逍遥游球",
+      "JA": "ゲームボール"
+    },
+    "14003": {
+      "icon": "Weapon_S_Common_03",
+      "rank": 3,
+      "type": 2,
+      "EN": "Six Shooter",
+      "atk": 594,
+      "sub": "Impact",
+      "KO": "리볼버 로터",
+      "CHS": "左轮转子",
+      "JA": "シックスシューター"
+    },
+    "14102": {
+      "icon": "Weapon_S_1021",
+      "rank": 4,
+      "type": 1,
+      "EN": "Steel Cushion",
+      "atk": 684,
+      "sub": "CRIT Rate",
+      "KO": "스틸 쿠션",
+      "CHS": "钢铁肉垫",
+      "JA": "鋼の肉球"
+    },
+    "14104": {
+      "icon": "Weapon_S_1041",
+      "rank": 4,
+      "type": 1,
+      "EN": "The Brimstone",
+      "atk": 684,
+      "sub": "ATK",
+      "KO": "유황석",
+      "CHS": "硫磺石",
+      "JA": "ブリムストーン"
+    },
+    "14105": {
+      "icon": "Weapon_S_1051",
+      "rank": 4,
+      "type": 6,
+      "EN": "Kraken's Cradle",
+      "atk": 713,
+      "sub": "HP",
+      "KO": "크라켄의 요람",
+      "CHS": "海妖摇篮",
+      "JA": "セイレーンクレードル"
+    },
+    "14107": {
+      "icon": "Weapon_S_1071",
+      "rank": 4,
+      "type": 5,
+      "EN": "Tusks of Fury",
+      "atk": 713,
+      "sub": "Impact",
+      "KO": "저돌적인 송곳니",
+      "CHS": "奔袭獠牙",
+      "JA": "猛進するキバ"
+    },
+    "14109": {
+      "icon": "Weapon_S_1091",
+      "rank": 4,
+      "type": 3,
+      "EN": "Hailstorm Shrine",
+      "atk": 743,
+      "sub": "CRIT Rate",
+      "KO": "싸락눈 내린 별각",
+      "CHS": "霰落星殿",
+      "JA": "あられ落つ星殿"
+    },
+    "14110": {
+      "icon": "Weapon_S_1101",
+      "rank": 4,
+      "type": 2,
+      "EN": "Hellfire Gears",
+      "atk": 684,
+      "sub": "Impact",
+      "KO": "헬파이어 기어",
+      "CHS": "燃狱齿轮",
+      "JA": "燃獄ギア"
+    },
+    "14114": {
+      "icon": "Weapon_S_1141",
+      "rank": 4,
+      "type": 2,
+      "EN": "The Restrained",
+      "atk": 684,
+      "sub": "Impact",
+      "KO": "구속된 자",
+      "CHS": "拘缚者",
+      "JA": "拘縛されし者"
+    },
+    "14116": {
+      "icon": "Weapon_S_1161",
+      "rank": 4,
+      "type": 2,
+      "EN": "Blazing Laurel",
+      "atk": 713,
+      "sub": "Impact",
+      "KO": "화염의 월계관",
+      "CHS": "焰心桂冠",
+      "JA": "炎心の桂冠"
+    },
+    "14117": {
+      "icon": "Weapon_S_1171",
+      "rank": 4,
+      "type": 3,
+      "EN": "Flamemaker Shaker",
+      "atk": 713,
+      "sub": "ATK",
+      "KO": "타오르는 셰이커",
+      "CHS": "灼心摇壶",
+      "JA": "バーニング・シェイカー"
+    },
+    "14118": {
+      "icon": "Weapon_S_1181",
+      "rank": 4,
+      "type": 3,
+      "EN": "Fusion Compiler",
+      "atk": 684,
+      "sub": "PEN Ratio",
+      "KO": "감입 컴파일러",
+      "CHS": "嵌合编译器",
+      "JA": "複合コンパイラ"
+    },
+    "14119": {
+      "icon": "Weapon_S_1191",
+      "rank": 4,
+      "type": 1,
+      "EN": "Deep Sea Visitor",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "심해 방문객",
+      "CHS": "深海访客",
+      "JA": "ディープシー・ビジター"
+    },
+    "14120": {
+      "icon": "Weapon_S_1201",
+      "rank": 4,
+      "type": 1,
+      "EN": "Zanshin Herb Case",
+      "atk": 713,
+      "sub": "CRIT DMG",
+      "KO": "잔심의 청낭",
+      "CHS": "残心青囊",
+      "JA": "残心の青籠"
+    },
+    "14121": {
+      "icon": "Weapon_S_1211",
+      "rank": 4,
+      "type": 4,
+      "EN": "Weeping Cradle",
+      "atk": 684,
+      "sub": "PEN Ratio",
+      "KO": "흐느끼는 요람",
+      "CHS": "啜泣摇篮",
+      "JA": "啜り泣くゆりかご"
+    },
+    "14122": {
+      "icon": "Weapon_S_1221",
+      "rank": 4,
+      "type": 3,
+      "EN": "Timeweaver",
+      "atk": 713,
+      "sub": "ATK",
+      "KO": "시류의 현자",
+      "CHS": "时流贤者",
+      "JA": "刻流の賢者"
+    },
+    "14124": {
+      "icon": "Weapon_S_1241",
+      "rank": 4,
+      "type": 1,
+      "EN": "Riot Suppressor Mark VI",
+      "atk": 713,
+      "sub": "CRIT DMG",
+      "KO": "서프레서 Ⅵ형",
+      "CHS": "防暴者Ⅵ型",
+      "JA": "サプレッサーⅥ型"
+    },
+    "14125": {
+      "icon": "Weapon_S_1251",
+      "rank": 4,
+      "type": 2,
+      "EN": "Ice-Jade Teapot",
+      "atk": 713,
+      "sub": "Impact",
+      "KO": "맑은 옥주전자",
+      "CHS": "玉壶青冰",
+      "JA": "玉壺青氷"
+    },
+    "14126": {
+      "icon": "Weapon_S_1261",
+      "rank": 4,
+      "type": 3,
+      "EN": "Sharpened Stinger",
+      "atk": 713,
+      "sub": "Anomaly Proficiency",
+      "KO": "예리한 집게칼",
+      "CHS": "淬锋钳刺",
+      "JA": "磨き抜かれた切っ先"
+    },
+    "14129": {
+      "icon": "Weapon_S_1291",
+      "rank": 4,
+      "type": 1,
+      "EN": "Myriad Eclipse",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "천변하는 태양의 몰락",
+      "CHS": "千面日陨",
+      "JA": "千面の落日"
+    },
+    "14130": {
+      "icon": "Weapon_S_1301",
+      "rank": 4,
+      "type": 1,
+      "EN": "Bellicose Blaze",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "소란한 총성과 화염",
+      "CHS": "嚣枪喧焰",
+      "JA": "憤怒の銃騒"
+    },
+    "14131": {
+      "icon": "Weapon_S_1311",
+      "rank": 4,
+      "type": 4,
+      "EN": "Elegant Vanity",
+      "atk": 713,
+      "sub": "ATK",
+      "KO": "우아한 베니티백",
+      "CHS": "玲珑妆匣",
+      "JA": "優美のヴァニティ"
+    },
+    "14132": {
+      "icon": "Weapon_S_1321",
+      "rank": 4,
+      "type": 1,
+      "EN": "Heartstring Nocturne",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "심금을 울리는 야상곡",
+      "CHS": "心弦夜响",
+      "JA": "心弦のノクターン"
+    },
+    "14133": {
+      "icon": "Weapon_S_1331",
+      "rank": 4,
+      "type": 3,
+      "EN": "Flight of Fancy",
+      "atk": 713,
+      "sub": "Anomaly Proficiency",
+      "KO": "별빛 꿈을 누비는 새",
+      "CHS": "飞鸟星梦",
+      "JA": "鳥は夢へと羽ばたいて"
+    },
+    "14134": {
+      "icon": "Weapon_S_1341",
+      "rank": 4,
+      "type": 5,
+      "EN": "Half-Sugar Bunny",
+      "atk": 713,
+      "sub": "HP",
+      "KO": "당도 50% 눈토끼",
+      "CHS": "半糖雪兔",
+      "JA": "甘さ控えめ雪うさぎ"
+    },
+    "14136": {
+      "icon": "Weapon_S_1361",
+      "rank": 4,
+      "type": 2,
+      "EN": "Spectral Gaze",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "탐혼의 눈동자",
+      "CHS": "索魂影眸",
+      "JA": "奪魂の瞑目"
+    },
+    "14137": {
+      "icon": "Weapon_S_1371",
+      "rank": 4,
+      "type": 6,
+      "EN": "Qingming Birdcage",
+      "atk": 743,
+      "sub": "HP",
+      "KO": "청명의 보금자리",
+      "CHS": "青溟笼舍",
+      "JA": "青溟の鳥籠"
+    },
+    "14138": {
+      "icon": "Weapon_S_1381",
+      "rank": 4,
+      "type": 1,
+      "EN": "Severed Innocence",
+      "atk": 713,
+      "sub": "CRIT DMG",
+      "KO": "순결한 희생",
+      "CHS": "牺牲洁纯",
+      "JA": "純然たる犠牲"
+    },
+    "14139": {
+      "icon": "Weapon_S_1391",
+      "rank": 4,
+      "type": 2,
+      "EN": "Roaring Fur-nace",
+      "atk": 713,
+      "sub": "ATK",
+      "KO": "복을 뿜는 맹호",
+      "CHS": "福虓炉炉",
+      "JA": "招福の虎炉"
+    },
+    "14140": {
+      "icon": "Weapon_S_1401",
+      "rank": 4,
+      "type": 3,
+      "EN": "Practiced Perfection",
+      "atk": 713,
+      "sub": "ATK",
+      "KO": "완벽하게 단조된 별",
+      "CHS": "十方锻星",
+      "JA": "十面百錬の星"
+    },
+    "14141": {
+      "icon": "Weapon_S_1411",
+      "rank": 4,
+      "type": 4,
+      "EN": "Metanukimorphosis",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "너구리의 7단 변신",
+      "CHS": "狸法七变化",
+      "JA": "狸の七変化"
+    },
+    "14143": {
+      "icon": "Weapon_S_1431",
+      "rank": 4,
+      "type": 1,
+      "EN": "Cloudcleave Radiance",
+      "atk": 743,
+      "sub": "CRIT DMG",
+      "KO": "구름을 헤친 빛",
+      "CHS": "云霓孤光",
+      "JA": "孤光彩雲"
+    },
+    "14145": {
+      "icon": "Weapon_S_1451",
+      "rank": 4,
+      "type": 4,
+      "EN": "Dreamlit Hearth",
+      "atk": 713,
+      "sub": "HP",
+      "KO": "꿈을 빚는 용광로의 노래",
+      "CHS": "铸梦炉歌",
+      "JA": "炉で歌い上げられる夢"
+    },
+    "14146": {
+      "icon": "Weapon_S_1461",
+      "rank": 4,
+      "type": 1,
+      "EN": "Cordis Germina",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "기계 심장에 내린 씨앗",
+      "CHS": "机巧心种",
+      "JA": "駆動する種"
+    },
+    "14147": {
+      "icon": "Weapon_S_1471",
+      "rank": 4,
+      "type": 6,
+      "EN": "Wrathful Vajra",
+      "atk": 713,
+      "sub": "HP",
+      "KO": "성난 눈의 금강",
+      "CHS": "怒目金刚",
+      "JA": "金剛不壊怒髪衝冠"
+    },
+    "14148": {
+      "icon": "Weapon_S_1481",
+      "rank": 4,
+      "type": 2,
+      "EN": "Yesterday Calls",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "지난밤의 전화",
+      "CHS": "昨夜来电",
+      "JA": "昨夜からの着信"
+    },
+    "14149": {
+      "icon": "Weapon_S_1491",
+      "rank": 4,
+      "type": 4,
+      "EN": "Thoughtbop",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "사유로 빚은 노래",
+      "CHS": "思络成歌",
+      "JA": "想いが織りなす歌"
+    },
+    "14150": {
+      "icon": "Weapon_S_1501",
+      "rank": 4,
+      "type": 3,
+      "EN": "Angel in the Shell",
+      "atk": 713,
+      "sub": "Anomaly Mastery",
+      "KO": "껍데기 속 영혼",
+      "CHS": "壳中之灵",
+      "JA": "殻の中の魂"
+    },
+    "14151": {
+      "icon": "Weapon_S_1511",
+      "rank": 4,
+      "type": 2,
+      "EN": "Neon Fantasies",
+      "atk": 713,
+      "sub": "Anomaly Mastery",
+      "KO": "네온사인 망상",
+      "CHS": "霓虹妄想",
+      "JA": "妄想ディスコテック"
+    },
+    "14152": {
+      "icon": "Weapon_S_1521",
+      "rank": 4,
+      "type": 1,
+      "EN": "Serpentine Seeker",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "추적하는 송곳니",
+      "CHS": "鳞齿寻踪",
+      "JA": "影を追う白き牙"
+    },
+    "14153": {
+      "icon": "Weapon_S_1531",
+      "rank": 4,
+      "type": 6,
+      "EN": "Starlight Rider Faceplate",
+      "atk": 713,
+      "sub": "HP",
+      "KO": "별빛 기사의 가면",
+      "CHS": "辉骑面铠",
+      "JA": "スターライトバイザー"
+    },
+    "14154": {
+      "icon": "Weapon_S_1541",
+      "rank": 4,
+      "type": 3,
+      "EN": "Frostfall Sickle",
+      "atk": 713,
+      "sub": "Anomaly Mastery",
+      "KO": "삭월에 끊어지는 서리",
+      "CHS": "朔月裁霜",
+      "JA": "フロスト・クレセント"
+    },
+    "14155": {
+      "icon": "Weapon_S_Common_04",
+      "rank": 4,
+      "type": 1,
+      "EN": "Sol Exuvia",
+      "atk": 713,
+      "sub": "ATK",
+      "KO": "태양의 유체",
+      "CHS": "日冕遗蜕",
+      "JA": "太陽の抜け殻"
+    },
+    "14156": {
+      "icon": "Weapon_S_1561",
+      "rank": 4,
+      "type": 3,
+      "EN": "Joyau Dore",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "영롱한 금빛 마음",
+      "CHS": "琳琅鎏心",
+      "JA": "金襴の心"
+    },
+    "14157": {
+      "icon": "Weapon_S_1571",
+      "rank": 4,
+      "type": 2,
+      "EN": "Chief Sidekick",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "수석 조수",
+      "CHS": "首席跟班",
+      "JA": "エースのオトモ"
+    },
+    "14158": {
+      "icon": "Weapon_S_1581",
+      "rank": 4,
+      "type": 3,
+      "EN": "Ode of Resurrected Wings",
+      "atk": 743,
+      "sub": "ATK",
+      "KO": "돌아온 날개의 시",
+      "CHS": "空羽复归之诗",
+      "JA": "目覚めし翼の聖歌"
+    },
+    "14159": {
+      "icon": "Weapon_S_1591",
+      "rank": 4,
+      "type": 1,
+      "EN": "Knight's Extolment",
+      "atk": 713,
+      "sub": "CRIT DMG",
+      "KO": "기사 예찬",
+      "CHS": "骁骑礼赞",
+      "JA": "栄光の騎士道"
+    },
+    "14160": {
+      "icon": "Weapon_S_1601",
+      "rank": 4,
+      "type": 7,
+      "EN": "Dragonfire Mirage",
+      "atk": 446,
+      "sub": "DEF",
+      "KO": "몽환의 흑염",
+      "CHS": "蜃炎梦火",
+      "JA": "夢幻の黒炎"
+    },
+    "14161": {
+      "icon": "Weapon_S_1611",
+      "rank": 4,
+      "type": 7,
+      "EN": "Crimson Thirst",
+      "atk": 431,
+      "sub": "DEF",
+      "KO": "핏빛 갈망",
+      "CHS": "猩红渴望",
+      "JA": "深紅の渇望"
+    },
+    "14162": {
+      "icon": "Weapon_S_1621",
+      "rank": 4,
+      "type": 2,
+      "EN": "Crimson Moon Casket",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "진홍달의 은관",
+      "CHS": "绯月银棺",
+      "JA": "緋月の銀棺"
+    },
+    "14163": {
+      "icon": "Weapon_S_1631",
+      "rank": 4,
+      "type": 1,
+      "EN": "Incarcerating Grip",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "금단의 감옥",
+      "CHS": "禁罪囚笼",
+      "JA": "罪捕らえる牢獄"
+    },
+    "14164": {
+      "icon": "Weapon_S_1641",
+      "rank": 4,
+      "type": 3,
+      "EN": "Plume of Rebirth",
+      "atk": 713,
+      "sub": "Anomaly Mastery",
+      "KO": "열반의 첫 깃",
+      "CHS": "涅槃初翎",
+      "JA": "転生の炎翼"
+    },
+    "14165": {
+      "icon": "Weapon_S_1651",
+      "rank": 4,
+      "type": 3,
+      "EN": "Requiem Araneae",
+      "atk": 713,
+      "sub": "Energy Regen",
+      "KO": "거미가 남긴 악장",
+      "CHS": "蛛蜕遗歌",
+      "JA": "蜘蛛の遺せる楽章"
+    },
+    "14166": {
+      "icon": "Weapon_S_1661",
+      "rank": 4,
+      "type": 5,
+      "EN": "Iridescent Starsong",
+      "atk": 713,
+      "sub": "HP",
+      "KO": "은하의 운율",
+      "CHS": "星韵流彩",
+      "JA": "流麗なる星々の歌"
+    },
+    "14167": {
+      "icon": "Weapon_S_1671",
+      "rank": 4,
+      "type": 4,
+      "EN": "Lost Pearl of the Ocean's Heart",
+      "atk": 713,
+      "sub": "CRIT Rate",
+      "KO": "Item_Weapon_S_1671_Name",
+      "CHS": "沧心遗珠 ",
+      "JA": "滄心の遺珠"
+    }
+  },
+  "equipment": {
+    "31000": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitWoodpeckerElectro.png",
+      "EN": {
+        "name": "Woodpecker Electro",
+        "desc2": "CRIT Rate +8%",
+        "desc4": "Landing a critical hit on an enemy with a <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Dodge Counter</color>, or <color=#FFFFFF>EX Special Attack</color> increases the equipper's ATK by 9% for 6s. The buff duration for different skills are calculated separately."
+      },
+      "KO": {
+        "name": "딱따구리 일렉트로",
+        "desc2": "치명타 확률+8%",
+        "desc4": "<color=#FFFFFF>[일반 공격]</color>, <color=#FFFFFF>[회피 반격]</color> 혹은 <color=#FFFFFF>[강화 특수 스킬]</color>이 적에게 명중하고 치명타 발동 시 착용자에게 각각 1스택의 버프 효과를 제공하며 버프 효과 스택당 착용자의 공격력이 9% 증가한다. 지속 시간: 6초, 각 스킬의 지속 시간은 따로 계산된다."
+      },
+      "CHS": {
+        "name": "啄木鸟电音",
+        "desc2": "暴击率+8%。",
+        "desc4": "<color=#FFFFFF>[普通攻击]</color>、<color=#FFFFFF>[闪避反击]</color>或<color=#FFFFFF>[强化特殊技]</color>命中敌人并触发暴击时，分别为装备者提供1层增益效果，每层增益效果使装备者的攻击力提升9%，持续6秒，不同招式分别结算持续时间。"
+      },
+      "JA": {
+        "name": "ウッドペッカー・エレクトロ",
+        "desc2": "会心率+8%。",
+        "desc4": "<color=#FFFFFF>『通常攻撃』</color>、<color=#FFFFFF>『回避反撃』</color>または<color=#FFFFFF>『強化特殊スキル』</color>が敵に命中し、なおかつ会心が出た時、それぞれ装備者にバフ効果を1重与える。バフ効果1重につき、装備者の攻撃力+9%、継続時間6秒。バフ効果の継続時間はスキルごとに計算される。"
+      }
+    },
+    "31100": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitPufferElectro.png",
+      "EN": {
+        "name": "Puffer Electro",
+        "desc2": "PEN Ratio +8%",
+        "desc4": "<color=#FFFFFF>Ultimate</color> DMG increases by 20%. Launching an <color=#FFFFFF>Ultimate</color> increases the equipper's ATK by 15% for 12s."
+      },
+      "KO": {
+        "name": "복어 일렉트로",
+        "desc2": "관통률+8%",
+        "desc4": "<color=#FFFFFF>[궁극기]</color>로 주는 피해가 20% 증가한다. <color=#FFFFFF>[궁극기]</color> 시전 시 착용자의 공격력이 15% 증가한다. 지속 시간: 12초"
+      },
+      "CHS": {
+        "name": "河豚电音",
+        "desc2": "穿透率+8%。",
+        "desc4": "<color=#FFFFFF>[终结技]</color>造成的伤害提升20%；发动<color=#FFFFFF>[终结技]</color>时，装备者的攻击力提升15%，持续12秒。"
+      },
+      "JA": {
+        "name": "パファー・エレクトロ",
+        "desc2": "貫通率+8%。",
+        "desc4": "<color=#FFFFFF>『終結スキル』</color>の与ダメージ+20%。<color=#FFFFFF>『終結スキル』</color>発動時、装備者の攻撃力+15%、継続時間12秒。"
+      }
+    },
+    "31200": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitShockstarDisco.png",
+      "EN": {
+        "name": "Shockstar Disco",
+        "desc2": "Impact +6%",
+        "desc4": "<color=#FFFFFF>Basic Attacks</color>, <color=#FFFFFF>Dash Attacks</color>, and <color=#FFFFFF>Dodge Counters</color> inflict 20% more Daze to the main target."
+      },
+      "KO": {
+        "name": "쇼크스타 디스코",
+        "desc2": "충격력+6%",
+        "desc4": "<color=#FFFFFF>[일반 공격]</color>, <color=#FFFFFF>[대시 공격]</color>, <color=#FFFFFF>[회피 반격]</color>이 주요 공격 타깃에게 주는 그로기 수치가 20% 증가한다."
+      },
+      "CHS": {
+        "name": "震星迪斯科",
+        "desc2": "冲击力+6%。",
+        "desc4": "<color=#FFFFFF>[普通攻击]</color>、<color=#FFFFFF>[冲刺攻击]</color>、<color=#FFFFFF>[闪避反击]</color>对主要攻击目标造成的失衡值提升20%。"
+      },
+      "JA": {
+        "name": "ショックスター・ディスコ",
+        "desc2": "衝撃力+6%。",
+        "desc4": "<color=#FFFFFF>『通常攻撃』</color>、<color=#FFFFFF>『ダッシュ攻撃』</color>、<color=#FFFFFF>『回避反撃』</color>がメインターゲットに与えるブレイク値+20%。"
+      }
+    },
+    "31300": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitFreedomBlues.png",
+      "EN": {
+        "name": "Freedom Blues",
+        "desc2": "Anomaly Proficiency +30",
+        "desc4": "When an <color=#FFFFFF>EX Special Attack</color> hits an enemy, reduce the target's Anomaly Buildup RES to the equipper's Attribute by 20% for 8s. This effect does not stack with others of the same attribute."
+      },
+      "KO": {
+        "name": "자유의 블루스",
+        "desc2": "이상 마스터리+30pt",
+        "desc4": "<color=#FFFFFF>[강화 특수 스킬]</color>이 적에게 명중 시 착용자의 속성 타입에 따라 타깃의 상응하는 속성 이상 축적 저항이 20% 감소한다. 지속 시간: 8초, 동일한 속성 타입의 효과는 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "自由蓝调",
+        "desc2": "异常精通+30点。",
+        "desc4": "<color=#FFFFFF>[强化特殊技]</color>命中敌人时，根据装备者的属性类型，使目标对应属性异常积蓄抗性降低20%，持续8秒，相同属性类型的效果不可叠加。"
+      },
+      "JA": {
+        "name": "フリーダム・ブルース",
+        "desc2": "異常マスタリー+30Pt。",
+        "desc4": "<color=#FFFFFF>『強化特殊スキル』</color>が敵に命中すると、装備者の属性に応じてターゲットの対応する状態異常蓄積耐性-20%、継続時間8秒。同属性での重ね掛けは不可。"
+      }
+    },
+    "31400": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitHormonePunk.png",
+      "EN": {
+        "name": "Hormone Punk",
+        "desc2": "ATK +10%",
+        "desc4": "Upon becoming the active character in combat, the equipper's ATK increases by 25% for 10s. This effect can trigger once every 20s."
+      },
+      "KO": {
+        "name": "호르몬 펑크",
+        "desc2": "공격력+10%",
+        "desc4": "교전 상태에서의 현재 조작 중인 캐릭터가 될 시, 착용자의 공격력이 25% 증가한다. 지속 시간: 10초, 20초 동안 최대 1회 발동한다."
+      },
+      "CHS": {
+        "name": "激素朋克",
+        "desc2": "攻击力+10%。",
+        "desc4": "成为接战状态下的当前操作角色时，装备者的攻击力提升25%，持续10秒，20秒内最多触发一次。"
+      },
+      "JA": {
+        "name": "ホルモン・パンク",
+        "desc2": "攻撃力+10%。",
+        "desc4": "接敵状態かつ操作中のメンバーになった時、装備者の攻撃力+25%、継続時間10秒。20秒に1回のみ発動可能。"
+      }
+    },
+    "31500": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitSoulRock.png",
+      "EN": {
+        "name": "Soul Rock",
+        "desc2": "DEF +16%",
+        "desc4": "Upon receiving an enemy attack and losing HP, the equipper takes 40% less DMG for 2.5s. This effect can trigger once every 15s."
+      },
+      "KO": {
+        "name": "소울 록",
+        "desc2": "방어력+16%",
+        "desc4": "적의 공격을 받아 HP가 줄어들 시 착용자가 받는 피해가 40% 감소한다. 지속 시간: 2.5초, 15초 동안 최대 1회 발동한다."
+      },
+      "CHS": {
+        "name": "灵魂摇滚",
+        "desc2": "防御力+16%。",
+        "desc4": "受到敌方攻击并损失生命值时，装备者受到的伤害降低40%，持续2.5秒，15秒内最多触发一次。"
+      },
+      "JA": {
+        "name": "ソウル・ロック",
+        "desc2": "防御力+16%。",
+        "desc4": "敵の攻撃を受け、かつHPが減少した時、装備者の被ダメージ-40%、継続時間2.5秒。15秒に1回のみ発動可能。"
+      }
+    },
+    "31600": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitSwingJazz.png",
+      "EN": {
+        "name": "Swing Jazz",
+        "desc2": "Energy Regen +20%",
+        "desc4": "Launching a <color=#FFFFFF>Chain Attack</color> or <color=#FFFFFF>Ultimate</color> increases all squad members' DMG by 15% for 12s. Passive effects of the same name do not stack."
+      },
+      "KO": {
+        "name": "스윙 재즈",
+        "desc2": "에너지 자동 회복+20%",
+        "desc4": "<color=#FFFFFF>[콤보 스킬]</color> 혹은 <color=#FFFFFF>[궁극기]</color> 시전 시 파티 내 모든 캐릭터가 주는 피해가 15% 증가한다. 지속 시간: 12초, 이름이 같은 패시브 효과끼리 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "摇摆爵士",
+        "desc2": "能量自动回复+20%。",
+        "desc4": "发动<color=#FFFFFF>[连携技]</color>或<color=#FFFFFF>[终结技]</color>时，全队角色造成的伤害提升15%，持续12秒，同名被动效果之间不可叠加。"
+      },
+      "JA": {
+        "name": "スイング・ジャズ",
+        "desc2": "エネルギー自動回復+20%。",
+        "desc4": "<color=#FFFFFF>『連携スキル』</color>または<color=#FFFFFF>『終結スキル』</color>発動時、メンバー全員の与ダメージ+15%、継続時間12秒。同じパッシブ効果は重ね掛け不可。"
+      }
+    },
+    "31800": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitChaosJazz.png",
+      "EN": {
+        "name": "Chaos Jazz",
+        "desc2": "Anomaly Proficiency +30",
+        "desc4": "<color=#FF5521>Fire DMG</color> and <color=#2EB6FF>Electric DMG</color> increases by 15%. While off-field, <color=#FFFFFF>EX Special Attack</color> and <color=#FFFFFF>Assist Attack</color> DMG increases by 20%. When switching on-field, this buff continues for 5s, and this continuation effect can trigger once every 7.5s."
+      },
+      "KO": {
+        "name": "카오스 재즈",
+        "desc2": "이상 마스터리+30pt",
+        "desc4": "<color=#FF5521>불 속성 피해</color> 및 <color=#2EB6FF>전기 속성 피해</color>가 15% 증가한다. 대기 캐릭터일 시 <color=#FFFFFF>[강화 특수 스킬]</color> 및 <color=#FFFFFF>[지원 공격]</color>으로 주는 피해가 20% 증가하며, 전장에 교체 투입된 후 해당 버프 효과는 여전히 5초 동안 지속된다. 해당 지속 효과는 7.5초 동안 최대 1회 발동된다."
+      },
+      "CHS": {
+        "name": "混沌爵士",
+        "desc2": "异常精通+30点。",
+        "desc4": "<color=#FF5521>火属性伤害</color>和<color=#2EB6FF>电属性伤害</color>提升15%；位于后场时，<color=#FFFFFF>[强化特殊技]</color>和<color=#FFFFFF>[支援攻击]</color>造成的伤害提升20%，换入前场后，该增益效果仍然保留，持续5秒，保留效果7.5秒内最多触发一次。"
+      },
+      "JA": {
+        "name": "ケイオス・ジャズ",
+        "desc2": "異常マスタリー+30Pt。",
+        "desc4": "<color=#FF5521>炎属性ダメージ</color>および<color=#2EB6FF>電気属性ダメージ</color>+15%。控えにいる時、<color=#FFFFFF>『強化特殊スキル』</color>と<color=#FFFFFF>『支援攻撃』</color>の与ダメージ+20%。出場した後も効果は5秒継続する。この効果継続は7.5秒に1回のみ発動可能。"
+      }
+    },
+    "31900": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitProtoPunk.png",
+      "EN": {
+        "name": "Proto Punk",
+        "desc2": "Increases Shield effect by 15%.",
+        "desc4": "When any squad member triggers a <color=#FFFFFF>Defensive Assist</color> or <color=#FFFFFF>Evasive Assist</color>, all squad members deal 15% increased DMG, lasting 10s. Passive effects of the same name do not stack."
+      },
+      "KO": {
+        "name": "원시 펑크",
+        "desc2": "부여하는 실드량+15%",
+        "desc4": "파티 내 임의의 캐릭터가 <color=#FFFFFF>[패링 지원]</color> 혹은 <color=#FFFFFF>[회피 지원]</color> 시전 시 파티 내 모든 캐릭터가 주는 피해가 15% 증가한다. 지속 시간: 10초, 이름이 같은 패시브 효과끼리 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "原始朋克",
+        "desc2": "施加的护盾值提升15%。",
+        "desc4": "队伍中任意角色发动<color=#FFFFFF>[招架支援]</color>或<color=#FFFFFF>[回避支援]</color>时，全队角色造成的伤害提升15%，持续10秒，同名被动效果之间不可叠加。"
+      },
+      "JA": {
+        "name": "プロト・パンク",
+        "desc2": "シールド生成量+15%。",
+        "desc4": "任意のメンバーが<color=#FFFFFF>『パリィ支援』</color>または<color=#FFFFFF>『回避支援』</color>を発動した時、メンバー全員の与ダメージ+15%、継続時間10秒。同じパッシブ効果は重ね掛け不可。"
+      }
+    },
+    "32200": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitInfernoMetal.png",
+      "EN": {
+        "name": "Inferno Metal",
+        "desc2": "<color=#FF5521>Fire DMG</color> +10%",
+        "desc4": "Upon hitting a <color=#FF5521>Burning</color> enemy, the equipper's CRIT Rate is increased by 28% for 8s."
+      },
+      "KO": {
+        "name": "불지옥 메탈",
+        "desc2": "<color=#FF5521>불 속성 피해</color>+10%",
+        "desc4": "공격이 <color=#FF5521>[연소]</color> 상태의 적에게 명중 시 착용자의 치명타 확률이 28% 증가한다. 지속 시간: 8초"
+      },
+      "CHS": {
+        "name": "炎狱重金属",
+        "desc2": "<color=#FF5521>火属性伤害</color>+10%。",
+        "desc4": "攻击命中处于<color=#FF5521>[灼烧]</color>状态下的敌人时，装备者的暴击率提升28%，持续8秒。"
+      },
+      "JA": {
+        "name": "炎獄のヘヴィメタル",
+        "desc2": "<color=#FF5521>炎属性ダメージ</color>+10%。",
+        "desc4": "<color=#FF5521>[熱傷]</color>状態の敵に攻撃が命中した時、装備者の会心率+28%、継続時間8秒。"
+      }
+    },
+    "32300": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitChaosMetal.png",
+      "EN": {
+        "name": "Chaotic Metal",
+        "desc2": "<color=#FE437E>Ether DMG</color> +10%",
+        "desc4": "The equipper's CRIT DMG increases by 20%. When any character in the squad triggers <color=#FE437E>Corruption</color> DMG, this effect further increases by 5.5% for 8s, stacking up to 6 times. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "카오스 메탈",
+        "desc2": "<color=#FE437E>에테르 피해</color>+10%",
+        "desc4": "착용자의 치명타 피해가 20% 증가한다. 파티 내 임의의 캐릭터가 <color=#FE437E>[침식]</color> 피해 발동 시, 해당 버프 효과가 추가로 5.5% 증가한다. 최대 중첩: 6스택, 지속 시간: 8초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "混沌重金属",
+        "desc2": "<color=#FE437E>以太伤害</color>+10%。",
+        "desc4": "装备者的暴击伤害提升20%，队伍中任意角色触发<color=#FE437E>[侵蚀]</color>伤害时，该增益效果额外提升5.5%，最多叠加6层，持续8秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "混沌のヘヴィメタル",
+        "desc2": "<color=#FE437E>エーテル属性ダメージ</color>+10%。",
+        "desc4": "装備者の会心ダメージ+20%。任意のメンバーによって<color=#FE437E>[侵蝕]</color>ダメージが発生した時、この効果がさらに+5.5%、最大6重まで重ね掛け可能、継続時間8秒。重複して発動すると継続時間が更新される。"
+      }
+    },
+    "32400": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitThunderMetal.png",
+      "EN": {
+        "name": "Thunder Metal",
+        "desc2": "<color=#2EB6FF>Electric DMG</color> +10%",
+        "desc4": "As long as an enemy in combat is <color=#2EB6FF>Shocked</color>, the equipper's ATK is increased by 28%."
+      },
+      "KO": {
+        "name": "썬더 메탈",
+        "desc2": "<color=#2EB6FF>전기 속성 피해</color>+10%",
+        "desc4": "전장에 <color=#2EB6FF>[감전]</color> 상태의 적이 존재할 시 착용자의 공격력이 28% 증가한다."
+      },
+      "CHS": {
+        "name": "雷暴重金属",
+        "desc2": "<color=#2EB6FF>电属性伤害</color>+10%。",
+        "desc4": "当场上存在处于<color=#2EB6FF>[感电]</color>状态下的敌人时，装备者的攻击力提升28%。"
+      },
+      "JA": {
+        "name": "霹靂のヘヴィメタル",
+        "desc2": "<color=#2EB6FF>電気属性ダメージ</color>+10%。",
+        "desc4": "フィールド上に<color=#2EB6FF>[感電]</color>状態の敵がいる時、装備者の攻撃力+28%。"
+      }
+    },
+    "32500": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitPolarMetal.png",
+      "EN": {
+        "name": "Polar Metal",
+        "desc2": "<color=#98EFF0>Ice DMG</color> +10%",
+        "desc4": "Increase the DMG of <color=#FFFFFF>Basic Attack</color> and <color=#FFFFFF>Dash Attack</color> by 20%. When any squad member inflicts <color=#98EFF0>Freeze</color> or <color=#98EFF0>Shatter</color>, this effect increases by an additional 20% for 12s."
+      },
+      "KO": {
+        "name": "극지 메탈",
+        "desc2": "<color=#98EFF0>얼음 속성 피해</color>+10%",
+        "desc4": "<color=#FFFFFF>[일반 공격]</color> 및 <color=#FFFFFF>[대시 공격]</color>으로 주는 피해가 20% 증가하며, 파티 내 임의의 캐릭터가 적에게 <color=#98EFF0>[빙결]</color> 부여 혹은 <color=#98EFF0>[쇄빙]</color> 효과 발동 시, 해당 버프 효과가 추가로 20% 증가한다. 지속 시간: 12초"
+      },
+      "CHS": {
+        "name": "极地重金属",
+        "desc2": "<color=#98EFF0>冰属性伤害</color>+10%。",
+        "desc4": "<color=#FFFFFF>[普通攻击]</color>和<color=#FFFFFF>[冲刺攻击]</color>造成的伤害提升20%，队伍中任意角色对敌人施加<color=#98EFF0>[冻结]</color>或触发<color=#98EFF0>[碎冰]</color>效果时，该增益效果额外提升20%，持续12秒。"
+      },
+      "JA": {
+        "name": "極地のヘヴィメタル",
+        "desc2": "<color=#98EFF0>氷属性ダメージ</color>+10%。",
+        "desc4": "<color=#FFFFFF>『通常攻撃』</color>と<color=#FFFFFF>『ダッシュ攻撃』</color>の与ダメージ+20%。任意のメンバーが敵に<color=#98EFF0>[凍結]</color>効果を付与した時、または<color=#98EFF0>[砕氷]</color>効果を発動した時、この効果がさらに+20%、継続時間12秒。"
+      }
+    },
+    "32600": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitFangedMetal.png",
+      "EN": {
+        "name": "Fanged Metal",
+        "desc2": "<color=#F0D12B>Physical DMG</color> +10%",
+        "desc4": "Whenever a squad member inflicts <color=#F0D12B>Assault</color> on an enemy, the equipper deals 35% additional DMG to the target for 12s."
+      },
+      "KO": {
+        "name": "송곳니 메탈",
+        "desc2": "<color=#F0D12B>물리 피해</color>+10%",
+        "desc4": "파티 내 임의의 캐릭터가 적에게 <color=#F0D12B>[강타]</color> 효과 부여 시 착용자가 타깃에게 주는 피해가 35% 증가한다. 지속 시간: 12초"
+      },
+      "CHS": {
+        "name": "獠牙重金属",
+        "desc2": "<color=#F0D12B>物理伤害</color>+10%。",
+        "desc4": "队伍中任意角色对敌人施加<color=#F0D12B>[强击]</color>效果时，装备者对目标造成的伤害提升35%，持续12秒。"
+      },
+      "JA": {
+        "name": "獣牙のヘヴィメタル",
+        "desc2": "<color=#F0D12B>物理属性ダメージ</color>+10%。",
+        "desc4": "任意のメンバーが敵に<color=#F0D12B>[強撃]</color>効果を付与した時、装備者がターゲットに与えるダメージ+35%、継続時間12秒。"
+      }
+    },
+    "32700": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitBranch&BladeSong.png",
+      "EN": {
+        "name": "Branch & Blade Song",
+        "desc2": "CRIT DMG +16%",
+        "desc4": "When Anomaly Mastery exceeds or equals 115 points, the equipper's CRIT DMG increases by 30%. When any squad member applies <color=#98EFF0>Freeze</color> or triggers the <color=#98EFF0>Shatter</color> effect on an enemy, the equipper's CRIT Rate increases by 12%, lasting 15s."
+      },
+      "KO": {
+        "name": "나뭇가지 검의 노래",
+        "desc2": "치명타 피해+16%",
+        "desc4": "이상 장악력이 115pt 이상일 시 착용자의 치명타 피해가 30% 증가한다. 파티 내 임의의 캐릭터가 적에게 <color=#98EFF0>[빙결]</color> 부여 혹은 <color=#98EFF0>[쇄빙]</color> 효과 발동 시 착용자의 치명타 확률이 12% 증가한다. 지속 시간: 15초"
+      },
+      "CHS": {
+        "name": "折枝剑歌",
+        "desc2": "暴击伤害+16%。",
+        "desc4": "异常掌控大于等于115点时，装备者的暴击伤害提升30%；队伍中任意角色对敌人施加<color=#98EFF0>[冻结]</color>或触发<color=#98EFF0>[碎冰]</color>效果时，装备者的暴击率提升12%，持续15秒。"
+      },
+      "JA": {
+        "name": "折枝の刀歌",
+        "desc2": "会心ダメージ+16%。",
+        "desc4": "異常掌握が115Pt以上の時、装備者の会心ダメージ+30%。任意のメンバーが敵に<color=#98EFF0>[凍結]</color>効果を付与した時、または<color=#98EFF0>[砕氷]</color>効果を発動した時、装備者の会心率+12%、継続時間15秒。"
+      }
+    },
+    "32800": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitAstralVoice.png",
+      "EN": {
+        "name": "Astral Voice",
+        "desc2": "ATK +10%",
+        "desc4": "Whenever any squad member enters the field using a <color=#FFFFFF>Quick Assist</color>, all squad members gain 1 stack of <color=#FFFFFF>Astral</color>, up to a maximum of 3 stacks, and lasting 15s. Repeated triggers reset the duration. Each stack of <color=#FFFFFF>Astral</color> increases the DMG dealt by the character entering the field using a <color=#FFFFFF>Quick Assist</color> by 8%. Passive effects of the same name do not stack."
+      },
+      "KO": {
+        "name": "고요 속의 별",
+        "desc2": "공격력+10%",
+        "desc4": "파티 내 임의의 캐릭터가 <color=#FFFFFF>[빠른 지원]</color>을 통해 전장에 진입할 경우, 파티 내 모든 캐릭터가 <color=#FFFFFF>[별]</color>을 1스택 획득한다. 최대 중첩: 3스택, 지속 시간: 15초, 중복 발동 시 지속 시간이 갱신되며, <color=#FFFFFF>[별]</color>을 1스택 보유할 때마다 <color=#FFFFFF>[빠른 지원]</color>으로 전장에 진입하는 캐릭터가 주는 피해가 8% 증가한다. 이름이 같은 패시브 효과끼리 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "静听嘉音",
+        "desc2": "攻击力+10%。",
+        "desc4": "队伍中任意角色通过<color=#FFFFFF>[快速支援]</color>入场时，全队角色获得1层<color=#FFFFFF>[嘉音]</color>，最多叠加3层，持续15秒，重复触发时刷新持续时间，每拥有1层<color=#FFFFFF>[嘉音]</color>，通过<color=#FFFFFF>[快速支援]</color>入场的角色造成的伤害提升8%，同名被动效果之间不可叠加。"
+      },
+      "JA": {
+        "name": "静寂のアストラ",
+        "desc2": "攻撃力+10%。",
+        "desc4": "任意のメンバーが<color=#FFFFFF>『クイック支援』</color>で出場した時、メンバー全員が<color=#FFFFFF>「天籟」</color>を1重獲得する。最大3重まで重ね掛け可能、継続時間15秒、重複して発動すると継続時間が更新される。<color=#FFFFFF>「天籟」</color>1重につき、<color=#FFFFFF>『クイック支援』</color>で出場したメンバーの与ダメージ+8%、同じパッシブ効果は重ね掛け不可。"
+      }
+    },
+    "32900": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitShadow.png",
+      "EN": {
+        "name": "Shadow Harmony",
+        "desc2": "The DMG of <color=#FFFFFF>Aftershocks</color> and <color=#FFFFFF>Dash Attacks</color> is increased by 15%.",
+        "desc4": "Upon hitting an enemy with an <color=#FFFFFF>Aftershock</color> or <color=#FFFFFF>Dash Attack</color>, if the DMG dealt aligns with the equipper's attribute, the equipper gains 1 stack of a buff effect, at most once per use of a skill. For each stack, the equipper's ATK increases by 4%, and CRIT Rate increases by 4%. The effect can stack up to 3 times and lasts for 15s. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "그림자처럼 함께",
+        "desc2": "<color=#FFFFFF>[여진 공격]</color> 및 <color=#FFFFFF>[대시 공격]</color>으로 주는 피해가 15% 증가한다.",
+        "desc4": "<color=#FFFFFF>[여진 공격]</color> 혹은 <color=#FFFFFF>[대시 공격]</color>이 적에게 명중 시, 만약 주는 피해가 착용자의 속성과 일치하면 버프 효과를 1스택 획득한다. 동일한 공격 한 번에 최대 1회 발동한다. 보유한 버프 효과 1스택당 착용자의 공격력이 4% 증가하고, 치명타 확률이 4% 증가한다. 최대 중첩: 3스택, 지속 시간: 15초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "如影相随",
+        "desc2": "<color=#FFFFFF>[追加攻击]</color>和<color=#FFFFFF>[冲刺攻击]</color>造成的伤害提升15%。",
+        "desc4": "<color=#FFFFFF>[追加攻击]</color>或<color=#FFFFFF>[冲刺攻击]</color>命中敌人时，若造成的伤害与装备者的属性一致，则获得1层增益效果，同一招式内最多触发一次；每拥有1层增益效果，装备者的攻击力提升4%，暴击率提升4%，最多叠加3层，持续15秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "シャドウハーモニー",
+        "desc2": "<color=#FFFFFF>『追加攻撃』</color>と<color=#FFFFFF>『ダッシュ攻撃』</color>の与ダメージ+15%。",
+        "desc4": "<color=#FFFFFF>『追加攻撃』</color>または<color=#FFFFFF>『ダッシュ攻撃』</color>が敵に命中した時、与えたダメージが装備者の属性と一致している場合、バフ効果を1重獲得する、1回のスキルにおいて1回のみ発動可能。バフ効果1重につき、装備者の攻撃力+4%、会心率+4%。最大3重まで重ね掛け可能、継続時間15秒、重複して発動すると継続時間が更新される。"
+      }
+    },
+    "33000": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitSavior.png",
+      "EN": {
+        "name": "Phaethon's Melody",
+        "desc2": "Anomaly Mastery +8%.",
+        "desc4": "When any squad member uses an <color=#FFFFFF>EX Special Attack</color>, the equipper's Anomaly Proficiency increases by 45 for 8s. If the character using the <color=#FFFFFF>EX Special Attack</color> is not the equipper, the equipper's <color=#FE437E>Ether DMG</color> is increased by 25%."
+      },
+      "KO": {
+        "name": "파에톤의 노래",
+        "desc2": "이상 장악력+8%",
+        "desc4": "파티 내 임의의 캐릭터가 <color=#FFFFFF>[강화 특수 스킬]</color> 시전 시, 착용자의 이상 마스터리가 45pt 증가한다. 지속 시간: 8초. 만약 <color=#FFFFFF>[강화 특수 스킬]</color>을 시전한 캐릭터가 착용자 본인이 아닐 경우, 착용자가 주는 <color=#FE437E>에테르 피해</color>가 25% 증가한다."
+      },
+      "CHS": {
+        "name": "法厄同之歌",
+        "desc2": "异常掌控+8%。",
+        "desc4": "队伍中任意角色发动<color=#FFFFFF>[强化特殊技]</color>时，装备者的异常精通提升45点，持续8秒；如果发动<color=#FFFFFF>[强化特殊技]</color>的角色不是装备者本人时，装备者造成的<color=#FE437E>以太伤害</color>提升25%。"
+      },
+      "JA": {
+        "name": "「パエトーン」の歌",
+        "desc2": "異常掌握+8%",
+        "desc4": "任意のメンバーが<color=#FFFFFF>『強化特殊スキル』</color>を発動した時、装備者の異常マスタリー+45Pt、継続時間8秒。<color=#FFFFFF>『強化特殊スキル』</color>を発動したエージェントが装備者本人でない場合、装備者による<color=#FE437E>エーテル属性ダメージ</color>+25%。"
+      }
+    },
+    "33100": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitYunkuiTales.png",
+      "EN": {
+        "name": "Yunkui Tales",
+        "desc2": "HP +10%",
+        "desc4": "When using <color=#FFFFFF>EX Special Attack</color>, <color=#FFFFFF>Chain Attack</color>, or <color=#FFFFFF>Ultimate</color>, CRIT Rate increases by 4%, stacking up to 3 times and lasting 15s. Repeated triggers reset the duration. When having 3 stacks of this effect, Sheer DMG increases by 10%."
+      },
+      "KO": {
+        "name": "운규 이야기",
+        "desc2": "HP+10%",
+        "desc4": "<color=#FFFFFF>[강화 특수 스킬]</color>, <color=#FFFFFF>[콤보 스킬]</color>, <color=#FFFFFF>[궁극기]</color> 시전 시 치명타 확률이 4% 증가한다. 최대 중첩: 3스택, 지속 시간: 15초. 중복 발동 시 지속 시간이 갱신되며, 3스택 효과 보유 시 주는 관입 피해가 10% 증가한다."
+      },
+      "CHS": {
+        "name": "云岿如我",
+        "desc2": "生命值+10%",
+        "desc4": "发动<color=#FFFFFF>[强化特殊技]</color>、<color=#FFFFFF>[连携技]</color>、<color=#FFFFFF>[终结技]</color>时，暴击率提升4%，最多叠加3层，持续15秒，重复触发时刷新持续时间，拥有3层效果时，造成的贯穿伤害提升10%。"
+      },
+      "JA": {
+        "name": "雲嶽は我に似たり",
+        "desc2": "HP+10%",
+        "desc4": "<color=#FFFFFF>『強化特殊スキル』</color>、<color=#FFFFFF>『連携スキル』</color>、<color=#FFFFFF>『終結スキル』</color>を発動時、会心率+4%。この効果は最大3重まで重ね掛け可能、継続時間15秒。重複して発動すると継続時間が更新される。重数が3重に達している場合、与える透徹ダメージ+10%。"
+      }
+    },
+    "33200": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitKingoftheSummit.png",
+      "EN": {
+        "name": "King of the Summit",
+        "desc2": "Increases Daze of attacks by 6%",
+        "desc4": "When the equipper is a Stun character and uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, increases CRIT DMG of all squad members by 15%, and when the equipper's CRIT Rate is more than or equal to 50%, further increases CRIT DMG by 15%, lasting 15s. Repeated triggers reset the duration. Passive effects of the same name do not stack."
+      },
+      "KO": {
+        "name": "산림의 왕",
+        "desc2": "공격으로 주는 그로기 수치+6%",
+        "desc4": "착용자가 [격파] 캐릭터일 때 <color=#FFFFFF>[강화 특수 스킬]</color> 혹은 <color=#FFFFFF>[콤보 스킬]</color>을 시전하면 파티 내 모든 캐릭터의 치명타 피해가 15% 증가하고, 착용자의 치명타 확률이 50% 이상일 시 치명타 피해가 추가로 15% 증가한다. 지속 시간: 15초, 중복 발동 시 지속 시간이 갱신되며 이름이 같은 패시브 효과끼리 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "山大王",
+        "desc2": "攻击造成的失衡值提升6%",
+        "desc4": "装备者为[击破]角色时，发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[连携技]</color>会使全队角色暴击伤害提升15%，装备者的暴击率大于等于50%时暴击伤害额外提升15%，持续15秒，重复触发时刷新持续时间，同名被动效果之间不可叠加。"
+      },
+      "JA": {
+        "name": "大山を統べる者",
+        "desc2": "攻撃の与えるブレイク値+6%",
+        "desc4": "装備者が[撃破]メンバーの場合、<color=#FFFFFF>『強化特殊スキル』</color>または<color=#FFFFFF>『連携スキル』</color>発動時、メンバー全員の会心ダメージ+15%。装備者の会心率が50%以上の場合、会心ダメージがさらに+15%、継続時間15秒、重複して発動すると継続時間が更新される。同じパッシブ効果は重ね掛け不可。"
+      }
+    },
+    "33300": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitDawnsBloom.png",
+      "EN": {
+        "name": "Dawn's Bloom",
+        "desc2": "Increases <color=#FFFFFF>Basic Attack</color> DMG by 15%.",
+        "desc4": "Increases <color=#FFFFFF>Basic Attack</color> DMG by 20%. When equipped by an Attack character, using an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Ultimate</color> will further increase <color=#FFFFFF>Basic Attack</color> DMG by 20% for 25s. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "여명의 꽃",
+        "desc2": "<color=#FFFFFF>[일반 공격]</color>으로 주는 피해+15%",
+        "desc4": "<color=#FFFFFF>[일반 공격]</color>으로 주는 피해가 20% 증가하며, 착용자가 [강공] 캐릭터일 시 <color=#FFFFFF>[강화 특수 스킬]</color> 혹은 <color=#FFFFFF>[궁극기]</color>를 시전하면 <color=#FFFFFF>[일반 공격]</color>으로 주는 피해가 추가로 20% 증가한다. 지속 시간: 25초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "拂晓生花",
+        "desc2": "<color=#FFFFFF>[普通攻击]</color>造成的伤害提升15%。",
+        "desc4": "<color=#FFFFFF>[普通攻击]</color>造成的伤害提升20%，装备者为[强攻]角色时，发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>会使<color=#FFFFFF>[普通攻击]</color>造成的伤害额外提升20%，持续25秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "暁に咲く花",
+        "desc2": "<color=#FFFFFF>『通常攻撃』</color>の与ダメージ+15%。",
+        "desc4": "<color=#FFFFFF>『通常攻撃』</color>の与ダメージ+20%。装備者が[強攻]メンバーの場合、<color=#FFFFFF>『強化特殊スキル』</color>または<color=#FFFFFF>『終結スキル』</color>を発動すると、<color=#FFFFFF>『通常攻撃』</color>の与ダメージが追加で+20%、継続時間25秒、重複して発動すると継続時間が更新される。"
+      }
+    },
+    "33400": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitMoonlightLullaby.png",
+      "EN": {
+        "name": "Moonlight Lullaby",
+        "desc2": "Energy Regen +20%",
+        "desc4": "When the equipper is a Support character and uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Ultimate</color>, the DMG dealt by all squad members increases by 18% for 25s. Repeated triggers reset the duration. Passive effects of the same name do not stack."
+      },
+      "KO": {
+        "name": "달빛 기사의 칭송",
+        "desc2": "에너지 자동 회복+20%",
+        "desc4": "착용자가 [지원] 캐릭터일 때 <color=#FFFFFF>[강화 특수 스킬]</color> 혹은 <color=#FFFFFF>[궁극기]</color>를 시전하면 파티 내 모든 캐릭터가 주는 피해가 18% 증가한다. 지속 시간: 25초, 중복 발동 시 지속 시간이 갱신되며, 이름이 같은 패시브 효과끼리 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "月光骑士颂",
+        "desc2": "能量自动回复+20%。",
+        "desc4": "装备者为[支援]角色时，发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>会使全队角色造成的伤害提升18%，持续25秒，重复触发时刷新持续时间，同名被动效果之间不可叠加。"
+      },
+      "JA": {
+        "name": "月光騎士の讃歌",
+        "desc2": "エネルギー自動回復+20%。",
+        "desc4": "装備者が[支援]メンバーの場合、<color=#FFFFFF>『強化特殊スキル』</color>または<color=#FFFFFF>『終結スキル』</color>を発動すると、メンバー全員の与ダメージ+18%、継続時間25秒、重複して発動すると継続時間が更新される。同じパッシブ効果は重ね掛け不可。"
+      }
+    },
+    "33500": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitWhiteWaterBallad.png",
+      "EN": {
+        "name": "White Water Ballad",
+        "desc2": "<color=#F0D12B>Physical DMG</color> +10%",
+        "desc4": "When the equipper is within any <color=#FFFFFF>Ether Veil</color>, their CRIT Rate increases by 10%. After leaving the <color=#FFFFFF>Ether Veil</color>, this buff remains for 15s. If the equipper is an <color=#FFFFFF>Attack</color> character, activating an <color=#FFFFFF>Ether Veil</color> or extending an <color=#FFFFFF>Ether Veil</color>'s duration increases their CRIT Rate by 10% and ATK by 10% for 30s. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "물빛 노랫소리",
+        "desc2": "<color=#F0D12B>물리 피해</color>+10%",
+        "desc4": "착용자가 임의의 <color=#FFFFFF>[에테르 장막]</color> 중에 있을 때 자신의 치명타 확률이 10% 증가하며, <color=#FFFFFF>[에테르 장막]</color>에서 벗어난 후에도 해당 버프는 유지된다. 지속 시간: 15초. 착용자가 <color=#FFFFFF>[강공]</color> 캐릭터일 경우, <color=#FFFFFF>[에테르 장막]</color>을 발동하거나 <color=#FFFFFF>[에테르 장막]</color>의 지속 시간 연장 시, 자신의 치명타 확률이 10% 증가하고 공격력이 10% 증가한다. 지속 시간: 30초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "沧浪行歌",
+        "desc2": "<color=#F0D12B>物理伤害</color>+10%。",
+        "desc4": "装备者处于任意<color=#FFFFFF>[以太帷幕]</color>中时，自身暴击率提高10%，离开<color=#FFFFFF>[以太帷幕]</color>后，该增益效果仍然保留，持续15秒；装备者为<color=#FFFFFF>[强攻]</color>角色时，开启<color=#FFFFFF>[以太帷幕]</color>或延长<color=#FFFFFF>[以太帷幕]</color>的持续时间会使自身暴击率提升10%和攻击力提升10%，持续30秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "純白の行歌",
+        "desc2": "<color=#F0D12B>物理属性ダメージ</color>+10%。",
+        "desc4": "装備者が任意の<color=#FFFFFF>「エーテルベール」</color>効果を受けている時、自身の会心率+10%。<color=#FFFFFF>「エーテルベール」</color>終了後でも、この効果は15秒継続する。装備者が<color=#FFFFFF>[強攻]</color>メンバーの場合、<color=#FFFFFF>「エーテルベール」</color>を展開、または<color=#FFFFFF>「エーテルベール」</color>の継続時間を延長した際、自身の会心率+10%、攻撃力+10%、継続時間30秒、重複して発動すると継続時間が更新される。"
+      }
+    },
+    "33600": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitShiningAria.png",
+      "EN": {
+        "name": "Shining Aria",
+        "desc2": "<color=#FE437E>Ether DMG</color> +10%",
+        "desc4": "When the equipper's <color=#FFFFFF>Basic Attack</color> hits an enemy, their Anomaly Proficiency increases by 36, lasting 8s. Repeated triggers reset the duration. When any enemy on the field is Stunned, the equipper's DMG increases by 25% for 18s. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "빛의 아리아",
+        "desc2": "<color=#FE437E>에테르 피해</color>+10%",
+        "desc4": "착용자가 <color=#FFFFFF>[일반 공격]</color>으로 적 명중 시 자신의 이상 마스터리가 36pt 증가한다. 지속 시간: 8초, 중복 발동 시 지속 시간이 갱신된다. 전장 위 적이 그로기 상태에 진입할 시 착용자가 주는 피해가 25% 증가한다. 지속 시간: 18초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "流光咏叹",
+        "desc2": "<color=#FE437E>以太伤害</color>+10%。",
+        "desc4": "装备者发动<color=#FFFFFF>[普通攻击]</color>命中敌人时，自身异常精通提升36点，持续8秒，重复触发时刷新持续时间；当场上有敌人进入失衡状态时，装备者造成的伤害提升25%，持续18秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "流光のアリア",
+        "desc2": "<color=#FE437E>エーテル属性ダメージ</color>+10%。",
+        "desc4": "装備者の<color=#FFFFFF>『通常攻撃』</color>が敵に命中した時、自身の異常マスタリー+36Pt、継続時間8秒、重複して発動すると継続時間が更新される。フィールド上の敵がブレイク状態になった時、装備者の与ダメージ+25%、継続時間18秒、重複して発動すると継続時間が更新される。"
+      }
+    },
+    "33700": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitBunnyinWonderland.png",
+      "EN": {
+        "name": "Bunny in Wonderland",
+        "desc2": "HP +10%",
+        "desc4": "When the equipper is a Defense character: When the equipper launches an <color=#FFFFFF>EX Special Attack</color> or any squad member triggers a <color=#FFFFFF>Defensive Assist</color> or <color=#FFFFFF>Evasive Assist</color>, all squad members' DMG increases by 6%, stacking up to 3 times, lasting 25s. Stacks decay one at a time, and duration refreshes when gained or decayed. Passive effects of the same name do not stack."
+      },
+      "KO": {
+        "name": "이상한 나라의 눈토끼",
+        "desc2": "HP+10%",
+        "desc4": "[방어] 캐릭터가 장착 시, 착용자가 <color=#FFFFFF>[강화 특수 스킬]</color>을 시전하거나 임의의 파티원이 <color=#FFFFFF>[패링 지원]</color>, <color=#FFFFFF>[회피 지원]</color> 시전 시, 파티 내 모든 캐릭터가 주는 피해가 6% 증가한다. 최대 중첩: 3스택, 지속 시간: 25초, 스택은 순차적으로 감소하고, 획득 혹은 감소 시 지속 시간이 갱신되며, 이름이 같은 패시브 효과끼리 중첩되지 않는다."
+      },
+      "CHS": {
+        "name": "雪兔梦游仙境 ",
+        "desc2": "生命值+10%",
+        "desc4": "[防护]角色装备时：装备者发动<color=#FFFFFF>[强化特殊技]</color>或队伍中任意队友发动<color=#FFFFFF>[招架支援]</color>、<color=#FFFFFF>[回避支援]</color>时，全队角色造成伤害提升6%，最多叠加3层，持续25秒，层数逐层衰减，获得或者衰减时刷新持续时间，同名被动效果之间不可叠加。"
+      },
+      "JA": {
+        "name": "雪うさぎワンダーランド",
+        "desc2": "HP+10%",
+        "desc4": "[防護]メンバーが装備している場合、装備者が<color=#FFFFFF>『強化特殊スキル』</color>を発動、または任意のメンバーが<color=#FFFFFF>『パリィ支援』</color>、<color=#FFFFFF>『回避支援』</color>を発動した時、メンバー全員の与ダメージ+6%、最大3重まで重ね掛け可能、継続時間25秒。重数は1重ずつ減少し、獲得または減少時に継続時間が更新される。同じパッシブ効果は重ね掛け不可。"
+      }
+    },
+    "33800": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitNotesFromtheChained.png",
+      "EN": {
+        "name": "Notes From the Chained",
+        "desc2": "<color=#98EFF0>Ice DMG</color> +10%.",
+        "desc4": "When the equipper triggers <color=#FFFFFF>Abloom</color>, their Anomaly Proficiency increases by 48 for 30s; repeated triggers reset the duration. When the equipper triggers a <color=#FFFFFF>Freeze</color> effect, their All-Attribute Anomaly DMG and <color=#FFFFFF>Disorder</color> DMG increase by 16% for 30s; repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "수감자 수기",
+        "desc2": "<color=#98EFF0>얼음 속성 피해</color>+10%",
+        "desc4": "착용자가 <color=#FFFFFF>[난개]</color> 발동 시, 착용자의 이상 마스터리가 48pt 증가한다. 지속 시간: 30초, 중복 발동 시 지속 시간이 갱신된다. 착용자가 <color=#FFFFFF>[빙결]</color> 효과 발동 시, 착용자가 주는 모든 속성 이상 피해, <color=#FFFFFF>[혼돈]</color> 피해가 16% 증가한다. 지속 시간: 30초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "囚徒手记",
+        "desc2": "<color=#98EFF0>冰属性伤害</color>+10%。",
+        "desc4": "装备者触发<color=#FFFFFF>[异放]</color>时，装备者异常精通提升48点，持续30秒；重复触发时刷新持续时间；装备者触发<color=#FFFFFF>[冻结]</color>效果时，装备者造成的所有属性异常伤害、<color=#FFFFFF>[紊乱]</color>伤害提升16%，持续30秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "獄中の手記",
+        "desc2": "<color=#98EFF0>氷属性ダメージ</color>+10%。",
+        "desc4": "装備者が<color=#FFFFFF>「狂咲」</color>を発動させた時、装備者の異常マスタリー+48Pt、継続時間30秒、重複して発動すると継続時間が更新される。装備者が<color=#FFFFFF>「凍結」</color>効果を発動させた時、装備者が与える全属性状態異常ダメージと<color=#FFFFFF>「混沌」</color>ダメージ+16%、継続時間30秒、重複して発動すると継続時間が更新される。"
+      }
+    },
+    "33900": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitWutheringSalon.png",
+      "EN": {
+        "name": "Wuthering Salon",
+        "desc2": "<color=#A6C5FD>Wind DMG</color> +10%.",
+        "desc4": "When the equipper uses an <color=#FFFFFF>EX Special Attack</color>, their Anomaly Proficiency increases by 25, stacking up to 2 times, and lasting 40s; repeated triggers reset the duration. When the equipper triggers <color=#A6C5FD>Windswept</color>, their DMG increases by 18% for 40s. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "울부짖는 살롱",
+        "desc2": "<color=#A6C5FD>바람 속성 피해</color>+10%",
+        "desc4": "착용자가 <color=#FFFFFF>[강화 특수 스킬]</color> 시전 시, 착용자의 이상 마스터리가 25pt 증가한다. 최대 중첩: 2스택, 지속 시간: 40초, 중복 발동 시 지속 시간이 갱신된다. 착용자가 <color=#A6C5FD>[풍화]</color> 효과 발동 후, 착용자가 주는 피해가 18% 증가한다. 지속 시간: 40초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "呼啸沙龙",
+        "desc2": "<color=#A6C5FD>风属性伤害</color>+10%。",
+        "desc4": "装备者发动<color=#FFFFFF>[强化特殊技]</color>时，装备者异常精通提升25点，最多叠加2层，持续40秒，重复触发时刷新持续时间；装备者触发<color=#A6C5FD>[风化]</color>效果后，装备者造成的伤害提升18%，持续40秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "風鳴りのサロン",
+        "desc2": "<color=#A6C5FD>風属性ダメージ</color>+10%。",
+        "desc4": "装備者が<color=#FFFFFF>『強化特殊スキル』</color>を発動した時、装備者の異常マスタリー+25Pt、最大2重まで重ね掛け可能、継続時間40秒、重複して発動すると継続時間が更新される。装備者が<color=#A6C5FD>「風化」</color>効果を発動させた時、装備者の与ダメージ+18%、継続時間40秒、重複して発動すると継続時間が更新される。"
+      }
+    },
+    "34000": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitTheSkyAblaze.png",
+      "EN": {
+        "name": "The Sky Ablaze",
+        "desc2": "<color=#FE437E>Ether DMG</color> +10%.",
+        "desc4": "When the equipper is an <color=#FE437E>Ether</color> attribute Agent, their CRIT DMG increases by 30%. When the equipper uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Ultimate</color>, their ATK increases by 10% for 30s. Repeated triggers reset the duration."
+      },
+      "KO": {
+        "name": "새벽녘 여행기",
+        "desc2": "<color=#FE437E>에테르 피해</color>+10%",
+        "desc4": "착용자가 <color=#FE437E>에테르 속성</color> 에이전트일 때, 치명타 피해가 30% 증가한다. 착용자가 <color=#FFFFFF>[강화 특수 스킬]</color> 혹은 <color=#FFFFFF>[궁극기]</color> 시전 시, 착용자의 공격력이 10% 증가한다. 지속 시간: 30초, 중복 발동 시 지속 시간이 갱신된다."
+      },
+      "CHS": {
+        "name": "拂晓行纪",
+        "desc2": "<color=#FE437E>以太伤害</color>+10%。",
+        "desc4": "装备者为<color=#FE437E>以太属性</color>代理人时，暴击伤害提升30%；装备者发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[终结技]</color>时，装备者的攻击力提升10%，持续30秒，重复触发时刷新持续时间。"
+      },
+      "JA": {
+        "name": "夜明けの紀行",
+        "desc2": "<color=#FE437E>エーテル属性ダメージ</color>+10%。",
+        "desc4": "<color=#FE437E>エーテル属性</color>エージェントが装備した時、会心ダメージ+30%。装備者が<color=#FFFFFF>『強化特殊スキル』</color>または<color=#FFFFFF>『終結スキル』</color>を発動した時、自身の攻撃力+10%、継続時間30秒。重複して発動すると継続時間が更新される。"
+      }
+    },
+    "34100": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitFeatheredFate.png",
+      "EN": {
+        "name": "Feathered Fate",
+        "desc2": "Anomaly Proficiency +30",
+        "desc4": "When the equipper enters the battlefield or is switched in as the active character, they gain the following buff: Anomaly Proficiency increases by 50. If the equipper is a <color=#FFA9DD>Lumiflux</color> character, Attribute Anomaly DMG increases by 15%, lasting 15s.\nThis buff remains active while the equipper is off-field."
+      },
+      "KO": {
+        "name": "깃털에 얽힌 맹세",
+        "desc2": "이상 마스터리+30pt",
+        "desc4": "착용자가 전장에 진입하거나, 현재 조작 중인 캐릭터로 교체될 시, 버프 효과를 획득한다: 이상 마스터리가 50pt 증가하고, 착용자가 <color=#FFA9DD>루멘 속성</color>일 경우, 주는 속성 이상 피해가 15% 증가한다. 지속 시간: 15초, 착용자가 조작 중인 캐릭터가 아닐 때, 해당 버프 효과를 항시 보유한다."
+      },
+      "CHS": {
+        "name": "谶羽之誓",
+        "desc2": "异常精通+30点。",
+        "desc4": "装备者进入战场时，或被切换为当前操作中角色时，获得增益效果：异常精通提升50点，若装备者为<color=#FFA9DD>流明属性</color>，造成的属性异常伤害提升15%，持续15秒；\n当装备者为非操作中角色时，则始终持有该增益效果。"
+      },
+      "JA": {
+        "name": "契る翼の運命",
+        "desc2": "異常マスタリー+30Pt。",
+        "desc4": "装備者がフィールドに入場した時、または交代で操作中のメンバーになった時、以下のバフ効果を獲得する。\n異常マスタリー+50Pt。装備者が<color=#FFA9DD>流明属性</color>の場合、与える状態異常ダメージ+15%、継続時間15秒。\n装備者が操作中のメンバーでない時、このバフ効果は常時適用される。"
+      }
+    },
+    "34200": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitThornedRose.png",
+      "EN": {
+        "name": "Thorned Rose",
+        "desc2": "DEF +16%",
+        "desc4": "The equipper's DMG increases by 15%. When the equipper's initial DEF is at least 1,000/1,800, CRIT Rate increases by 8/16%."
+      },
+      "KO": {
+        "name": "가시 돋친 장미",
+        "desc2": "방어력+16%",
+        "desc4": "착용자가 주는 피해가 15% 증가한다. 착용자의 초기 방어력이 1000/1800pt 이상일 때, 치명타 확률이 8/16% 증가한다."
+      },
+      "CHS": {
+        "name": "荆棘玫瑰",
+        "desc2": "防御力+16%。",
+        "desc4": "装备者造成的伤害提升15%，装备者初始防御力大于等于1000/1800点时，暴击率提升8/16%"
+      },
+      "JA": {
+        "name": "棘まとう薔薇",
+        "desc2": "防御力+16%。",
+        "desc4": "装備者の与ダメージ+15%。装備者の開幕防御力が1000Pt/1800Pt以上の時、会心率+8%/16%。"
+      }
+    },
+    "34300": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitMonumentoftheStar.png",
+      "EN": {
+        "name": "Monument of the Star",
+        "desc2": "DEF +16%",
+        "desc4": "The equipper's CRIT Rate increases by 12%. When the equipper deals Fire Sharp DMG, they ignore 20% of the enemy's DEF."
+      },
+      "KO": {
+        "name": "별의 비석",
+        "desc2": "방어력+16%",
+        "desc4": "착용자의 치명타 확률이 12% 증가하고, 착용자가 불 속성 예리 피해를 줄 때 적의 방어력 20%를 무시한다."
+      },
+      "CHS": {
+        "name": "星之碑",
+        "desc2": "防御力+16%。",
+        "desc4": "装备者的暴击率提升12%，装备者造成<color=#FF5521>火属性锐化伤害</color>时，无视敌人20%防御力。"
+      },
+      "JA": {
+        "name": "星の碑",
+        "desc2": "防御力+16%。",
+        "desc4": "装備者の会心率+12%。装備者が炎属性鋭撃ダメージを与えた時、敵の防御力を20%無視する。_JP0F"
+      }
+    },
+    "34400": {
+      "icon": "UI/Sprite/A1DynamicLoad/IconSuit/UnPacker/SuitBloodwingNocturne.png",
+      "EN": {
+        "name": "Bloodwing Nocturne",
+        "desc2": "Energy Regen +20%",
+        "desc4": "The equipper's CRIT DMG increases by 30%, and Daze dealt by attacks increases by 5%. If the equipper is a Stun character, using an EX Special Attack or Chain Attack while their CRIT Rate is greater than or equal to 50% increases all squad members' Sharp DMG dealt by 8% for 25s. Repeated triggers reset the duration. Only one instance of this effect can exist in the same squad."
+      },
+      "KO": {
+        "name": "붉은 날개의 야상곡",
+        "desc2": "에너지 자동 회복+20%",
+        "desc4": "착용자의 치명타 피해가 30% 증가하고, 공격으로 주는 그로기 수치가 5% 증가한다. 착용자가 [격파] 캐릭터일 때, <color=#FFFFFF>[강화 특수 스킬]</color> 혹은 <color=#FFFFFF>[콤보 스킬]</color> 시전 시 자신의 치명타 확률이 50% 이상이면 파티 내 모든 캐릭터가 주는 예리 피해가 8% 증가한다. 지속 시간: 25초, 중복 발동 시 지속 시간이 갱신되며, 해당 효과는 전체 파티에서 하나만 유효하다."
+      },
+      "CHS": {
+        "name": "赤翼夜曲",
+        "desc2": "能量自动回复+20%。",
+        "desc4": "装备者暴击伤害提升30%，攻击造成的失衡值提升5%。装备者为[击破]角色时，发动<color=#FFFFFF>[强化特殊技]</color>或<color=#FFFFFF>[连携技]</color>时若自身暴击率大于等于50%，会使全队角色造成的锐化伤害提升8%，持续25秒，重复触发时刷新持续时间，该效果全队唯一。"
+      },
+      "JA": {
+        "name": "紅き翼の夜想曲",
+        "desc2": "エネルギー自動回復+20%。",
+        "desc4": "装備者の会心ダメージ+30%、攻撃が与えるブレイク値+5%。装備者が[撃破]メンバー、かつ<color=#FFFFFF>『強化特殊スキル』</color>または<color=#FFFFFF>『連携スキル』</color>を発動時、自身の会心率が50%以上の場合、メンバー全員が与える鋭撃ダメージ+8%、継続時間25秒、重複して発動すると継続時間が更新される。該当効果はチーム内でひとつしか有効にならない。"
+      }
+    }
+  }
+}

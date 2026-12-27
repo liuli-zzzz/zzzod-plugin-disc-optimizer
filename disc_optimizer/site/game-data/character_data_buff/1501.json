@@ -1,0 +1,63 @@
+[
+  {
+    "id": "1501_talent_1_ether_buildup_res",
+    "name": "影画1-元气声浪-以太异常积蓄抗性降低",
+    "description": "爱芮的[普通攻击]、[特殊技]、[强化特殊技]对敌人造成伤害时，无视目标10%的以太异常积蓄抗性。",
+    "source": "TALENT",
+    "target": { "target_enemy": true },
+    "in_combat_stats": { "ETHER_ANOM_BUILDUP_RES_": -0.1 },
+    "out_of_combat_stats": {},
+    "conversion": null,
+    "trigger_conditions": "爱芮造成伤害时",
+    "max_stacks": 1
+  },
+  {
+    "id": "1501_talent_2_def_ign",
+    "name": "影画2-梦幻节拍-无视防御",
+    "description": "爱芮攻击和触发[异放]时无视目标16%防御力。",
+    "source": "TALENT",
+    "target": { "target_self": true },
+    "in_combat_stats": { "DEF_IGN_": 0.16 },
+    "out_of_combat_stats": {},
+    "conversion": null,
+    "trigger_conditions": "攻击和触发[异放]时",
+    "max_stacks": 1
+  },
+  {
+    "id": "1501_talent_2_def_ign_extra",
+    "name": "影画2-梦幻节拍-妄想时刻额外无视防御",
+    "description": "在[妄想时刻]持续时间内，爱芮攻击和触发[异放]时额外无视目标8%防御力。",
+    "source": "TALENT",
+    "target": { "target_self": true },
+    "in_combat_stats": { "DEF_IGN_": 0.08 },
+    "out_of_combat_stats": {},
+    "conversion": null,
+    "trigger_conditions": "[妄想时刻]持续时间内，攻击和触发[异放]时",
+    "max_stacks": 1
+  },
+  {
+    "id": "1501_talent_6_normal_ult_dmg",
+    "name": "影画6-构造体之梦-普攻/终结技伤害提升",
+    "description": "爱芮进入[妄想时刻]后将不会退出，强化版[普通攻击：绝对音准]和[终结技]造成的以太伤害提升40%。",
+    "source": "TALENT",
+    "target": { "target_self": true },
+    "in_combat_stats": { "NORMAL_ATK_DMG_": 0.4, "ULTIMATE_ATK_DMG_": 0.4 },
+    "out_of_combat_stats": {},
+    "conversion": null,
+    "trigger_conditions": "处于[妄想时刻]时",
+    "max_stacks": 1
+  },
+  {
+    "id": "1501_core_passive_anom_prof",
+    "name": "核心被动-控场核心-异常精通提升",
+    "description": "爱芮的异常精通提升90点。",
+    "source": "CORE_PASSIVE",
+    "target": { "target_self": true },
+    "in_combat_stats": {},
+    "out_of_combat_stats": { "ANOM_PROF": 90 },
+    "conversion": null,
+    "trigger_conditions": "常驻",
+    "max_stacks": 1,
+    "stack_mode": "full_only"
+  }
+]

@@ -1,0 +1,7 @@
+packages:
+  - '.'
+
+# Explicitly keep installation scripts disabled for these prebuilt dependencies.
+allowBuilds:
+  esbuild: false
+  vue-demi: false

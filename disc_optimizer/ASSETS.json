@@ -1,0 +1,614 @@
+{
+  "BangbooEous.webp": {
+    "sha256": "8aa09c3c97d3bcc8eab3508b3e6736a626a362389353d2ed4ce16f2bcd049b19",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/842"
+  },
+  "IconLuminous.webp": {
+    "sha256": "b50475e2afeb279705a247eaaa9e0461bcb46b33b41073dfa68b36b06e959339",
+    "source": "https://wiki.hoyolab.com/pc/zzz/aggregate/8"
+  },
+  "IconRole1601.webp": {
+    "sha256": "c2e235edfb203897fd22a1a1319c3307b521195c6c361b40f702b2e59344bc73",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2290/detail"
+  },
+  "IconRole1611.webp": {
+    "sha256": "13c5f8a5e24de829a2b2a3d60485159f656b8ec9f0312eb4d3b13028e6b0e24e",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2145/detail"
+  },
+  "IconRole1631.webp": {
+    "sha256": "8d63c8ea3c9ffab303da0497ba0b75f06ba77a0dd44d50fa4e29ef11338f3b6c",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2217/detail"
+  },
+  "IconRole1641.webp": {
+    "sha256": "79423b043545a3a9883239861ef26122bbc494a9d1122bd9e4993f9811964a61",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2216/detail"
+  },
+  "IconRole1651.webp": {
+    "sha256": "37aca1c61e0a42807bc299eb50f551348f2f6858436881cdf8dd7ba16eb6b819",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2296/detail"
+  },
+  "IconRole1661.webp": {
+    "sha256": "ca6805f25d5c4e027b24212e7b45f2a3ba376ee7df42ee815efc6d4138850233",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2293/detail"
+  },
+  "IconRole59.webp": {
+    "sha256": "3efb020d3fe3bdd89a1913ecfd7dfd0cb059f599df33aff75b8cdaee35c655d3",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1852/detail"
+  },
+  "IconRole60.webp": {
+    "sha256": "b737431b94c9560e00cf71fe9c971c3757f236b9be87de0020fcc8832dd1bd2a",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1861/detail"
+  },
+  "IconRole61.webp": {
+    "sha256": "293027a493a12b51d42b34c5e9c649d87a68c017a97f7b53d9ee7acaf1c68f19",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1926/detail"
+  },
+  "IconRole62.webp": {
+    "sha256": "0a9db5777aca132195330decc12e4b056ebe4ca4680be59aed1acfffe5b5000a",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1927/detail"
+  },
+  "IconRole63.webp": {
+    "sha256": "53cadb8316787d9f1fa138e0b237315e5cc1b1e7afe8aa81454b93f643160a5a",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1958/detail"
+  },
+  "IconRole64.webp": {
+    "sha256": "775c5501df0826944013d03535111415dba809694f36c2761ed164e12e6d0723",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1960/detail"
+  },
+  "IconRole65.webp": {
+    "sha256": "fd419c3ca26955fc18db99ee9421130c3e640d75bb32d07bdf64b62484099587",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1962/detail"
+  },
+  "IconRole66.webp": {
+    "sha256": "74ac119caafe748487b9ea4ad8fb3109d78ca448ed4cd7d1edc7325a855fb948",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2079/detail"
+  },
+  "IconRole67.webp": {
+    "sha256": "1a71f5d250ccf3ffb2d66eb316016bae22743d6671f353ed468186c63e0625d2",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2076/detail"
+  },
+  "IconRole68.webp": {
+    "sha256": "3495148798bfd0508ae4f1fa3c9dcc8e2bdc8a28ec4d4d9fd489ce8417a8acdb",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2152/detail"
+  },
+  "IconRoleCircle1601.webp": {
+    "sha256": "ed589e3746f03b7c44c65073953e1a1a0fa249dd4b42a0e917b1d69ee0cd85dc",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle1611.webp": {
+    "sha256": "709bc666ea202eb44c4cbfeaa6f5014ee3aedd528e535ec306fa38292574b86c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle1631.webp": {
+    "sha256": "61023b777794b2df760efb0d39f8cff6851e1d38ea1c2f97c19ad502cfa0e494",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle1641.webp": {
+    "sha256": "bc55b4eb82830a9dedab6efb28b6d370612a3b4c002eb5b641c99a4e8ca547dc",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle1651.webp": {
+    "sha256": "02406f0a80f4b766114f9a976a4a821c5532c167b5c304258bee61cc3b1b522c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle1661.webp": {
+    "sha256": "24eff3e88e248b3a009c75b46494e6d44e9504269eb99db5cdec8318228ad11c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle59.webp": {
+    "sha256": "5bd3dae7f355e0204f4927a65590febad99c62368106e6d4785841ebd439867e",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle60.webp": {
+    "sha256": "d8fed0362fd8b4d18283d0d6aadd6d0b083e8c4e4361ce7313fb8ff264a6634c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle61.webp": {
+    "sha256": "790890d1457a428508a7df0b17633766207d27799367687784de080d7d788625",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle62.webp": {
+    "sha256": "3e254c1793be4a6c2f3a535811c8d8ce6c5b51f50446df11e9555a2fb95bb157",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle63.webp": {
+    "sha256": "7fa1b8da50c9d1539ef04e80b94098d126a52ede20d3e68839582bf3ff642317",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle64.webp": {
+    "sha256": "95b0222fba5fbec2940fd4941b90585b4e9ffc55b03c9a6faf14b0499e3452eb",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle65.webp": {
+    "sha256": "03a8fcb0469d94fbb261b28660289aa7802a60e4cd131da63c7f2c7ed264e6ed",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle66.webp": {
+    "sha256": "1c6fb6e70d872b2789f08bbb2dbd2d9b516c0fec056acb9b76eee441e3f674ec",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle67.webp": {
+    "sha256": "bc21fb90a35010dc9726e6939f10b72a84e6e539fcc0a9cc80f7c2ed71f88e1f",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCircle68.webp": {
+    "sha256": "83504a664c74c5995fcb78b58bb2349ced89e51071b268b2773250e40dec95a0",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "IconRoleCrop1601.webp": {
+    "derived_from": "IconRole1601.webp",
+    "sha256": "ba7c4117387e7b6dcaff4698636071d4b2f8c0c2013387cbdb5f14762d22b9b7",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2290/detail"
+  },
+  "IconRoleCrop1611.webp": {
+    "derived_from": "IconRole1611.webp",
+    "sha256": "35d140de9c10b43468cb15c615562ded097fb87b9af776672b46d45a50ff9248",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2145/detail"
+  },
+  "IconRoleCrop1631.webp": {
+    "derived_from": "IconRole1631.webp",
+    "sha256": "e3d5eaeba32335fa961d1510f921b41519382597f23f60b84e82a2be0212476b",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2217/detail"
+  },
+  "IconRoleCrop1641.webp": {
+    "derived_from": "IconRole1641.webp",
+    "sha256": "f95ccaaa9a5bb0d13673abd7bab597ecd3828bde478efc7f004f0711cc5c728b",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2216/detail"
+  },
+  "IconRoleCrop1651.webp": {
+    "derived_from": "IconRole1651.webp",
+    "sha256": "b8148128a585b0266772f7b2d0d85653022379c1bcc57758c361c6731fd99a0b",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2296/detail"
+  },
+  "IconRoleCrop1661.webp": {
+    "derived_from": "IconRole1661.webp",
+    "sha256": "53cbf557708c91e3df7ae00c24f2a2e00771b1d84b194476cfcc17fd9ff587d3",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2293/detail"
+  },
+  "IconRoleCrop59.webp": {
+    "derived_from": "IconRole59.webp",
+    "sha256": "d74f4000b692fad964a5b930f1da75c56571af7ab7ec75e2b1bfe4b4c058b7cd",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1852/detail"
+  },
+  "IconRoleCrop60.webp": {
+    "derived_from": "IconRole60.webp",
+    "sha256": "d1673f400a479676bc3d9923a5ca0483c4c83633031f889a5755df8c7d997419",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1861/detail"
+  },
+  "IconRoleCrop61.webp": {
+    "derived_from": "IconRole61.webp",
+    "sha256": "19a32b8c8efe8d320b9c393bf5cf4c05e9a46b367954da7fbc3cdbba2c5a075c",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1926/detail"
+  },
+  "IconRoleCrop62.webp": {
+    "derived_from": "IconRole62.webp",
+    "sha256": "2afe08c3f63e54307f623a6455df69a2921149025dde88ff46dafaa59335ba4f",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1927/detail"
+  },
+  "IconRoleCrop63.webp": {
+    "derived_from": "IconRole63.webp",
+    "sha256": "bcc8b286fee169c79e9764e47aa337009b1bcdb8d55862f6e64dcec3f12b5711",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1958/detail"
+  },
+  "IconRoleCrop64.webp": {
+    "derived_from": "IconRole64.webp",
+    "sha256": "83a8ecea56f85cb7a801c5575a15cfa83392d8fa5d55f8f911502ac736af71bf",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1960/detail"
+  },
+  "IconRoleCrop65.webp": {
+    "derived_from": "IconRole65.webp",
+    "sha256": "24c7897cf2ac41196f6391c1ebb6a1f8690f7619cac3130e4234bef2f75e502e",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1962/detail"
+  },
+  "IconRoleCrop66.webp": {
+    "derived_from": "IconRole66.webp",
+    "sha256": "0240d0713620c2d231dda8cbd6c01f5084762be2284b3e49e03591772800d98e",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2079/detail"
+  },
+  "IconRoleCrop67.webp": {
+    "derived_from": "IconRole67.webp",
+    "sha256": "217e609f216f738c07e3fc6b873527baf786af2cf41fa798ad650c537f23f1d4",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2076/detail"
+  },
+  "IconRoleCrop68.webp": {
+    "derived_from": "IconRole68.webp",
+    "sha256": "35ba22ea80c27e57f491d5e2a8ff102dd7d4abd55e9d6464a92336bff8b04b0a",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2152/detail"
+  },
+  "IconVanguard.webp": {
+    "sha256": "e174bd7a541bcaba4a3341fe684de859ca69abf06f8d22f126d9698e4519a959",
+    "source": "https://wiki.hoyolab.com/pc/zzz/aggregate/8"
+  },
+  "IconWind.webp": {
+    "sha256": "d99934e73ef11c8f6b0f8903e5366183e6240a2772ca169c4c8bc11884ff2ee0",
+    "source": "https://wiki.hoyolab.com/pc/zzz/aggregate/8"
+  },
+  "SuitBloodwingNocturne.webp": {
+    "sha256": "df3bc96954c7c735329805af1cd2a1eee46ec8f8ad4829c1e1399f9c7b590305",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1243"
+  },
+  "SuitBunnyinWonderland.webp": {
+    "sha256": "2d36c5b9256e3fc90ee8fa4747bd4a8e24fd4416c41da57c96c6f8a44152fb93",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1069"
+  },
+  "SuitFeatheredFate.webp": {
+    "sha256": "8e5f7751084eeaa0eb0c4d80fde04dcaa0776da4a947a0bdb421e692f4af1b20",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1176"
+  },
+  "SuitMonumentoftheStar.webp": {
+    "sha256": "d1610e4c0f42159d9db568a1d29a137744cca7ffaede25dac6aee046ebd77657",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1244"
+  },
+  "SuitNotesFromtheChained.webp": {
+    "sha256": "577d405001043ef9f5f6a2aef3843b0941749fa8db9dc4480ee676476b52ac3b",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1070"
+  },
+  "SuitTheSkyAblaze.webp": {
+    "sha256": "a21809c5efc30f2d5734cef3388ed63ba081419864aae3b096c06d129f4039b9",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1109"
+  },
+  "SuitThornedRose.webp": {
+    "sha256": "6901438e1c782fb57e0c49ff8c704183add926ef3b298b9255999b83eaa7a1f5",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1177"
+  },
+  "SuitWutheringSalon.webp": {
+    "sha256": "c75903237cbbe08d6dc13c4c1f7f0f9b7bad786f85f687effccd304b32a83fbd",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1108"
+  },
+  "Weapon_A_Common_17.webp": {
+    "sha256": "459d8cfc10339806d326f083cae91c9865b1f9e9beb0e051796764b83ce9f6b5",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2200/detail"
+  },
+  "Weapon_A_Common_18.webp": {
+    "sha256": "2f8b924afac0d9408e16fb423e7b9183aeb1f23337c91d8964d908ea1cb01637",
+    "source": "https://wiki.hoyolab.com/pc/zzz/entry/1106"
+  },
+  "Weapon_A_Common_20.webp": {
+    "sha256": "7b19f64292e514fe850813bc0a2428ce4bc8d76dd2dcb9776fa7e55a8203f100",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1922/detail"
+  },
+  "Weapon_A_Common_21.webp": {
+    "sha256": "5c606cba4f8a01e47b5ae8b2503827fec2f3963864bfa3719e6cc3084be40330",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2189/detail"
+  },
+  "Weapon_A_Common_22.webp": {
+    "sha256": "4e3955e40b0b8fee714de67ee472aaa506bb3cdb46d77a782a9d996f6265b8be",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2291/detail"
+  },
+  "Weapon_B_Common_16.webp": {
+    "sha256": "878a32dfb72dff50d805b6d1dec3b11ee89a7ce9ad222f593074354f6093e669",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2190/detail"
+  },
+  "Weapon_S_1511.webp": {
+    "sha256": "fd13bb9a0b68dab53f123ccdbed42a1fa13d19365ba20135777e024c20602543",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1908/detail"
+  },
+  "Weapon_S_1521.webp": {
+    "sha256": "e90d3379feaa27887c5d1f7c5cedf1be8bdfb90be56525328a13872851f4661b",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1941/detail"
+  },
+  "Weapon_S_1531.webp": {
+    "sha256": "5f63938cd9bdbdd877df4532a1f12f178766d190f54ce29d6565d0ac324641ec",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2002/detail"
+  },
+  "Weapon_S_1541.webp": {
+    "sha256": "cd779294a1483cf40b9551e91102eea18cf9c4955fafa43cf1f069d29d47d778",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/1964/detail"
+  },
+  "Weapon_S_1561.webp": {
+    "sha256": "b52266d07c9a072c3bc060644ba52cbd9136e43cf458a1d812eb5867118a7565",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2030/detail"
+  },
+  "Weapon_S_1571.webp": {
+    "sha256": "a7f10123744edd240de4ba6c16518a87f81ac03bc6b7b72346d286918ff44263",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2088/detail"
+  },
+  "Weapon_S_1581.webp": {
+    "sha256": "ccb64bd070710b2a70d0f180ead1438729b721a264b3a66dab36ef9ded57b6af",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2109/detail"
+  },
+  "Weapon_S_1591.webp": {
+    "sha256": "8a4d48b3441086d08b5f65329689721bdb66259e06c26c31caf4e15cef156a14",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2162/detail"
+  },
+  "Weapon_S_1601.webp": {
+    "sha256": "310e7cb5b975905403fe1305055b9e8354305920a7ddd5674e4949305ed134bd",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2330/detail"
+  },
+  "Weapon_S_1611.webp": {
+    "sha256": "cf6da5386754162cfc06a0fb736c40f9159ea3b79a691e684c7c0169cec621b6",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2188/detail"
+  },
+  "Weapon_S_1621.webp": {
+    "sha256": "a8221a8f7f946491f59be4b1f5acf2864d7a8dd7350fd0ea84af2dd063c02d5d",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2234/detail"
+  },
+  "Weapon_S_1631.webp": {
+    "sha256": "92e0c9a0a089159e21ea427c7acd7698e3009b3283abf17bb500ebf63fe83f51",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2305/detail"
+  },
+  "Weapon_S_1641.webp": {
+    "sha256": "ffeaf10ecfb744120f9ef60e753ce4aef90e08da3a62fb3b825f4ed1d17a5161",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2259/detail"
+  },
+  "Weapon_S_1651.webp": {
+    "sha256": "1c8f039a22405de1ab7eb2937cef2d082f86b78d4b91a144e35c712e8b63ba4a",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2396/detail"
+  },
+  "Weapon_S_1661.webp": {
+    "sha256": "2a0c5303e3cf82f9aa49389116a69319475c64025633c38105308bf5a9079acb",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2333/detail"
+  },
+  "Weapon_S_Common_04.webp": {
+    "sha256": "903d1f0136ae871939dd68fcde4ab0409a0df78d4c7c0596ca9e41b1273d5a90",
+    "source": "https://baike.mihoyo.com/zzz/wiki/content/2031/detail"
+  },
+  "scanner/assets/ui/tab_drive.png": {
+    "sha256": "8587308bc8201bd7f93dc5c288b670f96ea9bd44ada14d8a705347623ae311dc",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/ui/tab_wengine.png": {
+    "sha256": "4383652bbc593e35dfaff7e214bf0f4205df2a5d95cd36f5f058b571efbf250d",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle01.webp": {
+    "sha256": "63174fb48f00a3e6a4183c51782ffd37d25058bfc3f24fc683192af27f477d2d",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle05.webp": {
+    "sha256": "2f61aa1309d27d2e4cb16efb7b00323776510c0a59424a5a3c891def3668d12c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle09.webp": {
+    "sha256": "c34a9594e18b4e9323fffdcdf4044ed4fcb3865442d02ca53e5206d1953fd3e7",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle10.webp": {
+    "sha256": "665b5685bd0f5032593f44a1e2b4fcc944a37a606b980d522122af7bd33a8b7e",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle11.webp": {
+    "sha256": "15476e60386c5d31748555c7485fa05b265ff1cc4f3933a5f4566a45dc1a82a7",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle12.webp": {
+    "sha256": "d1823de6cb053cad568bf87da699d03ff361dbb78758f9fa2dce9cf23c519f6b",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle13.webp": {
+    "sha256": "4ba1646ff99320d668432a8e0e6c8ece06f087fab4b802abb573ea5ed2d16fc2",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle14.webp": {
+    "sha256": "006256607ca7418749c757184cd803f5af19bd870d1dad8e2da37cb308ce30ec",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle15.webp": {
+    "sha256": "50c7a42a36518d7ef2fc7386650d2e40f4bc9e6a8645a3c407f0eda6660ce03d",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle16.webp": {
+    "sha256": "0a37c4bb8335d0e302961f06531e52fd0af13e44aa75224334d1f9a4ad554ec4",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle1601.webp": {
+    "sha256": "ed589e3746f03b7c44c65073953e1a1a0fa249dd4b42a0e917b1d69ee0cd85dc",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle1611.webp": {
+    "sha256": "709bc666ea202eb44c4cbfeaa6f5014ee3aedd528e535ec306fa38292574b86c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle1631.webp": {
+    "sha256": "61023b777794b2df760efb0d39f8cff6851e1d38ea1c2f97c19ad502cfa0e494",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle1641.webp": {
+    "sha256": "bc55b4eb82830a9dedab6efb28b6d370612a3b4c002eb5b641c99a4e8ca547dc",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle1651.webp": {
+    "sha256": "02406f0a80f4b766114f9a976a4a821c5532c167b5c304258bee61cc3b1b522c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle1661.webp": {
+    "sha256": "24eff3e88e248b3a009c75b46494e6d44e9504269eb99db5cdec8318228ad11c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle17.webp": {
+    "sha256": "42a55cc76036cb3b83ff4367dd631570cfc10dea77a6363d3f2abb9dd74ea6b6",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle18.webp": {
+    "sha256": "fc4e83eb064906bf4f553e8afc41fafff26a660d79a0ef9fd7b4357f50c9c679",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle20.webp": {
+    "sha256": "a51e896efa9e8e92aa15b81f9293dfb143329c4d552a47b5f7911b6de119395c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle21.webp": {
+    "sha256": "050c19be95d56da1cc355e5555cfa00a389b84c80463d008d33d83b29a1d0947",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle22.webp": {
+    "sha256": "8408dfb039ac0a0df92d8ad43a1eb6becab19a9a67e12ff37079785d2185581b",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle23.webp": {
+    "sha256": "62873c6807b9e4384ef760dacd1bac18d1d1713d82e8b1796133260f8dc33c9b",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle24.webp": {
+    "sha256": "3c9ad88fa3baed1292da62e9c007c61e7e6377cac6917a41b8bf5cdcdd476508",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle25.webp": {
+    "sha256": "1d6ff69ca9139975e4adb63dc6719158110a6228c835fcd5a55ae36b00d7daf6",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle26.webp": {
+    "sha256": "b088d78aaec30cb0cabe1f5e369d5513409498c6284f790f0d398995867abff1",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle27.webp": {
+    "sha256": "b46e62648a92cf374334c3a8b2bdb35e60a14d06d87fe09f011aa0a180e2b3ad",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle28.webp": {
+    "sha256": "6c7ab05e3dc10d85daed0075c648d7fdcd1cd1aa6ea2d77fba1aa30b6b29a0fe",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle29.webp": {
+    "sha256": "fb32995d3b2b3c1e76053a23c1ddbca5ed21c99afddbc7287e02dac501236875",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle30.webp": {
+    "sha256": "1287af41d2339df058dfdad1a3f524d9d28a40b5d351ce741c2e23421ac1becf",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle31.webp": {
+    "sha256": "af53ca1257070ef5f2e20cfd0c1636e1d33ca5e0387cb60e1155131b1146f546",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle32.webp": {
+    "sha256": "d707f5ae47fc6434296820c66d3da1fad489e5c7f678157ddc431c7473163014",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle35.webp": {
+    "sha256": "100d9c1d2c93ab30ff9abe551a77962ee7c46cab36081998881e7ad31efdb285",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle36.webp": {
+    "sha256": "a3a46cdc5a16fb014e7a5d61650c63735c61fd7fd8e398fbc912111621fddeed",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle37.webp": {
+    "sha256": "d637501d9c0b62fc086a10e1605ca6941a4f51baaed7355add1e779d01825631",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle38.webp": {
+    "sha256": "341b2f8fb017fcf6f32511d8453c7f7f43bc1627ef15a2377062b5516c19cb2c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle39.webp": {
+    "sha256": "c5a1e4182404171c0c1e6c1f7657d80782307baa0377a919926126aa98948c99",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle40.webp": {
+    "sha256": "97020ee701bacd1965ce6aa6897c157bd9e5572bbd6ca14b11365245db7f43fa",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle41.webp": {
+    "sha256": "4996999b96caafbc5ca7cb0d4d1a37140c27bda8c66d4a814953b9db4f1cdbcd",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle42.webp": {
+    "sha256": "f7ed589d91d978b9b18289b5bcbf4cc05207ec39fe433ece215e2aaf04cb979f",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle43.webp": {
+    "sha256": "25c88220c9114c44f78bec89f4c9b49268dd3daaf74aabddabbf861fa5b89772",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle44.webp": {
+    "sha256": "921816d634ae16c11ec3e56fa95ad28b729afa19f20d268fe7471cb98b310a06",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle45.webp": {
+    "sha256": "2bc04b2c8b41dc08c0d43f62fe905c2c3951fc83329660d712267ef8aca2fb3c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle46.webp": {
+    "sha256": "bc2c449cdc89a4481cb5a27522a921916283ef644c069abe335eeeaef6c8c171",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle47.webp": {
+    "sha256": "f15db57e9589acd4ca81628ac04c1e63b7e5f65a2b34c647fac5d70eafe3f393",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle48.webp": {
+    "sha256": "21305d2b50afef6e39fc06bbd1d5eb479acfd24a65b2d4e07ed660febe0e9a20",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle49.webp": {
+    "sha256": "5b5ac1fe0db4a5c8da696f4c962b22e84e1d36d6c5bd85f85429f82851f6dc7d",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle50.webp": {
+    "sha256": "5cd3aad4238abedf49fd03cd08364c3da7378a1a9cab356839bd923606b2aa14",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle51.webp": {
+    "sha256": "11c56747b5eeff4ab6ab60605ed823b848bb2d779cd421a5a06dbff0797ed9d2",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle52.webp": {
+    "sha256": "f612a7e9ee51f6bb967892fb10f04191eb425d1e7dfe799e449c3cfb5840ad05",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle53.webp": {
+    "sha256": "8c326037e9a68f44f015df695123c42c70b926adc613910b7aa5f49830656cab",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle54.webp": {
+    "sha256": "837c1d8fa0799778358d98e70b2865607436aee814e7b448cb4c1bce654c0465",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle55.webp": {
+    "sha256": "2801941eb6086439ae7120af68da435ac09992716bb24fdbce0a1965cceb2eed",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle56.webp": {
+    "sha256": "728d4008f2b3c81ed2550ced8790118b48aa27a0ace3157ef385583cf2e107d0",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle57.webp": {
+    "sha256": "f42ebc28b2bccc4ffc1e3f02ce4914e0fefd5b4f7df4ebb93b569d5391bdd369",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle58.webp": {
+    "sha256": "04cdf0d0b9060c2bf1fe6a33ab35c1155d8c3bc695c7be25baa2b49397c44ec0",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle59.webp": {
+    "sha256": "5bd3dae7f355e0204f4927a65590febad99c62368106e6d4785841ebd439867e",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle60.webp": {
+    "sha256": "d8fed0362fd8b4d18283d0d6aadd6d0b083e8c4e4361ce7313fb8ff264a6634c",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle61.webp": {
+    "sha256": "790890d1457a428508a7df0b17633766207d27799367687784de080d7d788625",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle62.webp": {
+    "sha256": "3e254c1793be4a6c2f3a535811c8d8ce6c5b51f50446df11e9555a2fb95bb157",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle63.webp": {
+    "sha256": "7fa1b8da50c9d1539ef04e80b94098d126a52ede20d3e68839582bf3ff642317",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle64.webp": {
+    "sha256": "95b0222fba5fbec2940fd4941b90585b4e9ffc55b03c9a6faf14b0499e3452eb",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle65.webp": {
+    "sha256": "03a8fcb0469d94fbb261b28660289aa7802a60e4cd131da63c7f2c7ed264e6ed",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle66.webp": {
+    "sha256": "1c6fb6e70d872b2789f08bbb2dbd2d9b516c0fec056acb9b76eee441e3f674ec",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle67.webp": {
+    "sha256": "bc21fb90a35010dc9726e6939f10b72a84e6e539fcc0a9cc80f7c2ed71f88e1f",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  },
+  "scanner/assets/wiki_data/icons/IconRoleCircle68.webp": {
+    "sha256": "83504a664c74c5995fcb78b58bb2349ced89e51071b268b2773250e40dec95a0",
+    "source": "https://github.com/idk500/zzzod-plugin-inventory-scan"
+  }
+}

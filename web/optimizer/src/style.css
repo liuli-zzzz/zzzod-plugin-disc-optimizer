@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: fantasy --default, halloween --prefersdark; }
+
+:root {
+  --rarity-s-color: #ea580c;
+  --rarity-a-color: #9333ea;
+  --rarity-b-color: #6b7280;
+  --rarity-s-gradient-start: #6E5153;
+  --rarity-s-gradient-end: #E3A755;
+  --rarity-a-gradient-start: #4F2D74;
+  --rarity-a-gradient-end: #6A5983;
+}
+
+/* Keep rank visible even when the portrait covers the entire card. */
+.agent-rank { --rank-edge: #a16aea; --rank-fill: #e5d2ff; --rank-ink: #52208a; }
+.agent-rank[data-rank="S"] { --rank-edge: #e4a31a; --rank-fill: #ffda74; --rank-ink: #633900; }
+.agent-rank .agent-caption {
+  border-top: 3px solid var(--rank-edge);
+  background: color-mix(in srgb, var(--rank-edge) 14%, var(--color-base-100));
+}
+.agent-rank .agent-badge {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 1.45em;
+  height: 1.45em;
+  border-radius: 5px;
+  background: var(--rank-fill);
+  color: var(--rank-ink);
+  font-weight: 900;
+  font-style: italic;
+  line-height: 1;
+}
+.agent-caption .agent-badge { font-size: 12px; }
+.agent-header { background-image: linear-gradient(100deg, color-mix(in srgb, var(--rank-edge) 17%, transparent), transparent 65%); }
+.agent-rank.agent-selected, .agent-rank .agent-avatar { outline: 3px solid var(--rank-edge); outline-offset: 2px; }
+.agent-rank.agent-selected .agent-caption { background: var(--rank-fill); color: var(--rank-ink); }
+.agent-rank.agent-selected .agent-caption h3 { color: inherit; }

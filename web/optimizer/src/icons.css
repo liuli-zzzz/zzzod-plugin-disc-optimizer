@@ -1,0 +1,42 @@
+/* Keep upstream class names. Bundle only the used Material Design SVGs (Apache-2.0). */
+i[class^="ri-"]::before,
+i[class*=" ri-"]::before {
+  content: "";
+  display: inline-block;
+  width: 1.12em;
+  height: 1.12em;
+  vertical-align: -0.17em;
+  background-color: currentColor;
+  mask: var(--icon) no-repeat center / contain;
+}
+
+.ri-add-line { --icon: url('@material-design-icons/svg/outlined/add.svg'); }
+.ri-arrow-down-line { --icon: url('@material-design-icons/svg/outlined/arrow_downward.svg'); }
+.ri-arrow-right-line { --icon: url('@material-design-icons/svg/outlined/arrow_forward.svg'); }
+.ri-bar-chart-fill { --icon: url('@material-design-icons/svg/filled/bar_chart.svg'); }
+.ri-close-circle-fill { --icon: url('@material-design-icons/svg/filled/cancel.svg'); }
+.ri-disc-line { --icon: url('@material-design-icons/svg/outlined/album.svg'); }
+.ri-file-list-3-line { --icon: url('@material-design-icons/svg/outlined/fact_check.svg'); }
+.ri-flag-2-fill { --icon: url('@material-design-icons/svg/filled/flag.svg'); }
+.ri-focus-3-line { --icon: url('@material-design-icons/svg/outlined/my_location.svg'); }
+.ri-folder-3-line { --icon: url('@material-design-icons/svg/outlined/folder.svg'); }
+.ri-folder-open-line { --icon: url('@material-design-icons/svg/outlined/folder_open.svg'); }
+.ri-function-line { --icon: url('@material-design-icons/svg/outlined/calculate.svg'); }
+.ri-gallery-line { --icon: url('@material-design-icons/svg/outlined/photo_library.svg'); }
+.ri-hard-drive-3-line { --icon: url('@material-design-icons/svg/outlined/storage.svg'); }
+.ri-information-line { --icon: url('@material-design-icons/svg/outlined/info.svg'); }
+.ri-line-chart-fill { --icon: url('@material-design-icons/svg/filled/show_chart.svg'); }
+.ri-lock-2-line { --icon: url('@material-design-icons/svg/outlined/lock.svg'); }
+.ri-moon-line { --icon: url('@material-design-icons/svg/outlined/dark_mode.svg'); }
+.ri-movie-2-fill { --icon: url('@material-design-icons/svg/filled/movie.svg'); }
+.ri-movie-2-line { --icon: url('@material-design-icons/svg/outlined/movie.svg'); }
+.ri-play-fill { --icon: url('@material-design-icons/svg/filled/play_arrow.svg'); }
+.ri-pushpin-fill { --icon: url('@material-design-icons/svg/filled/push_pin.svg'); }
+.ri-pushpin-line { --icon: url('@material-design-icons/svg/outlined/push_pin.svg'); }
+.ri-refresh-line { --icon: url('@material-design-icons/svg/outlined/refresh.svg'); }
+.ri-save-3-line { --icon: url('@material-design-icons/svg/outlined/save.svg'); }
+.ri-scales-3-line { --icon: url('@material-design-icons/svg/outlined/balance.svg'); }
+.ri-sun-line { --icon: url('@material-design-icons/svg/outlined/light_mode.svg'); }
+.ri-sword-line { --icon: url('@material-design-icons/svg/outlined/bolt.svg'); }
+.ri-team-line { --icon: url('@material-design-icons/svg/outlined/groups.svg'); }
+.ri-user-3-line { --icon: url('@material-design-icons/svg/outlined/person.svg'); }

@@ -1,0 +1,25 @@
+screen_id: disc_optimizer_agent_list
+screen_name: 选盘内置扫描-代理人列表
+app_id: disc_optimizer
+pc_alt: false
+area_list:
+- area_name: 列表基础
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1060
+  - 789
+  - 1240
+  - 844
+  text: 基础
+  lcs_percent: 1.0
+- area_name: 列表技能
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1080
+  - 869
+  - 1250
+  - 926
+  text: 技能
+  lcs_percent: 1.0

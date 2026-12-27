@@ -1,0 +1,63 @@
+screen_id: disc_optimizer_agent_basic
+screen_name: 选盘内置扫描-代理人基础
+app_id: disc_optimizer
+pc_alt: false
+area_list:
+- area_name: 攻略入口
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 188
+  - 16
+  - 402
+  - 76
+  text: 代理人攻略
+  lcs_percent: 0.8
+- area_name: 基础页签
+  area_type: text
+  id_mark: true
+  pc_rect:
+  - 1002
+  - 957
+  - 1312
+  - 1038
+  text: 基础
+  lcs_percent: 0.8
+- area_name: 角色名
+  area_type: text
+  pc_rect:
+  - 1034
+  - 266
+  - 1534
+  - 342
+  lcs_percent: 0.8
+- area_name: 等级
+  area_type: text
+  pc_rect:
+  - 1045
+  - 440
+  - 1185
+  - 500
+  lcs_percent: 0.8
+- area_name: 影画数
+  area_type: text
+  pc_rect:
+  - 102
+  - 986
+  - 179
+  - 1020
+  lcs_percent: 0.8
+- area_name: 上一位
+  area_type: none
+  pc_rect:
+  - 1000
+  - 32
+  - 1038
+  - 72
+- area_name: 下一位
+  area_type: none
+  pc_rect:
+  - 1765
+  - 32
+  - 1802
+  - 72

@@ -1,0 +1,1986 @@
+{
+  "Id": 1491,
+  "Icon": "IconRole58",
+  "Name": "千夏",
+  "CodeName": "Sunna",
+  "Rarity": 4,
+  "WeaponType": {
+    "4": "支援"
+  },
+  "ElementType": {
+    "200": "物理"
+  },
+  "SpecialElementType": {},
+  "HitType": {
+    "102": "打击"
+  },
+  "Camp": {
+    "13": "妄想天使"
+  },
+  "Gender": 2,
+  "PartnerInfo": {
+    "Birthday": "...",
+    "FullName": "...",
+    "Gender": "女",
+    "IconPath": "UI/Sprite/A1DynamicLoad/IconRoleCircle/UnPacker/IconRoleCircle58.png",
+    "ImpressionF": "...",
+    "ImpressionM": "...",
+    "Name": "",
+    "OutlookDesc": "",
+    "ProfileDesc": "...",
+    "Race": "...",
+    "RoleIcon": "IconRole/UnPacker/IconRole58",
+    "Stature": "...",
+    "UnlockCondition": [
+      "获得代理人",
+      "完成主线委托第二季·间章 旧梦的安可曲",
+      "完成委托「安比的困扰」"
+    ],
+    "TrustLv": {
+      "1": "...",
+      "2": "",
+      "3": "...",
+      "4": ""
+    }
+  },
+  "Skin": {
+    "3114910": {
+      "Name": "千夏·妄念环响",
+      "Desc": "...",
+      "Image": "IconRole58"
+    },
+    "3114911": {
+      "Name": "千夏·午后茶歇",
+      "Desc": "...",
+      "Image": "IconRole58_01"
+    }
+  },
+  "Stats": {
+    "Armor": 0,
+    "ArmorGrowth": 0,
+    "Attack": 108,
+    "AttackGrowth": 63517,
+    "AvatarPieceId": 5491,
+    "BreakStun": 98,
+    "Crit": 500,
+    "CritDamage": 5000,
+    "CritDmgRes": 0,
+    "CritRes": 0,
+    "Defence": 48,
+    "DefenceGrowth": 65524,
+    "ElementAbnormalPower": 96,
+    "ElementMystery": 95,
+    "Endurance": 0,
+    "HpGrowth": 924944,
+    "HpMax": 681,
+    "PenDelta": 0,
+    "PenRate": 0,
+    "Rbl": 1,
+    "RblCorrectionFactor": 10000,
+    "RblProbability": 0,
+    "Shield": 0,
+    "ShieldGrowth": 0,
+    "SpBarPoint": 120,
+    "SpRecover": 100,
+    "Stun": 0,
+    "Tags": [
+      "Summer",
+      "Punch",
+      "Physics",
+      "Female",
+      "Camp13",
+      "Size1",
+      "AidTypeParry",
+      "Summer",
+      "EtherEyesSize1"
+    ],
+    "RpMax": 0,
+    "RpRecover": 0
+  },
+  "Level": {
+    "1": {
+      "HpMax": 0,
+      "Attack": 0,
+      "Defence": 0,
+      "LevelMax": 10,
+      "LevelMin": 0,
+      "Materials": {
+        "10": 24000,
+        "100214": 4
+      }
+    },
+    "2": {
+      "HpMax": 468,
+      "Attack": 39,
+      "Defence": 33,
+      "LevelMax": 20,
+      "LevelMin": 10,
+      "Materials": {
+        "10": 56000,
+        "100224": 12
+      }
+    },
+    "3": {
+      "HpMax": 936,
+      "Attack": 77,
+      "Defence": 66,
+      "LevelMax": 30,
+      "LevelMin": 20,
+      "Materials": {
+        "10": 120000,
+        "100224": 20
+      }
+    },
+    "4": {
+      "HpMax": 1403,
+      "Attack": 116,
+      "Defence": 99,
+      "LevelMax": 40,
+      "LevelMin": 30,
+      "Materials": {
+        "10": 200000,
+        "100234": 10
+      }
+    },
+    "5": {
+      "HpMax": 1871,
+      "Attack": 154,
+      "Defence": 133,
+      "LevelMax": 50,
+      "LevelMin": 40,
+      "Materials": {
+        "10": 400000,
+        "100234": 20
+      }
+    },
+    "6": {
+      "HpMax": 2339,
+      "Attack": 193,
+      "Defence": 166,
+      "LevelMax": 60,
+      "LevelMin": 50,
+      "Materials": {}
+    }
+  },
+  "ExtraLevel": {
+    "1": {
+      "MaxLevel": 15,
+      "Extra": {
+        "12102": {
+          "Prop": 12102,
+          "Name": "攻击力",
+          "Format": "{0:0.#%}",
+          "Value": 700
+        },
+        "12101": {
+          "Prop": 12101,
+          "Name": "基础攻击力",
+          "Format": "{0:0.#}",
+          "Value": 0
+        }
+      }
+    },
+    "2": {
+      "MaxLevel": 25,
+      "Extra": {
+        "12102": {
+          "Prop": 12102,
+          "Name": "攻击力",
+          "Format": "{0:0.#%}",
+          "Value": 700
+        },
+        "12101": {
+          "Prop": 12101,
+          "Name": "基础攻击力",
+          "Format": "{0:0.#}",
+          "Value": 25
+        }
+      }
+    },
+    "3": {
+      "MaxLevel": 35,
+      "Extra": {
+        "12102": {
+          "Prop": 12102,
+          "Name": "攻击力",
+          "Format": "{0:0.#%}",
+          "Value": 1400
+        },
+        "12101": {
+          "Prop": 12101,
+          "Name": "基础攻击力",
+          "Format": "{0:0.#}",
+          "Value": 25
+        }
+      }
+    },
+    "4": {
+      "MaxLevel": 45,
+      "Extra": {
+        "12102": {
+          "Prop": 12102,
+          "Name": "攻击力",
+          "Format": "{0:0.#%}",
+          "Value": 1400
+        },
+        "12101": {
+          "Prop": 12101,
+          "Name": "基础攻击力",
+          "Format": "{0:0.#}",
+          "Value": 50
+        }
+      }
+    },
+    "5": {
+      "MaxLevel": 55,
+      "Extra": {
+        "12102": {
+          "Prop": 12102,
+          "Name": "攻击力",
+          "Format": "{0:0.#%}",
+          "Value": 2100
+        },
+        "12101": {
+          "Prop": 12101,
+          "Name": "基础攻击力",
+          "Format": "{0:0.#}",
+          "Value": 50
+        }
+      }
+    },
+    "6": {
+      "MaxLevel": 60,
+      "Extra": {
+        "12102": {
+          "Prop": 12102,
+          "Name": "攻击力",
+          "Format": "{0:0.#%}",
+          "Value": 2100
+        },
+        "12101": {
+          "Prop": 12101,
+          "Name": "基础攻击力",
+          "Format": "{0:0.#}",
+          "Value": 75
+        }
+      }
+    }
+  },
+  "LevelEXP": [
+    50,
+    150,
+    250,
+    400,
+    600,
+    800,
+    1000,
+    1250,
+    1500,
+    1800,
+    1935,
+    2065,
+    2200,
+    2335,
+    2465,
+    2600,
+    2735,
+    2865,
+    3000,
+    4680,
+    4975,
+    5265,
+    5560,
+    5855,
+    6145,
+    6440,
+    6735,
+    7025,
+    7320,
+    10800,
+    11400,
+    12000,
+    12600,
+    13200,
+    13800,
+    14400,
+    15000,
+    15600,
+    16200,
+    17100,
+    18300,
+    19500,
+    20700,
+    21900,
+    23100,
+    24300,
+    25500,
+    26700,
+    27900,
+    34200,
+    36600,
+    39000,
+    41400,
+    43800,
+    46200,
+    48600,
+    51000,
+    53400,
+    55800,
+    0
+  ],
+  "Skill": {
+    "Basic": {
+      "Description": [
+        {
+          "Name": "普通攻击：鬼马流星锤",
+          "Desc": "点按 <IconMap:Icon_Normal> 发动：\n向前方进行至多四段的攻击，造成<color=#F0D12B>物理伤害</color>。",
+          "Potential": []
+        },
+        {
+          "Name": "普通攻击：坏猫出没",
+          "Desc": "战斗中，千夏位于后场，且场上没有持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，泡泡会消耗1个[磨爪器]并自动发动攻击， 造成<color=#F0D12B>物理伤害</color>；\n队伍中任意角色开启<color=#FFFFFF>[以太帷幕]</color>时，千夏获得2个<color=#FFFFFF>[磨爪器]</color>；\n队伍中任意角色对敌人施加属性异常效果时，千夏获得1个<color=#FFFFFF>[磨爪器]</color>，10秒内最多触发1次；\n泡泡可以继承千夏的初始攻击力，千夏最多持有6个<color=#FFFFFF>[磨爪器]</color>。",
+          "Potential": []
+        },
+        {
+          "Name": "普通攻击：鬼马流星锤",
+          "Param": [
+            {
+              "Name": "一段伤害倍率",
+              "Desc": "{Skill:1491001, Prop:1001}",
+              "Param": {
+                "1491001": {
+                  "Main": 4340,
+                  "Growth": 400,
+                  "Format": "%",
+                  "DamagePercentage": 4340,
+                  "DamagePercentageGrowth": 400,
+                  "StunRatio": 2480,
+                  "StunRatioGrowth": 120,
+                  "SpRecovery": 4510,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 69025,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 1250,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 2501
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "二段伤害倍率",
+              "Desc": "{Skill:1491002, Prop:1001}",
+              "Param": {
+                "1491002": {
+                  "Main": 17590,
+                  "Growth": 1600,
+                  "Format": "%",
+                  "DamagePercentage": 17590,
+                  "DamagePercentageGrowth": 1600,
+                  "StunRatio": 10910,
+                  "StunRatioGrowth": 500,
+                  "SpRecovery": 18960,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 289850,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 5265,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 10531
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "三段伤害倍率",
+              "Desc": "{Skill:1491003, Prop:1001}",
+              "Param": {
+                "1491003": {
+                  "Main": 18120,
+                  "Growth": 1650,
+                  "Format": "%",
+                  "DamagePercentage": 18120,
+                  "DamagePercentageGrowth": 1650,
+                  "StunRatio": 12360,
+                  "StunRatioGrowth": 570,
+                  "SpRecovery": 20430,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 312125,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 5674,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 11350
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "四段伤害倍率",
+              "Desc": "{Skill:1491004, Prop:1001}",
+              "Param": {
+                "1491004": {
+                  "Main": 40530,
+                  "Growth": 3690,
+                  "Format": "%",
+                  "DamagePercentage": 40530,
+                  "DamagePercentageGrowth": 3690,
+                  "StunRatio": 25170,
+                  "StunRatioGrowth": 1150,
+                  "SpRecovery": 41920,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 640475,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 11643,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 23287
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "一段失衡倍率",
+              "Desc": "{Skill:1491001, Prop:1002}",
+              "Param": {
+                "1491001": {
+                  "Main": 2480,
+                  "Growth": 120,
+                  "Format": "%",
+                  "DamagePercentage": 4340,
+                  "DamagePercentageGrowth": 400,
+                  "StunRatio": 2480,
+                  "StunRatioGrowth": 120,
+                  "SpRecovery": 4510,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 69025,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 1250,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 2501
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "二段失衡倍率",
+              "Desc": "{Skill:1491002, Prop:1002}",
+              "Param": {
+                "1491002": {
+                  "Main": 10910,
+                  "Growth": 500,
+                  "Format": "%",
+                  "DamagePercentage": 17590,
+                  "DamagePercentageGrowth": 1600,
+                  "StunRatio": 10910,
+                  "StunRatioGrowth": 500,
+                  "SpRecovery": 18960,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 289850,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 5265,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 10531
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "三段失衡倍率",
+              "Desc": "{Skill:1491003, Prop:1002}",
+              "Param": {
+                "1491003": {
+                  "Main": 12360,
+                  "Growth": 570,
+                  "Format": "%",
+                  "DamagePercentage": 18120,
+                  "DamagePercentageGrowth": 1650,
+                  "StunRatio": 12360,
+                  "StunRatioGrowth": 570,
+                  "SpRecovery": 20430,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 312125,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 5674,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 11350
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "四段失衡倍率",
+              "Desc": "{Skill:1491004, Prop:1002}",
+              "Param": {
+                "1491004": {
+                  "Main": 25170,
+                  "Growth": 1150,
+                  "Format": "%",
+                  "DamagePercentage": 40530,
+                  "DamagePercentageGrowth": 3690,
+                  "StunRatio": 25170,
+                  "StunRatioGrowth": 1150,
+                  "SpRecovery": 41920,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 640475,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 11643,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 23287
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "普通攻击：坏猫出没",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491005, Prop:1001}",
+              "Param": {
+                "1491005": {
+                  "Main": 39000,
+                  "Growth": 0,
+                  "Format": "%",
+                  "DamagePercentage": 39000,
+                  "DamagePercentageGrowth": 0,
+                  "StunRatio": 0,
+                  "StunRatioGrowth": 0,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 0,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 0
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        }
+      ],
+      "Material": {
+        "1": {
+          "10": 2000,
+          "100110": 2
+        },
+        "2": {
+          "10": 3000,
+          "100110": 3
+        },
+        "3": {
+          "10": 6000,
+          "100120": 2
+        },
+        "4": {
+          "10": 9000,
+          "100120": 3
+        },
+        "5": {
+          "10": 12000,
+          "100120": 4
+        },
+        "6": {
+          "10": 18000,
+          "100120": 6
+        },
+        "7": {
+          "10": 45000,
+          "100130": 5
+        },
+        "8": {
+          "10": 67500,
+          "100130": 8
+        },
+        "9": {
+          "10": 90000,
+          "100130": 10
+        },
+        "10": {
+          "10": 112500,
+          "100130": 12
+        },
+        "11": {
+          "10": 135000,
+          "100130": 15,
+          "100941": 1
+        },
+        "12": {}
+      }
+    },
+    "Dodge": {
+      "Description": [
+        {
+          "Name": "闪避：打不着我",
+          "Desc": "点按 <IconMap:Icon_Evade> 发动：\n快速的冲刺闪避；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "冲刺攻击：冲天锤",
+          "Desc": "闪避时，点按 <IconMap:Icon_Normal> 发动：\n挑飞前方敌人，造成<color=#F0D12B>物理伤害</color>。",
+          "Potential": []
+        },
+        {
+          "Name": "闪避反击：妄想三振",
+          "Desc": "触发<color=#FFFFFF>[极限闪避]</color>后，点按 <IconMap:Icon_Normal> 发动：\n连续锤击前方敌人，造成<color=#F0D12B>物理伤害</color>；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "冲刺攻击：冲天锤",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491009, Prop:1001}",
+              "Param": {
+                "1491009": {
+                  "Main": 9970,
+                  "Growth": 910,
+                  "Format": "%",
+                  "DamagePercentage": 9970,
+                  "DamagePercentageGrowth": 910,
+                  "StunRatio": 4990,
+                  "StunRatioGrowth": 230,
+                  "SpRecovery": 13810,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 105600,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 1916,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 3834
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491009, Prop:1002}",
+              "Param": {
+                "1491009": {
+                  "Main": 4990,
+                  "Growth": 230,
+                  "Format": "%",
+                  "DamagePercentage": 9970,
+                  "DamagePercentageGrowth": 910,
+                  "StunRatio": 4990,
+                  "StunRatioGrowth": 230,
+                  "SpRecovery": 13810,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 105600,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 1916,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 3834
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "闪避反击：妄想三振",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491010, Prop:1001}",
+              "Param": {
+                "1491010": {
+                  "Main": 31880,
+                  "Growth": 2900,
+                  "Format": "%",
+                  "DamagePercentage": 31880,
+                  "DamagePercentageGrowth": 2900,
+                  "StunRatio": 27530,
+                  "StunRatioGrowth": 1260,
+                  "SpRecovery": 40220,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 307175,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 5584,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 26170
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491010, Prop:1002}",
+              "Param": {
+                "1491010": {
+                  "Main": 27530,
+                  "Growth": 1260,
+                  "Format": "%",
+                  "DamagePercentage": 31880,
+                  "DamagePercentageGrowth": 2900,
+                  "StunRatio": 27530,
+                  "StunRatioGrowth": 1260,
+                  "SpRecovery": 40220,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 307175,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 5584,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 26170
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        }
+      ],
+      "Material": {
+        "1": {
+          "10": 2000,
+          "100110": 2
+        },
+        "2": {
+          "10": 3000,
+          "100110": 3
+        },
+        "3": {
+          "10": 6000,
+          "100120": 2
+        },
+        "4": {
+          "10": 9000,
+          "100120": 3
+        },
+        "5": {
+          "10": 12000,
+          "100120": 4
+        },
+        "6": {
+          "10": 18000,
+          "100120": 6
+        },
+        "7": {
+          "10": 45000,
+          "100130": 5
+        },
+        "8": {
+          "10": 67500,
+          "100130": 8
+        },
+        "9": {
+          "10": 90000,
+          "100130": 10
+        },
+        "10": {
+          "10": 112500,
+          "100130": 12
+        },
+        "11": {
+          "10": 135000,
+          "100130": 15,
+          "100941": 1
+        },
+        "12": {}
+      }
+    },
+    "Special": {
+      "Description": [
+        {
+          "Name": "特殊技：星星发射",
+          "Desc": "点按 <IconMap:Icon_Special> 发动：\n使用气枪发射泡泡攻击前方敌人， 造成<color=#F0D12B>物理伤害</color>；技能发动后，泡泡会加入战斗。",
+          "Potential": []
+        },
+        {
+          "Name": "强化特殊技：泡泡糖轰炸",
+          "Desc": "能量足够时，点按  <IconMap:Icon_SpecialReady> 发动：\n扔出泡泡，砸向目标并造成<color=#F0D12B>物理伤害</color>；技能发动后，泡泡会加入战斗；\n技能发动时，为全队代理人添加[天使协律]效果，持续40秒；\n招式重击命中敌人时，将触发<color=#FFFFFF>[快速支援]</color>；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "强化特殊技：特别拍照技巧",
+          "Desc": "进入[天使协律]状态后，点按  <IconMap:Icon_SpecialReady> 可以发动，或在<color=#FFFFFF>[强化特殊技：泡泡糖轰炸]</color>发动期间，保持长按  <IconMap:Icon_SpecialReady> 快速发动：\n与泡泡协同攻击目标敌人，造成<color=#F0D12B>物理伤害</color>；技能发动后，泡泡会加入战斗；\n重击发动前，开启<color=#FFFFFF>[以太帷幕·妄想重奏]</color>，<color=#FFFFFF>[以太帷幕·妄想重奏]</color>生效期间，全队角色攻击力额外提升50点，持续40秒，千夏重复开启<color=#FFFFFF>[以太帷幕·妄想重奏]</color>前，将关闭已有的<color=#FFFFFF>[以太帷幕·妄想重奏]</color>；\n招式重击命中敌人时，将触发<color=#FFFFFF>[快速支援]</color>；\n招式发动期间拥有无敌效果，每次进入[天使协律]，只能发动1次<color=#FFFFFF>[强化特殊技：特别拍照技巧]</color>。",
+          "Potential": []
+        },
+        {
+          "Name": "特殊技：星星发射",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491006, Prop:1001}",
+              "Param": {
+                "1491006": {
+                  "Main": 5640,
+                  "Growth": 520,
+                  "Format": "%",
+                  "DamagePercentage": 5640,
+                  "DamagePercentageGrowth": 520,
+                  "StunRatio": 5640,
+                  "StunRatioGrowth": 260,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 119350,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 2167,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 4336
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491006, Prop:1002}",
+              "Param": {
+                "1491006": {
+                  "Main": 5640,
+                  "Growth": 260,
+                  "Format": "%",
+                  "DamagePercentage": 5640,
+                  "DamagePercentageGrowth": 520,
+                  "StunRatio": 5640,
+                  "StunRatioGrowth": 260,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 119350,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 2167,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 4336
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "强化特殊技：泡泡糖轰炸",
+          "Param": [
+            {
+              "Name": "泡泡糖轰炸伤害倍率",
+              "Desc": "{{Skill:1491007, Prop:1001} + {Skill:1491018, Prop:1001}}",
+              "Param": {
+                "1491007": {
+                  "Main": 79410,
+                  "Growth": 7220,
+                  "Format": "%",
+                  "DamagePercentage": 79410,
+                  "DamagePercentageGrowth": 7220,
+                  "StunRatio": 49460,
+                  "StunRatioGrowth": 2250,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 880275,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 17102,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 7334
+                },
+                "1491018": {
+                  "Main": 11920,
+                  "Growth": 1090,
+                  "Format": "%",
+                  "DamagePercentage": 11920,
+                  "DamagePercentageGrowth": 1090,
+                  "StunRatio": 11920,
+                  "StunRatioGrowth": 550,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 252175,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 4581,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 9164
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "泡泡糖轰炸失衡倍率",
+              "Desc": "{{Skill:1491007, Prop:1002} + {Skill:1491018, Prop:1002}}",
+              "Param": {
+                "1491007": {
+                  "Main": 49460,
+                  "Growth": 2250,
+                  "Format": "%",
+                  "DamagePercentage": 79410,
+                  "DamagePercentageGrowth": 7220,
+                  "StunRatio": 49460,
+                  "StunRatioGrowth": 2250,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 880275,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 17102,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 7334
+                },
+                "1491018": {
+                  "Main": 11920,
+                  "Growth": 550,
+                  "Format": "%",
+                  "DamagePercentage": 11920,
+                  "DamagePercentageGrowth": 1090,
+                  "StunRatio": 11920,
+                  "StunRatioGrowth": 550,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 252175,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 4581,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 9164
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "快速衔接特别拍照技巧时，泡泡糖轰炸伤害倍率",
+              "Desc": "{Skill:1491007, Prop:1001}",
+              "Param": {
+                "1491007": {
+                  "Main": 79410,
+                  "Growth": 7220,
+                  "Format": "%",
+                  "DamagePercentage": 79410,
+                  "DamagePercentageGrowth": 7220,
+                  "StunRatio": 49460,
+                  "StunRatioGrowth": 2250,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 880275,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 17102,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 7334
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "快速衔接特别拍照技巧时，泡泡糖轰炸失衡倍率",
+              "Desc": "{Skill:1491007, Prop:1002}",
+              "Param": {
+                "1491007": {
+                  "Main": 49460,
+                  "Growth": 2250,
+                  "Format": "%",
+                  "DamagePercentage": 79410,
+                  "DamagePercentageGrowth": 7220,
+                  "StunRatio": 49460,
+                  "StunRatioGrowth": 2250,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 880275,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 17102,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 7334
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "能量消耗",
+              "Desc": "70点",
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "强化特殊技：特别拍照技巧",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491008, Prop:1001}",
+              "Param": {
+                "1491008": {
+                  "Main": 82810,
+                  "Growth": 7530,
+                  "Format": "%",
+                  "DamagePercentage": 82810,
+                  "DamagePercentageGrowth": 7530,
+                  "StunRatio": 60230,
+                  "StunRatioGrowth": 2740,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1003475,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 21716,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 23171
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491008, Prop:1002}",
+              "Param": {
+                "1491008": {
+                  "Main": 60230,
+                  "Growth": 2740,
+                  "Format": "%",
+                  "DamagePercentage": 82810,
+                  "DamagePercentageGrowth": 7530,
+                  "StunRatio": 60230,
+                  "StunRatioGrowth": 2740,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1003475,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 21716,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 23171
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "伤害倍率（协同）",
+              "Desc": "{{Skill:1491008, Prop:1001} + {Skill:1491019, Prop:1001}}",
+              "Param": {
+                "1491008": {
+                  "Main": 82810,
+                  "Growth": 7530,
+                  "Format": "%",
+                  "DamagePercentage": 82810,
+                  "DamagePercentageGrowth": 7530,
+                  "StunRatio": 60230,
+                  "StunRatioGrowth": 2740,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1003475,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 21716,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 23171
+                },
+                "1491019": {
+                  "Main": 12430,
+                  "Growth": 1130,
+                  "Format": "%",
+                  "DamagePercentage": 12430,
+                  "DamagePercentageGrowth": 1130,
+                  "StunRatio": 9040,
+                  "StunRatioGrowth": 420,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 0,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 0
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率（协同）",
+              "Desc": "{{Skill:1491008, Prop:1002} + {Skill:1491019, Prop:1002}}",
+              "Param": {
+                "1491008": {
+                  "Main": 60230,
+                  "Growth": 2740,
+                  "Format": "%",
+                  "DamagePercentage": 82810,
+                  "DamagePercentageGrowth": 7530,
+                  "StunRatio": 60230,
+                  "StunRatioGrowth": 2740,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1003475,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 21716,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 23171
+                },
+                "1491019": {
+                  "Main": 9040,
+                  "Growth": 420,
+                  "Format": "%",
+                  "DamagePercentage": 12430,
+                  "DamagePercentageGrowth": 1130,
+                  "StunRatio": 9040,
+                  "StunRatioGrowth": 420,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 0,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 0
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        }
+      ],
+      "Material": {
+        "1": {
+          "10": 2000,
+          "100110": 2
+        },
+        "2": {
+          "10": 3000,
+          "100110": 3
+        },
+        "3": {
+          "10": 6000,
+          "100120": 2
+        },
+        "4": {
+          "10": 9000,
+          "100120": 3
+        },
+        "5": {
+          "10": 12000,
+          "100120": 4
+        },
+        "6": {
+          "10": 18000,
+          "100120": 6
+        },
+        "7": {
+          "10": 45000,
+          "100130": 5
+        },
+        "8": {
+          "10": 67500,
+          "100130": 8
+        },
+        "9": {
+          "10": 90000,
+          "100130": 10
+        },
+        "10": {
+          "10": 112500,
+          "100130": 12
+        },
+        "11": {
+          "10": 135000,
+          "100130": 15,
+          "100941": 1
+        },
+        "12": {}
+      }
+    },
+    "Chain": {
+      "Description": [
+        {
+          "Name": "连携技：别惹猫咪",
+          "Desc": "触发<color=#FFFFFF>[连携技]</color>时，选择对应角色发动：\n骑着泡泡冲向前方敌人，造成大量<color=#F0D12B>物理伤害</color>；\n招式重击命中敌人时，将触发<color=#FFFFFF>[快速支援]</color>；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "终结技：通通砸碎！",
+          "Desc": "喧响等级达到<color=#FFFFFF>[极]</color>时，点按 <IconMap:Icon_UltimateReady> 发动：\n用锤子连续攻击后，打出泡泡并引发爆炸，对范围内敌人造成大量<color=#F0D12B>物理伤害</color>；\n重击发动时，获得6个<color=#FFFFFF>[磨爪器]</color>；\n从高空下砸命中敌人时，将触发<color=#FFFFFF>[快速支援]</color>并为全队角色回复<color=#2BAD00>{CAL:-50+AvatarSkillLevel(3)*250,1,2}</color>点生命值；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "连携技：别惹猫咪",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491011, Prop:1001}",
+              "Param": {
+                "1491011": {
+                  "Main": 81130,
+                  "Growth": 7380,
+                  "Format": "%",
+                  "DamagePercentage": 81130,
+                  "DamagePercentageGrowth": 7380,
+                  "StunRatio": 29260,
+                  "StunRatioGrowth": 1330,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 2447775,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 21226,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 22504
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491011, Prop:1002}",
+              "Param": {
+                "1491011": {
+                  "Main": 29260,
+                  "Growth": 1330,
+                  "Format": "%",
+                  "DamagePercentage": 81130,
+                  "DamagePercentageGrowth": 7380,
+                  "StunRatio": 29260,
+                  "StunRatioGrowth": 1330,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 2447775,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 21226,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 22504
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "终结技：通通砸碎！",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491012, Prop:1001}",
+              "Param": {
+                "1491012": {
+                  "Main": 209090,
+                  "Growth": 19010,
+                  "Format": "%",
+                  "DamagePercentage": 209090,
+                  "DamagePercentageGrowth": 19010,
+                  "StunRatio": 37280,
+                  "StunRatioGrowth": 1700,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 14335,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 78671
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491012, Prop:1002}",
+              "Param": {
+                "1491012": {
+                  "Main": 37280,
+                  "Growth": 1700,
+                  "Format": "%",
+                  "DamagePercentage": 209090,
+                  "DamagePercentageGrowth": 19010,
+                  "StunRatio": 37280,
+                  "StunRatioGrowth": 1700,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 14335,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 78671
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "生命值回复",
+              "Desc": "{CAL:-50+AvatarSkillLevel(3)*250,1,2}点",
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        }
+      ],
+      "Material": {
+        "1": {
+          "10": 2000,
+          "100110": 2
+        },
+        "2": {
+          "10": 3000,
+          "100110": 3
+        },
+        "3": {
+          "10": 6000,
+          "100120": 2
+        },
+        "4": {
+          "10": 9000,
+          "100120": 3
+        },
+        "5": {
+          "10": 12000,
+          "100120": 4
+        },
+        "6": {
+          "10": 18000,
+          "100120": 6
+        },
+        "7": {
+          "10": 45000,
+          "100130": 5
+        },
+        "8": {
+          "10": 67500,
+          "100130": 8
+        },
+        "9": {
+          "10": 90000,
+          "100130": 10
+        },
+        "10": {
+          "10": 112500,
+          "100130": 12
+        },
+        "11": {
+          "10": 135000,
+          "100130": 15,
+          "100941": 1
+        },
+        "12": {}
+      }
+    },
+    "Assist": {
+      "Description": [
+        {
+          "Name": "快速支援：狂音连打",
+          "Desc": "当前操作中的角色被击飞时，点按 <IconMap:Icon_Switch> 发动：\n连续锤击前方敌人，造成<color=#F0D12B>物理伤害</color>；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "招架支援：上台恐惧症",
+          "Desc": "前场角色即将被攻击时，点按 <IconMap:Icon_Switch> 发动：\n招架敌人的攻击，累积大量失衡值；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "支援突击：弹跳练习",
+          "Desc": "发动<color=#FFFFFF>[招架支援]</color>后，点按 <IconMap:Icon_Normal> 发动：\n骑着气锤连续跳跃，对前方敌人造成大量<color=#F0D12B>物理伤害</color>；\n招式发动期间拥有无敌效果。",
+          "Potential": []
+        },
+        {
+          "Name": "快速支援：狂音连打",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491013, Prop:1001}",
+              "Param": {
+                "1491013": {
+                  "Main": 7270,
+                  "Growth": 670,
+                  "Format": "%",
+                  "DamagePercentage": 7270,
+                  "DamagePercentageGrowth": 670,
+                  "StunRatio": 7270,
+                  "StunRatioGrowth": 340,
+                  "SpRecovery": 20110,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 153725,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 2792,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 5585
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491013, Prop:1002}",
+              "Param": {
+                "1491013": {
+                  "Main": 7270,
+                  "Growth": 340,
+                  "Format": "%",
+                  "DamagePercentage": 7270,
+                  "DamagePercentageGrowth": 670,
+                  "StunRatio": 7270,
+                  "StunRatioGrowth": 340,
+                  "SpRecovery": 20110,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 153725,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 2792,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 5585
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "招架支援：上台恐惧症",
+          "Param": [
+            {
+              "Name": "轻招架失衡倍率",
+              "Desc": "{Skill:1491014, Prop:1002}",
+              "Param": {
+                "1491014": {
+                  "Main": 32070,
+                  "Growth": 1460,
+                  "Format": "%",
+                  "DamagePercentage": 0,
+                  "DamagePercentageGrowth": 0,
+                  "StunRatio": 32070,
+                  "StunRatioGrowth": 1460,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 0,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 36664
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "重招架失衡倍率",
+              "Desc": "{Skill:1491015, Prop:1002}",
+              "Param": {
+                "1491015": {
+                  "Main": 40520,
+                  "Growth": 1850,
+                  "Format": "%",
+                  "DamagePercentage": 0,
+                  "DamagePercentageGrowth": 0,
+                  "StunRatio": 40520,
+                  "StunRatioGrowth": 1850,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 0,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 41664
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "连续招架失衡倍率",
+              "Desc": "{Skill:1491016, Prop:1002}",
+              "Param": {
+                "1491016": {
+                  "Main": 19720,
+                  "Growth": 900,
+                  "Format": "%",
+                  "DamagePercentage": 0,
+                  "DamagePercentageGrowth": 0,
+                  "StunRatio": 19720,
+                  "StunRatioGrowth": 900,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 0,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 0,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 11664
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        },
+        {
+          "Name": "支援突击：弹跳练习",
+          "Param": [
+            {
+              "Name": "伤害倍率",
+              "Desc": "{Skill:1491017, Prop:1001}",
+              "Param": {
+                "1491017": {
+                  "Main": 53570,
+                  "Growth": 4870,
+                  "Format": "%",
+                  "DamagePercentage": 53570,
+                  "DamagePercentageGrowth": 4870,
+                  "StunRatio": 47170,
+                  "StunRatioGrowth": 2150,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1268850,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 19371,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 21497
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "失衡倍率",
+              "Desc": "{Skill:1491017, Prop:1002}",
+              "Param": {
+                "1491017": {
+                  "Main": 47170,
+                  "Growth": 2150,
+                  "Format": "%",
+                  "DamagePercentage": 53570,
+                  "DamagePercentageGrowth": 4870,
+                  "StunRatio": 47170,
+                  "StunRatioGrowth": 2150,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1268850,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 19371,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 21497
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
+        }
+      ],
+      "Material": {
+        "1": {
+          "10": 2000,
+          "100110": 2
+        },
+        "2": {
+          "10": 3000,
+          "100110": 3
+        },
+        "3": {
+          "10": 6000,
+          "100120": 2
+        },
+        "4": {
+          "10": 9000,
+          "100120": 3
+        },
+        "5": {
+          "10": 12000,
+          "100120": 4
+        },
+        "6": {
+          "10": 18000,
+          "100120": 6
+        },
+        "7": {
+          "10": 45000,
+          "100130": 5
+        },
+        "8": {
+          "10": 67500,
+          "100130": 8
+        },
+        "9": {
+          "10": 90000,
+          "100130": 10
+        },
+        "10": {
+          "10": 112500,
+          "100130": 12
+        },
+        "11": {
+          "10": 135000,
+          "100130": 15,
+          "100941": 1
+        },
+        "12": {}
+      }
+    }
+  },
+  "SkillList": {
+    "1491001": {
+      "Name": "普通攻击：鬼马流星锤",
+      "Desc": "<IconMap:Icon_Normal>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491002": {
+      "Name": "特殊技：星星发射",
+      "Desc": "<IconMap:Icon_Special>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491003": {
+      "Name": "强化特殊技：泡泡糖轰炸",
+      "Desc": "<IconMap:Icon_SpecialReady>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491004": {
+      "Name": "强化特殊技：特别拍照技巧",
+      "Desc": "<IconMap:Icon_SpecialReady>（天使协律）",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491005": {
+      "Name": "强化特殊技：特别拍照技巧（快速衔接）",
+      "Desc": "<IconMap:Icon_SpecialReady>（发动[强化特殊技：泡泡糖轰炸]时，保持长按）",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491006": {
+      "Name": "冲刺攻击：冲天锤",
+      "Desc": "<IconMap:Icon_Evade> ; <IconMap:Icon_Normal>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491007": {
+      "Name": "闪避反击：妄想三振",
+      "Desc": "<IconMap:Icon_Evade>（极限） ; <IconMap:Icon_Normal>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491008": {
+      "Name": "连携技：别惹猫咪",
+      "Desc": "<IconMap:Icon_QTE>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491009": {
+      "Name": "终结技：通通砸碎！",
+      "Desc": "<IconMap:Icon_UltimateReady>",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491010": {
+      "Name": "快速支援：狂音连打",
+      "Desc": "<IconMap:Icon_Switch>（触发快速支援时）",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    },
+    "1491011": {
+      "Name": "招架支援：上台恐惧症",
+      "Desc": "<IconMap:Icon_Switch>（触发招架支援时）",
+      "ElementType": 0,
+      "HitType": 0,
+      "Potential": []
+    },
+    "1491012": {
+      "Name": "支援突击：弹跳练习",
+      "Desc": "<IconMap:Icon_Normal>（发动招架支援后）",
+      "ElementType": 200,
+      "HitType": 102,
+      "Potential": []
+    }
+  },
+  "Passive": {
+    "Level": {
+      "1491049": {
+        "Level": 1,
+        "Id": 1491049,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>525</color>点；当千夏的初始攻击力达到1750点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>150%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>240%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>80%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      },
+      "1491050": {
+        "Level": 2,
+        "Id": 1491050,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>615</color>点；当千夏的初始攻击力达到2050点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>175%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>280%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>90%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      },
+      "1491051": {
+        "Level": 3,
+        "Id": 1491051,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>705</color>点；当千夏的初始攻击力达到2350点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>200%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>320%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>100%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      },
+      "1491052": {
+        "Level": 4,
+        "Id": 1491052,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>795</color>点；当千夏的初始攻击力达到2650点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>225%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>360%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>120%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      },
+      "1491053": {
+        "Level": 5,
+        "Id": 1491053,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>885</color>点；当千夏的初始攻击力达到2950点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>250%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>400%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>130%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      },
+      "1491054": {
+        "Level": 6,
+        "Id": 1491054,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>975</color>点；当千夏的初始攻击力达到3250点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>275%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>440%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>140%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      },
+      "1491055": {
+        "Level": 7,
+        "Id": 1491055,
+        "Name": [
+          "核心被动：可爱即正义",
+          "额外能力：白日梦对位法"
+        ],
+        "Desc": [
+          "处于<color=#FFFFFF>[天使协律]</color>状态下的角色的攻击力提升，提升数值等同于千夏<color=#FFFFFF>30%</color>初始攻击力，最高不超过<color=#2BAD00>1050</color>点；当千夏的初始攻击力达到3500点时，为全队角色提供的攻击力增益效果达到最大值；\n[普通攻击：坏猫出没]、[强化特殊技：泡泡糖轰炸]、[强化特殊技：特别拍照技巧]、[连携技：别惹猫咪]、[终结技：通通砸碎！]攻击命中敌人时，为目标添加<color=#FFFFFF>[猫的凝视]</color>，持续12秒，千夏在前场时，会不断刷新<color=#FFFFFF>[猫的凝视]</color>的持续时间；持有<color=#FFFFFF>[猫的凝视]</color>的部分普通怪物对千夏的攻击欲望降低；\n队伍中的<color=#FFFFFF>[强攻]</color>或<color=#FFFFFF>[异常]</color>角色持续攻击命中持有<color=#FFFFFF>[猫的凝视]</color>的敌人时，会触发并清除<color=#FFFFFF>[猫的凝视]</color>：\n<color=#FFFFFF>[强攻]</color>角色触发时，对范围内敌人造成<color=#2BAD00>300%</color>攻击力的代理人属性伤害；\n<color=#FFFFFF>[异常]</color>角色触发时，对范围内敌人造成<color=#2BAD00>480%</color>攻击力的代理人属性伤害，此次伤害必定暴击，且暴击伤害增加<color=#2BAD00>150%</color>；\n<color=#FFFFFF>[猫的凝视]</color>造成的伤害，视为由[触发代理人]造成的伤害；\n场上存在多名持有<color=#FFFFFF>[猫的凝视]</color>的怪物时，只会触发主要攻击目标的<color=#FFFFFF>[猫的凝视]</color>，触发时会清除全场的<color=#FFFFFF>[猫的凝视]</color>；\n敌人处于失衡状态下时，<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数大幅减少。",
+          "队伍中存在<color=#FFFFFF>[强攻]</color>或与自身阵营相同的角色时触发：\n处于<color=#FFFFFF>[以太帷幕·妄想重奏]</color>内的角色攻击命中敌人时，目标的失衡易伤倍率提升30%，持续40秒；\n千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次。"
+        ],
+        "ExtraProperty": {},
+        "Potential": []
+      }
+    },
+    "Materials": {
+      "1": {
+        "10": 5000
+      },
+      "2": {
+        "10": 12000,
+        "110514": 2
+      },
+      "3": {
+        "10": 28000,
+        "110514": 4
+      },
+      "4": {
+        "10": 60000,
+        "110514": 9,
+        "110008": 2
+      },
+      "5": {
+        "10": 100000,
+        "110514": 15,
+        "110008": 3
+      },
+      "6": {
+        "10": 200000,
+        "110514": 30,
+        "110008": 4
+      }
+    }
+  },
+  "Talent": {
+    "1": {
+      "Level": 1,
+      "Name": "《孤独侵蚀症》",
+      "Desc": "千夏进入战场时，回复15能量，在勘域模式中此效果180秒内最多触发一次；<color=#FFFFFF>[猫的凝视]</color>触发并命中敌人时，使目标的防御力降低7%，持续40秒，最多叠加3层，每层效果单独结算持续时间。",
+      "Desc2": "..."
+    },
+    "2": {
+      "Level": 2,
+      "Name": "《猫的随波逐流》",
+      "Desc": "千夏处于任意<color=#FFFFFF>[以太帷幕]</color>内时，使全队角色攻击力提升10%，每10秒获得1个<color=#FFFFFF>[磨爪器]</color>；<color=#FFFFFF>[猫的凝视]</color>触发所需的攻击次数减少；触发造成的伤害倍率提升：\n<color=#FFFFFF>[强攻]</color>角色触发时，伤害倍率增加200%；\n<color=#FFFFFF>[异常]</color>角色触发时，伤害倍率增加300%。",
+      "Desc2": "..."
+    },
+    "3": {
+      "Level": 3,
+      "Name": "《变身苹果》",
+      "Desc": "<color=#FFFFFF>[普通攻击]</color>、<color=#FFFFFF>[闪避]</color>、<color=#FFFFFF>[支援技]</color>、<color=#FFFFFF>[特殊技]</color>、<color=#FFFFFF>[连携技]</color> 技能等级+2",
+      "Desc2": "..."
+    },
+    "4": {
+      "Level": 4,
+      "Name": "《妄想调查队》",
+      "Desc": "千夏发动<color=#FFFFFF>[终结技]</color>时，使全队角色造成的伤害提升<color=#FFFFFF>18%</color>，持续60秒。",
+      "Desc2": "..."
+    },
+    "5": {
+      "Level": 5,
+      "Name": "《银河电车》",
+      "Desc": "<color=#FFFFFF>[普通攻击]</color>、<color=#FFFFFF>[闪避]</color>、<color=#FFFFFF>[支援技]</color>、<color=#FFFFFF>[特殊技]</color>、<color=#FFFFFF>[连携技]</color> 技能等级+2",
+      "Desc2": "..."
+    },
+    "6": {
+      "Level": 6,
+      "Name": "《空洞大爆炸》",
+      "Desc": "千夏发动<color=#FFFFFF>[强化特殊技]</color>时，进入<color=#FFFFFF>[潜心创作中！]</color>状态，持续8秒；\n<color=#FFFFFF>[潜心创作中！]</color>状态下，千夏发动的攻击必定暴击，并根据自身初始攻击力的0.03%提升自身的暴击伤害，最多提升105%；\n<color=#FFFFFF>[潜心创作中！]</color>状态下，千夏抗打断等级提升，受到的伤害降低40%；\n<color=#FFFFFF>[潜心创作中！]</color>状态下，千夏可以触发<color=#FFFFFF>[猫的凝视]</color>，以<color=#FFFFFF>[强攻]</color>代理人规则结算伤害；如果触发<color=#FFFFFF>[猫的凝视]</color>时，千夏拥有<color=#FFFFFF>[磨爪器]</color>，则立即消耗<color=#FFFFFF>[磨爪器]</color>并再次给敌人添加<color=#FFFFFF>[猫的凝视]</color>；\n<color=#FFFFFF>[潜心创作中！]</color>状态下，全队触发<color=#FFFFFF>[猫的凝视]</color>造成的伤害提升<color=#FFFFFF>50%</color>。",
+      "Desc2": "..."
+    }
+  },
+  "FairyRecommend": {
+    "Slot4": 33400,
+    "Slot2": 32800,
+    "SlotSub": 31600,
+    "Part4": {
+      "Prop": 30502,
+      "Name": "能量自动回复",
+      "Format": "{0:0.#%}",
+      "Icon": "UI/Sprite/A1DynamicLoad/IconAttribute/UnPacker/Role/IconSpRecover.png"
+    },
+    "Part5": {
+      "Prop": 12102,
+      "Name": "攻击力",
+      "Format": "{0:0.#%}",
+      "Icon": "UI/Sprite/A1DynamicLoad/IconAttribute/UnPacker/Role/IconAttack.png"
+    },
+    "Part6": {
+      "Prop": 31503,
+      "Name": "物理伤害加成",
+      "Format": "{0:0.#%}",
+      "Icon": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconPhysDmg.png"
+    },
+    "PartSub": {
+      "Prop": 20103,
+      "Name": "暴击率",
+      "Format": "{0:0.#%}",
+      "Icon": "UI/Sprite/A1DynamicLoad/IconAttribute/UnPacker/Role/IconCrit.png"
+    }
+  },
+  "Potential": [],
+  "PotentialDetail": {},
+  "Live2D": "UISpine_Qianxialeimi"
+}
