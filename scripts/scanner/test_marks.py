@@ -181,6 +181,35 @@ def run(host, root):
     assert ctx.screen_loader.load_extra_screen_dir(str(root / 'disc_optimizer/screen_info'), 'disc_optimizer')
     ctx.screen_loader.enter_scope('disc_optimizer')
     assert not Buttons.load(ctx.get_plugin_data_dir('disc_optimizer') / 'marking/2')
+    assert not mark_dialog.offer_calibration(ctx, 1)
+    with patch.object(mark_dialog, 'start_once') as start:
+        assert mark_dialog.offer_calibration(ctx, 2)
+        assert not mark_dialog.offer_calibration(ctx, 2)
+        assert not mark_dialog.offer_marks(ctx, 2, p)
+        app.processEvents()
+        wizard = mark_dialog._window
+        assert isinstance(wizard, mark_dialog.CalibrationDialog) and wizard.isVisible()
+        assert not any(hasattr(wizard, k) for k in ('plan', 'commit', 'run', 'preview', 'consent'))
+        assert wizard.buttons is None
+        ctx.current_instance_idx = 3
+        wizard.progress()
+        assert not wizard.capture['clear'].isEnabled()
+        ctx.current_instance_idx = 2
+        wizard.reject()
+        assert mark_dialog._window is None and not mark_dialog._pending.locked()
+        assert mark_dialog.offer_calibration(ctx, 2)
+        app.processEvents()
+        wizard = mark_dialog._window
+        wizard.use_file.setChecked(True)
+        for key in samples:
+            with patch.object(mark_dialog.QFileDialog, 'getOpenFileName', return_value=(files[key], '')):
+                wizard.capture[key].click()
+        assert '校准通过' in wizard.note.text() and wizard.buttons.points == buttons.points
+        assert [f.name for f in wizard.folder.iterdir()] == ['buttons.npz']
+        assert not Buttons.load(wizard.folder.parent / '3')
+        wizard.cancel.click()
+        start.assert_not_called()
+    print('PASS dedicated calibration, no inventory or execution, one instance, file input, shared samples')
     assert not mark_dialog.offer_marks(ctx, 3, p)
     assert mark_dialog.offer_marks(ctx, 2, p)
     assert not mark_dialog.offer_marks(ctx, 2, p)
@@ -188,7 +217,8 @@ def run(host, root):
     ui = mark_dialog._window
     assert ui.isVisible() and not ui.commit.isEnabled() and ui.preview.isEnabled()
     assert not ui.consent.isChecked() and '啄木鸟' in ui.records.toPlainText()
-    assert ui.buttons is None and ui.single.isChecked()
+    assert ui.buttons.points == buttons.points and ui.single.isChecked()
+    assert not mark_dialog.offer_calibration(ctx, 2)
     ui.use_file.setChecked(True)
     for key in samples:
         with patch.object(mark_dialog.QFileDialog, 'getOpenFileName', return_value=(files[key], '')):

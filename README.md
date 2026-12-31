@@ -2,24 +2,35 @@
 
 从你已有的驱动盘里为一个角色挑出六张，对照现穿，告诉你哪几张要一起换、下一档先升哪张。选盘在本机完成，换装和强化由你在游戏里操作。
 
-## 下载 · 0.11.1 正式版
+## 下载 · 0.11.2 正式版
 
 | 选择版本 | 下载 | 怎么用 |
 | --- | --- | --- |
-| Windows 独立版 | **[下载 Windows x64 版](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.11.1/DiscOptimizer-Windows-x64-v0.11.1.zip)** | 完整解压，双击 `启动驱动盘优化器.exe`，导入已有仓库 JSON。无需安装一条龙或 Python。 |
-| 一条龙插件 | **[下载 disc_optimizer.zip](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.11.1/disc_optimizer.zip)** | 在[插件市场](https://zzz-plugin-data.onedragon-anyone.top/plugins/disc_optimizer/)搜索「驱动盘优化器」，或在一条龙「插件管理 → 导入 ZIP」选择压缩包。 |
+| Windows 独立版 | **[下载 Windows x64 版](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.11.2/DiscOptimizer-Windows-x64-v0.11.2.zip)** | 完整解压，双击 `启动驱动盘优化器.exe`，导入已有仓库 JSON。无需安装一条龙或 Python。 |
+| 一条龙插件 | **[下载 disc_optimizer.zip](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.11.2/disc_optimizer.zip)** | 在[插件市场](https://zzz-plugin-data.onedragon-anyone.top/plugins/disc_optimizer/)搜索「驱动盘优化器」，或在一条龙「插件管理 → 导入 ZIP」选择压缩包。 |
 
 **只需下载其中一个。** 两个版本使用相同的选盘规则，图片都已随包提供。扫描和游戏内标记仅在一条龙插件中提供，默认关闭。
 
-[发行说明](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/tag/v0.11.1) · [独立版使用说明](docs/windows.md) · [本版源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/archive/refs/tags/v0.11.1.zip) · [反馈问题](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/issues)
+[发行说明](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/tag/v0.11.2) · [独立版使用说明](docs/windows.md) · [本版源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/archive/refs/tags/v0.11.2.zip) · [反馈问题](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/issues)
 
 ## 整理驱动盘
 
-点「驱动盘 → 整理驱动盘」，按套装或号位查看建议和每张盘的保留理由。默认只建议弃置未强化的 S 级 1–3 号闲盘，同套同号位还得有至少两张备用。已穿戴、已固定、归属不明和当前方案要用的盘会受保护。两种版本都能应用本地标记、撤销上次更改或导出清单。
+在任意页面点顶部 **「锁定 / 弃置」** 就能看到「建议锁定」，也能切换到「建议弃置」。插件版在「扫描」右边另有 **「校准」**，无需先导入仓库或选盘。升级后请重新打开一条龙，再点插件 ▶。独立版支持本地整理。
 
-**游戏内标记仍在试用，尚未通过真实账号写入验收。** 建议先选一张闲盘试锁。点「只选这张 → 发送至一条龙」，按[校准与核对步骤](disc_optimizer/使用说明.md#第一次用游戏内标记)操作。只有在一条龙窗口完成校准、核对、勾选并确认执行后，才会点击游戏里的标记按钮。按 **F10** 可停止。
+![一条龙版顶部的扫描、锁定与弃置、校准入口](docs/screenshots/mark-toolbar.png)
+
+按套装或号位查看建议和每张盘的保留理由。默认只建议弃置未强化的 S 级 1–3 号闲盘，同套同号位还得有至少两张备用。已穿戴、已固定、归属不明和当前方案要用的盘会受保护。两种版本都能应用本地标记、撤销上次更改或导出清单。
+
+**游戏内标记仍在试用，尚未通过真实账号写入验收。** 首次点「校准」，在游戏里对同一张闲盘依次取样普通、锁定、解锁后弃置，结束后手动恢复原状。可在本机直接取样，无需上传截图。建议按[校准与核对步骤](disc_optimizer/使用说明.md#第一次用游戏内标记)先试一张，点「复核建议锁定 → 只选这张 → 发送至一条龙」。只有在一条龙窗口完成校准、核对、勾选并确认执行后，才会点击游戏里的标记按钮。按 **F10** 可停止。
 
 本功能不会拆解、解锁或取消游戏内弃置。本地撤销只影响本地存档。**其他任务可能会拆解「全部已弃置」，使用前先检查一条龙的拆解设置。** [留弃规则与攻略来源](disc_optimizer/使用说明.md#如何决定留弃)
+
+<details>
+<summary>查看一条龙的校准窗口</summary>
+
+![校准窗口内的三种取样按钮及截图选项](docs/screenshots/mark-calibration.png)
+
+</details>
 
 ## 实际配装示例
 
@@ -44,7 +55,7 @@
 
 </details>
 
-以上截图来自一条龙插件版。独立版没有顶部的「扫描」按钮。
+以上配装示例取自早期插件版。新版入口见上方顶栏示例。独立版没有「扫描」和「校准」按钮。
 
 ## 开始使用
 

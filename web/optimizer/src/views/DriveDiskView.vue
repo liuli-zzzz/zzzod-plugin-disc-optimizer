@@ -1,7 +1,7 @@
 <template>
   <div class="flex flex-col h-full min-h-0">
     <!-- 右侧滚动区域 -->
-    <div class="flex-1 overflow-y-auto p-4 min-h-0 bg-base-200">
+    <div ref="warehouseScroll" class="flex-1 overflow-y-auto p-4 min-h-0 bg-base-200">
       <!-- 主容器（6XL宽度） -->
       <div class="max-w-6xl mx-auto warehouse">
         <!-- 过滤卡片 -->
@@ -125,6 +125,8 @@ import { iconService } from '../services/icon.service';
 
 const saveStore = useSaveStore();
 const gameDataStore = useGameDataStore();
+const props = defineProps<{lockRequest?:number}>()
+const warehouseScroll = ref<HTMLElement>()
 
 // 创建弹窗控制
 const showCreateModal = ref(false);
@@ -235,6 +237,15 @@ function toggleReview(){
   }else filters.value.positions=previousSlots
   organize.value=!organize.value
 }
+// Keep the current inventory, filters and undo operation when already in the warehouse.
+watch(()=>props.lockRequest, async request=>{
+  if(!request)return
+  if(!organize.value)toggleReview()
+  kind.value='lock'
+  showAllSets.value=false
+  await nextTick()
+  if(warehouseScroll.value)warehouseScroll.value.scrollTop=0
+},{immediate:true})
 watch(()=>saveStore.currentRawSave,()=>{
   undo.value=undefined
   message.value=''

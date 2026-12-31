@@ -110,9 +110,10 @@ class LocalHandler(BaseHTTPRequestHandler):
         self.close_connection = True
 
     def do_POST(self):
-        # Both requests only open a native dialog. The browser cannot start an operation.
+        # Only open a native dialog. The browser cannot start an operation.
         marking = self.path == '/mark-dialog' and self.server.offer_marks is not None
-        if not marking and (self.path != '/scan-dialog' or self.server.show_dialog is None):
+        calibration = self.path == '/mark-calibration' and self.server.show_calibration is not None
+        if not marking and not calibration and (self.path != '/scan-dialog' or self.server.show_dialog is None):
             return self.send_error(501)
         if (
             self.headers.get_all('Host') != [self.server.authority]
@@ -143,6 +144,9 @@ class LocalHandler(BaseHTTPRequestHandler):
             except (ValueError, RecursionError, OSError):
                 return self.send_error(400)
             if not self.server.offer_marks(plan):
+                return self.send_error(409)
+        elif calibration:
+            if not self.server.show_calibration():
                 return self.send_error(409)
         else:
             self.server.show_dialog()
@@ -212,6 +216,7 @@ class LocalServer(ThreadingHTTPServer):
         self.site = site
         self.show_dialog = None
         self.offer_marks = None
+        self.show_calibration = None
         self.dialog_token = secrets.token_hex(24)
         self._preview_lock = threading.Lock()
         self._preview: tuple[str, float, str, bytes, bool] | None = None

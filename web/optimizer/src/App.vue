@@ -3,7 +3,7 @@
     <header class="app-head">
       <div class="head-row">
         <button class="app-brand" @click="currentView='workbench'">
-          <img src="/disc.svg" alt="" width="32" height="32"/>驱动盘优化器
+          <img src="/disc.svg" alt="" width="32" height="32"/><span>驱动盘优化器</span>
         </button>
         <nav aria-label="主导航">
           <ul>
@@ -13,6 +13,7 @@
         </nav>
         <div class="head-actions">
           <ScanEntry v-if="isInstance && isAppInitialized" toolbar />
+          <MarkEntry v-if="isAppInitialized" @review="openMarkReview" />
           <button class="head-save" type="button" @click="currentView='saves'" title="本机存档">
             <i aria-hidden="true" class="ri-hard-drive-3-line"></i>
             <span>{{space ? space+' · ' : ''}}{{saveStore.currentSaveName || '本地存档'}}</span>
@@ -63,7 +64,9 @@
       </div>
       <!-- 初始化完成后显示视图 -->
       <KeepAlive v-else include="CharacterView">
-        <component :is="activeComponent" :key="currentView==='saves'?'saves':currentView+'-'+(saveStore.currentSaveName??'')" @open-saves="currentView='saves'" @open-characters="currentView='characters'" @open-workbench="currentView='workbench'" @synced="showSynced" />
+        <component :is="activeComponent" :key="currentView==='saves'?'saves':currentView+'-'+(saveStore.currentSaveName??'')"
+          v-bind="currentView==='drive-disks' ? {lockRequest} : {}"
+          @open-saves="currentView='saves'" @open-characters="currentView='characters'" @open-workbench="currentView='workbench'" @synced="showSynced" />
       </KeepAlive>
     </div>
   </div>
@@ -74,6 +77,7 @@ import { version as releaseVersion, homepage as projectUrl } from '../../../disc
 import { ref, computed, onMounted, watch, defineAsyncComponent } from 'vue';
 import DriveWorkbench from './views/DriveWorkbench.vue';
 import ScanEntry from './components/business/ScanEntry.vue';
+import MarkEntry from './components/business/MarkEntry.vue';
 const ComponentGallery = defineAsyncComponent(()=>import('./views/ComponentGallery.vue'));
 const CharacterView = defineAsyncComponent(()=>import('./views/CharacterView.vue'));
 const TeamView = defineAsyncComponent(()=>import('./views/TeamView.vue'));
@@ -98,6 +102,11 @@ const saveStore = useSaveStore();
 
 const VIEW_STORAGE_KEY = 'zzz_optimizer.currentView';
 const currentView = ref('workbench');
+const lockRequest = ref(0)
+function openMarkReview() {
+  currentView.value = 'drive-disks'
+  lockRequest.value++
+}
 const syncMessage=ref('')
 function showSynced(message:string){
   syncMessage.value=message
@@ -191,6 +200,7 @@ onMounted(async () => {
 });
 
 watch(currentView, (v) => {
+  if(v!=='drive-disks')lockRequest.value=0
   if(v!=='workbench')syncMessage.value=''
   localStorage.setItem(VIEW_STORAGE_KEY, v);
   if(content.value)content.value.scrollTop=0;
@@ -211,12 +221,12 @@ watch(currentView, (v) => {
 .app-head button:hover {background:color-mix(in oklab,currentColor 7%,transparent)}
 .app-head [aria-current=page] {background:#1c3029!important;color:#d0ff81!important}
 .app-head button:focus-visible {outline:2px solid #569223}
-@media(max-width:1180px) {
+@media(max-width:1360px) {
  .head-row {padding:10px 18px;gap:10px}
  .app-head nav button {padding:8px 10px}
  .app-head nav i {display:none}
 }
-@media(max-width:1020px) {
+@media(max-width:1140px) {
  .head-row {flex-wrap:wrap;gap:6px;padding:8px 14px}
  .app-head nav {order:3;overflow-x:auto;flex-basis:100%;scrollbar-width:thin}
  .app-head nav ul {gap:2px;justify-content:space-between}
@@ -226,13 +236,18 @@ watch(currentView, (v) => {
  .head-actions {gap:1px}
  .app-head .head-save span {max-width:82px}
 }
-@media(max-width:530px) {
+@media(max-width:650px) {
  .app-head .head-save span {display:none}
  .app-head .head-actions .scan-open {padding:6px 10px}
  .app-head .head-actions button {padding:6px}
 }
+@media(max-width:545px) {
+ .app-head .app-brand span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .head-row {padding-inline:9px}
+}
 @media(max-width:370px) {
- .app-head .app-brand img {display:none}
+ .app-head .head-actions .scan-open {padding:6px 7px}
+ .app-head .head-actions .scan-open svg {display:none}
  .app-head .head-actions button {padding:4px}
 }
 </style>

@@ -118,7 +118,7 @@ function apply(){
     </div>
     <div class="review-info">
       <label><input type="checkbox" v-model="wide"> 扩大弃置范围</label>
-      <span>{{waiting || (token?'点复核可发送至一条龙。':'独立版只改本地标记。')+'锁定仍参与选盘，弃置会排除。'}}</span>
+      <span>{{waiting || (token?'首次用游戏标记可先点顶部「校准」，复核后发送至一条龙。':'独立版只改本地标记。')+'锁定仍参与选盘，弃置会排除。'}}</span>
       <details>
         <summary>整理依据</summary>
         <p>按全仓判断，再按所选套装和号位显示。保护已穿戴、固定、归属不明、当前角色方案及强化候选。其他角色的未固定方案未逐一试算。</p>
