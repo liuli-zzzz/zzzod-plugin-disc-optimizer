@@ -1,13 +1,13 @@
 {
   "id": "disc_optimizer",
   "name": "驱动盘优化器",
-  "version": "0.10.3-beta.1",
+  "version": "0.11.1",
   "author": {
     "name": "liuli-zzzz",
     "url": "https://github.com/liuli-zzzz"
   },
-  "summary": "从现有仓库选出六张驱动盘，对照当前穿戴，给出换盘和强化顺序。内置代理人影画、音擎和驱动盘扫描，默认关闭。点 ▶ 打开，顶部「扫描」按需启用，F10 停止。支持手动导入与本地备份。",
-  "versionCode": 1,
+  "summary": "根据现有仓库推荐配装和强化顺序。点 ▶ 打开，支持导入与备份。顶部「扫描」按需识别驱动盘、音擎和代理人影画。在「驱动盘」复核锁定与弃置。游戏内标记需校准和单独确认，仍在试用，只改标记，不拆解。按 F10 停止。",
+  "versionCode": 2,
   "homepage": "https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer",
   "risk": [
     "automation",

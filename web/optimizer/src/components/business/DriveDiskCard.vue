@@ -3,7 +3,7 @@
     class="card bg-base-100 shadow compact-card border border-base-300 w-52 transition-all overflow-hidden"
     :class="{ 'cursor-pointer hover:border-primary hover:shadow-2xl': !readonly }"
     :data-disc="disk.id" :data-upgrade="upgrade?.next" :data-risky="upgrade?.risky||undefined" :tabindex="upgrade ? -1 : undefined"
-    @click="!readonly && emit('edit', disk.id)"
+    @click="!busy && !readonly && emit('edit', disk.id)"
   >
     <!-- 顶部彩边 -->
     <div class="h-1 w-full" :class="rarityGradientClass"></div>
@@ -49,7 +49,8 @@
                 class="btn btn-ghost btn-xs btn-circle"
                 :class="{ 'text-warning': disk.locked }"
                 @click.stop="toggleLocked"
-                title="锁定/解锁"
+                :disabled="busy||readonly" type="button"
+                :title="disk.locked?'解锁':'锁定并保留选盘资格'" :aria-label="disk.locked?'解锁':'锁定'"
               >
                 <svg v-if="disk.locked" xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
@@ -63,7 +64,8 @@
                 class="btn btn-ghost btn-xs btn-circle"
                 :class="{ 'text-error': disk.trash }"
                 @click.stop="toggleTrash"
-                title="标记弃置"
+                :disabled="busy||readonly||(!disk.trash && (disk.locked || !!protectedBy))" type="button"
+                :title="disk.trash?'取消弃置':protectedBy||'标记弃置，排除选盘'" :aria-label="disk.trash?'取消弃置':'标记弃置'"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
@@ -77,6 +79,9 @@
       <span v-if="upgrade" class="disc-step">{{ upgrade.label }} · 升至 +{{ upgrade.next }}
         <small v-if="upgrade.hint">{{upgrade.hint}}</small>
       </span>
+      <div v-if="reason || disk.locked || disk.trash" class="review-tag" :class="{'is-trash':disk.trash}">
+        {{discId(disk.id)}} · {{reason || (disk.locked?'已锁定':'已弃置')}}
+      </div>
       <!-- Main Stat -->
       <div class="mt-2 flex justify-between items-center">
         <span class="text-sm font-semibold">{{ getMainStatName() }}</span>
@@ -126,6 +131,7 @@
 
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
+import { discId } from '../../workbench/inventory'
 import { DriveDisk } from '../../model/drive-disk';
 import { getPropertyCnName, Rarity, PropertyType } from '../../model/base';
 import { iconService } from '../../services/icon.service';
@@ -140,6 +146,9 @@ type PerfectGrowthResult = ReturnType<DriveDisk['getPerfectGrowthStats']>;
 const props = defineProps<{
   disk: DriveDisk;
   readonly?: boolean;
+  reason?:string;
+  protectedBy?:string;
+  busy?:boolean;
   effectiveStats?: PropertyType[]; // 有效词条，用于计算理想属性
   highlightStats?: readonly PropertyType[];
   upgrade?: { label: string; next: number; hint?: string; risky?: boolean };
@@ -315,6 +324,9 @@ function formatValue(value: number, isPercent: boolean) {
 </script>
 
 <style scoped>
+.review-tag { font-size:12px; color:var(--accent); background:var(--soft); padding:5px 7px; border-radius:6px; font-weight:600; overflow-wrap:anywhere }
+.review-tag.is-trash { color:#ab2b36; background:#ffebea }
+
 .compact-card {
   min-height: 220px;
 }

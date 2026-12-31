@@ -2,16 +2,24 @@
 
 从你已有的驱动盘里为一个角色挑出六张，对照现穿，告诉你哪几张要一起换、下一档先升哪张。选盘在本机完成，换装和强化由你在游戏里操作。
 
-## 下载 · 0.10.3 Beta 1
+## 下载 · 0.11.1 正式版
 
 | 选择版本 | 下载 | 怎么用 |
 | --- | --- | --- |
-| Windows 独立版 | **[下载 Windows x64 版](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.10.3-beta.1/DiscOptimizer-Windows-x64-v0.10.3-beta.1.zip)** · 48.4 MiB | 完整解压，双击 `启动驱动盘优化器.exe`，导入已有仓库 JSON。无需安装一条龙或 Python。 |
-| 一条龙插件 | **[下载 disc_optimizer.zip](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.10.3-beta.1/disc_optimizer.zip)** · 39.7 MiB | 在一条龙「插件管理 → 导入 ZIP」里直接选择压缩包。支持从游戏画面扫描。 |
+| Windows 独立版 | **[下载 Windows x64 版](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.11.1/DiscOptimizer-Windows-x64-v0.11.1.zip)** | 完整解压，双击 `启动驱动盘优化器.exe`，导入已有仓库 JSON。无需安装一条龙或 Python。 |
+| 一条龙插件 | **[下载 disc_optimizer.zip](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/download/v0.11.1/disc_optimizer.zip)** | 在[插件市场](https://zzz-plugin-data.onedragon-anyone.top/plugins/disc_optimizer/)搜索「驱动盘优化器」，或在一条龙「插件管理 → 导入 ZIP」选择压缩包。 |
 
-**只需下载其中一个。** 两个版本使用相同的选盘规则，图片都已随包提供。 自动扫描仅在一条龙插件中提供，默认关闭。
+**只需下载其中一个。** 两个版本使用相同的选盘规则，图片都已随包提供。扫描和游戏内标记仅在一条龙插件中提供，默认关闭。
 
-[发行说明](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/tag/v0.10.3-beta.1) · [独立版使用说明](docs/windows.md) · [本版源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/archive/refs/tags/v0.10.3-beta.1.zip) · [反馈问题](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/issues)
+[发行说明](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases/tag/v0.11.1) · [独立版使用说明](docs/windows.md) · [本版源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/archive/refs/tags/v0.11.1.zip) · [反馈问题](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/issues)
+
+## 整理驱动盘
+
+点「驱动盘 → 整理驱动盘」，按套装或号位查看建议和每张盘的保留理由。默认只建议弃置未强化的 S 级 1–3 号闲盘，同套同号位还得有至少两张备用。已穿戴、已固定、归属不明和当前方案要用的盘会受保护。两种版本都能应用本地标记、撤销上次更改或导出清单。
+
+**游戏内标记仍在试用，尚未通过真实账号写入验收。** 建议先选一张闲盘试锁。点「只选这张 → 发送至一条龙」，按[校准与核对步骤](disc_optimizer/使用说明.md#第一次用游戏内标记)操作。只有在一条龙窗口完成校准、核对、勾选并确认执行后，才会点击游戏里的标记按钮。按 **F10** 可停止。
+
+本功能不会拆解、解锁或取消游戏内弃置。本地撤销只影响本地存档。**其他任务可能会拆解「全部已弃置」，使用前先检查一条龙的拆解设置。** [留弃规则与攻略来源](disc_optimizer/使用说明.md#如何决定留弃)
 
 ## 实际配装示例
 
@@ -52,11 +60,24 @@
 - 一次扫描会用一条龙控制前台游戏、切换页面和识别画面。代理人扫描从 C 键进入列表，再点「基础」读取等级和影画。音擎从仓库识别穿戴头像。归属不明时请在角色页核对。本版不扫描装备页，无需米游社登录。
 - 本地网页只监听 127.0.0.1。扫描截图和导出保存在一条龙的 `plugin_data/disc_optimizer/` 下，选盘存档按浏览器和实例隔离。插件不会将玩家仓库或截图上传到项目仓库。
 - 扫描会尝试同步到当前实例的仓库。多个在用仓库会先预览，部分扫描保留原穿戴，冲突项留待核对。切换游戏账号前请分实例或在「存档 → 一条龙扫描同步」选择每次预览。清理浏览器或迁移前请先导出备份。
-- 本版为 Beta。自动操作可能受分辨率、游戏版本和界面状态影响，扫描前请了解游戏规则，自行决定是否启用。遇到问题可停止并手动导入。反馈时请隐去 UID 和个人信息。
+- 扫描和游戏内标记需要控制前台游戏。分辨率、游戏版本和界面状态会影响识别，请先了解游戏规则，自行决定是否启用。遇到问题可停止并手动导入。反馈时请隐去 UID 和个人信息。
 
 ## 推荐依据
 
 采用 3.4 正式服数据。推荐方案默认按核心技 F、音擎 60 级满突破比较，保留存档原值，未统一计入音擎精炼和被动。比较指数只适合在同一角色和设定下对照。详见[选盘和强化规则](disc_optimizer/攻略选盘与强化顺序.md)。
+
+## 构建与测试
+
+仓库已包含可加载的 `disc_optimizer` 目录。修改网页后，在项目根目录依次运行以下命令。构建使用仓库中的游戏资料和锁文件。
+
+```sh
+pnpm --dir web/optimizer install --frozen-lockfile --ignore-scripts
+pnpm --dir web/optimizer run typecheck
+pnpm --dir web/optimizer test
+python scripts/build_site.py
+```
+
+插件要求一条龙 2.6.2 或以上和 Python 3.11 或以上。若本机有一条龙源码和对应的 Python 环境，可在该环境中运行 `python scripts/scanner/test_marks.py <一条龙源码根目录> .`，用模拟画面和虚拟点击验证锁定、弃置和停机。Windows x64 环境安装 PyInstaller 后可执行 `python scripts/build_windows.py` 生成独立版。插件包按[一条龙官方工具](https://github.com/OneDragon-Anyone/plugin-tools)构建并校验。
 
 ## 署名与许可
 

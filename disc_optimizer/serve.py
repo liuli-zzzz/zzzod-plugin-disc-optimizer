@@ -110,17 +110,42 @@ class LocalHandler(BaseHTTPRequestHandler):
         self.close_connection = True
 
     def do_POST(self):
-        # 唯一可请求的动作是显示一条龙的设置窗口。网页不能确认、指定选项或启动扫描。
-        if self.path != '/scan-dialog' or self.server.show_dialog is None:
+        # Both requests only open a native dialog. The browser cannot start an operation.
+        marking = self.path == '/mark-dialog' and self.server.offer_marks is not None
+        if not marking and (self.path != '/scan-dialog' or self.server.show_dialog is None):
             return self.send_error(501)
-        if (self.headers.get_all('Host') != [self.server.authority]
-                or self.headers.get_all('Origin') != [self.server.url]
-                or self.headers.get_all('Sec-Fetch-Site') != ['same-origin']
-                or self.headers.get_all('X-Disc-Dialog') != [self.server.dialog_token]
-                or self.headers.get_all('Content-Length') != ['0']
-                or 'Transfer-Encoding' in self.headers):
+        if (
+            self.headers.get_all('Host') != [self.server.authority]
+            or self.headers.get_all('Origin') != [self.server.url]
+            or self.headers.get_all('Sec-Fetch-Site') != ['same-origin']
+            or self.headers.get_all('X-Disc-Dialog') != [self.server.dialog_token]
+            or (not marking and self.headers.get_all('Content-Length') != ['0'])
+            or 'Transfer-Encoding' in self.headers
+        ):
             return self.send_error(403)
-        self.server.show_dialog()
+        if marking:
+            from .mark_plan import Plan
+
+            sizes = self.headers.get_all('Content-Length') or []
+            if (
+                len(sizes) != 1
+                or not re.fullmatch('[1-9][0-9]{0,6}', sizes[0])
+                or int(sizes[0]) > 1024 * 1024
+                or self.headers.get_all('Content-Type') != ['application/json']
+            ):
+                return self.send_error(400)
+            try:
+                self.connection.settimeout(5)
+                data = self.rfile.read(int(sizes[0]))
+                if len(data) != int(sizes[0]):
+                    return self.send_error(400)
+                plan = Plan.parse(data)
+            except (ValueError, RecursionError, OSError):
+                return self.send_error(400)
+            if not self.server.offer_marks(plan):
+                return self.send_error(409)
+        else:
+            self.server.show_dialog()
         self.send_content(b'', 'text/plain')
 
     def do_HEAD(self):
@@ -186,6 +211,7 @@ class LocalServer(ThreadingHTTPServer):
     def __init__(self, site: Site, port: int):
         self.site = site
         self.show_dialog = None
+        self.offer_marks = None
         self.dialog_token = secrets.token_hex(24)
         self._preview_lock = threading.Lock()
         self._preview: tuple[str, float, str, bytes, bool] | None = None

@@ -1,11 +1,13 @@
 """一次请求仅在本次宿主运行线程上可见。播放、日常和导出回调不继承。"""
 
 from dataclasses import dataclass
+from collections.abc import Callable
 from threading import Lock, Thread, local
 
 from one_dragon.base.operation.application.application_const import DEFAULT_GROUP_ID
 
 from .const import APP_ID
+from .mark_plan import Check
 
 
 @dataclass(frozen=True)
@@ -16,11 +18,20 @@ class ScanOptions:
     only_max_level_drive_disk: bool = False
 
 
+@dataclass(frozen=True)
+class MarkOptions:
+    check: Check
+    buttons: object
+    execute: bool
+    finished: Callable[[], None]
+    single: bool = False
+
+
 _request = local()
 _busy = Lock()
 
 
-def take_scan(ctx, index: int) -> ScanOptions | None:
+def take_scan(ctx, index: int) -> ScanOptions | MarkOptions | None:
     pending = getattr(_request, 'pending', None)
     if pending is None:
         return None
@@ -31,8 +42,8 @@ def take_scan(ctx, index: int) -> ScanOptions | None:
     return options
 
 
-def start_once(ctx, index: int, options: ScanOptions) -> str:
-    if not (options.scan_drive_disk or options.scan_wengine or options.scan_agent):
+def start_once(ctx, index: int, options: ScanOptions | MarkOptions) -> str:
+    if isinstance(options, ScanOptions) and not (options.scan_drive_disk or options.scan_wengine or options.scan_agent):
         return '请至少选择一项。'
     if ctx.current_instance_idx != index:
         return '实例已切换，请在当前实例重新打开。'
@@ -52,6 +63,8 @@ def start_once(ctx, index: int, options: ScanOptions) -> str:
         finally:
             _request.pending = None
             _busy.release()
+            if isinstance(options, MarkOptions):
+                options.finished()
 
     try:
         Thread(target=worker, name='disc-scan-once', daemon=True).start()

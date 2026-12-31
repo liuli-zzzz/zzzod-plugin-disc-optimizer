@@ -45,7 +45,9 @@ def _service(index: int, ctx=None) -> Session:
                 _quit_hook = app.aboutToQuit.connect(stop_all, Qt.ConnectionType.DirectConnection)
             _sessions[index] = Session(index)
         if ctx is not None:
+            from .mark_dialog import offer_marks
             _sessions[index].server.show_dialog = lambda: _offer_scan(ctx, index)
+            _sessions[index].server.offer_marks = lambda plan: offer_marks(ctx, index, plan)
         return _sessions[index]
 
 

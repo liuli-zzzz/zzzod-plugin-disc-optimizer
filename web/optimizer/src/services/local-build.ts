@@ -10,6 +10,7 @@ export function assignBuild(data:SaveDataZod,agentId:string,ids:readonly string[
   const cards=ids.map((id,i)=>{
     const card=data.discs.find(d=>d.id===id)
     if(!card || Number(card.slotKey)!==i+1)throw Error('盘位 '+(i+1)+' 已变化，请重新计算')
+    if(card.trash && !card.lock)throw Error('盘位 '+(i+1)+' 已弃置，请重新选盘')
     if(card.ownerUncertain)throw Error('盘位 '+(i+1)+' 归属待核对')
     const pin=owner.pinnedSlots?.[i+1]
     if(pin && pin!==id)throw Error('不能替换已固定的 '+(i+1)+' 号盘')

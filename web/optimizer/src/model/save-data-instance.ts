@@ -84,7 +84,6 @@ export class SaveData {
   private zodWengineLockMap: Map<string, boolean>;
   private zodWenginePhaseMap: Map<string, number>;
   private zodDriveDiskKeyMap: Map<string, string>;
-  private zodDriveDiskTrashMap: Map<string, boolean>;
 
   // 缓存管理
   private _cache: Map<string, any>;
@@ -122,7 +121,6 @@ export class SaveData {
     this.zodWengineLockMap = new Map();
     this.zodWenginePhaseMap = new Map();
     this.zodDriveDiskKeyMap = new Map();
-    this.zodDriveDiskTrashMap = new Map();
     this._cache = new Map();
     this._isCacheValid = false;
   }
@@ -227,7 +225,6 @@ export class SaveData {
   registerZodDriveDiskMetadata(data: ZodDiscData): void {
     this.original.discs.set(data.id, data);
     this.zodDriveDiskKeyMap.set(data.id, data.setKey);
-    this.zodDriveDiskTrashMap.set(data.id, data.trash ?? false);
   }
 
   /**
@@ -329,7 +326,7 @@ export class SaveData {
       substats,
       location: disk.equipped_agent ?? '',
       lock: disk.locked,
-      trash: this.zodDriveDiskTrashMap.get(disk.id) ?? false,
+      trash: disk.trash,
       id: disk.id,
     };
   }
@@ -595,9 +592,6 @@ export class SaveData {
     if (!this.zodDriveDiskKeyMap.has(disk.id)) {
       this.zodDriveDiskKeyMap.set(disk.id, disk.game_id);
     }
-    if (!this.zodDriveDiskTrashMap.has(disk.id)) {
-      this.zodDriveDiskTrashMap.set(disk.id, false);
-    }
     this.updated_at = new Date();
     // 触发缓存失效
     this._invalidateCache();
@@ -683,7 +677,6 @@ export class SaveData {
     if (result) {
       this.original.discs.delete(diskId);
       this.zodDriveDiskKeyMap.delete(diskId);
-      this.zodDriveDiskTrashMap.delete(diskId);
       this.updated_at = new Date();
       // 触发缓存失效
       this._invalidateCache();

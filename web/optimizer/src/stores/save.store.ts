@@ -26,6 +26,7 @@
 
 import { defineStore } from 'pinia';
 import { ref, computed } from 'vue';
+import { applyMarks, markOf, protectedDiscs, type MarkChange } from '../services/disc-marks'
 import { assignBuild, type ManualChoices } from '../services/local-build';
 import { SaveData } from '../model/save-data-instance';
 import { dataLoaderService } from '../services/data-loader.service';
@@ -793,20 +794,12 @@ export const useSaveStore = defineStore('save', () => {
       return false;
     }
 
-    // 解除所有角色装备引用
-    rawSave.characters?.forEach((c) => {
-      if (!c.equippedDiscs) return;
-      for (const [slotKey, equippedId] of Object.entries(c.equippedDiscs)) {
-        if (equippedId === diskId) {
-          c.equippedDiscs[slotKey] = '';
-        }
-      }
-    });
-
-    rawSave.discs = rawSave.discs.filter((d) => d.id !== diskId);
-    await saveToStorage();
-
-    return await switchSave(currentSaveName.value);
+    if(protectedDiscs(rawSave).has(diskId))return false
+    await editCurrent(draft=>{
+      if(protectedDiscs(draft).has(diskId))throw Error('请先解除锁定或穿戴')
+      draft.discs=draft.discs.filter(d=>d.id!==diskId)
+    })
+    return true
   }
 
   /**
@@ -870,69 +863,30 @@ export const useSaveStore = defineStore('save', () => {
     return true;
   }
 
-  /**
-   * 更新驱动盘锁定状态
-   */
-  async function updateDriveDiskLocked(diskId: string, locked: boolean): Promise<boolean> {
-    if (!currentSaveName.value) {
-      return false;
+  async function markDiscs(changes:readonly MarkChange[],reserved?:ReadonlySet<string>) {
+    let reverse:MarkChange[]=[]
+    await editCurrent(draft=>{reverse=applyMarks(draft,changes,reserved)})
+    const saved=currentRawSave.value
+    const revision=JSON.stringify(saved)
+    return async ()=>{
+      if(!saved || saved!==currentRawSave.value || JSON.stringify(saved)!==revision)
+        throw Error('存档已变化，无法撤销上次整理')
+      await editCurrent(draft=>{
+        // Undoing a lock may restore an earlier trash mark on the exact same revision.
+        applyMarks(draft,reverse.map(({id})=>({id,mark:'clear'})))
+        applyMarks(draft,reverse)
+      })
     }
-
-    const save = saves.value.get(currentSaveName.value);
-    const rawSave = rawSaves.value.get(currentSaveName.value);
-    if (!save || !rawSave) {
-      return false;
-    }
-
-    // 更新实例对象
-    const disk = save.getAllDriveDisks().find(d => d.id === diskId);
-    if (!disk) {
-      return false;
-    }
-    disk.locked = locked;
-
-    // 更新原始数据
-    const rawDisk = rawSave.discs?.find(d => d.id === diskId);
-    if (!rawDisk) {
-      return false;
-    }
-    rawDisk.lock = locked;
-
-    await saveToStorage();
-    return true;
   }
 
-  /**
-   * 更新驱动盘弃置状态
-   */
-  async function updateDriveDiskTrash(diskId: string, trash: boolean): Promise<boolean> {
-    if (!currentSaveName.value) {
-      return false;
-    }
-
-    const save = saves.value.get(currentSaveName.value);
-    const rawSave = rawSaves.value.get(currentSaveName.value);
-    if (!save || !rawSave) {
-      return false;
-    }
-
-    // 更新实例对象
-    const disk = save.getAllDriveDisks().find(d => d.id === diskId);
-    if (!disk) {
-      return false;
-    }
-    disk.trash = trash;
-
-    // 更新原始数据
-    const rawDisk = rawSave.discs?.find(d => d.id === diskId);
-    if (!rawDisk) {
-      return false;
-    }
-    rawDisk.trash = trash;
-
-    await saveToStorage();
-    return true;
+  async function toggleMark(id:string,mark:'lock'|'trash',enabled:boolean) {
+    const d=currentRawSave.value?.discs.find(row=>row.id===id)
+    if(!d)return false
+    if(enabled || markOf(d)===mark)await markDiscs([{id,mark:enabled?mark:'clear'}])
+    return true
   }
+  const updateDriveDiskLocked=(id:string,locked:boolean)=>toggleMark(id,'lock',locked)
+  const updateDriveDiskTrash=(id:string,trash:boolean)=>toggleMark(id,'trash',trash)
 
   // ==================== 自选BUFF管理 ====================
 
@@ -1087,6 +1041,7 @@ export const useSaveStore = defineStore('save', () => {
     previewZodImportWithOptions,  // 预览导入结果（不落盘）
     updateAgentEffectiveStats,    // 更新角色有效词条
     updateAgentTargetSets,        // 更新角色目标套装配置
+    markDiscs,
     updateDriveDiskLocked,        // 更新驱动盘锁定状态
     updateDriveDiskTrash,         // 更新驱动盘弃置状态
     addCustomBuff,                // 添加自选BUFF

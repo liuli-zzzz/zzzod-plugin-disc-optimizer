@@ -9,6 +9,8 @@
           <div class="warehouse-toolbar">
             <div class="warehouse-heading">驱动盘 <span>{{ filteredAndSortedDisks.length }} 张</span></div>
             <button v-if="filters.sets.length" class="warehouse-clear" type="button" @click="clearSetFilters">清空套装</button>
+            <button type="button" class="warehouse-add" :aria-pressed="organize"
+              data-testid="organize" @click="toggleReview">{{organize?'退出整理':'整理驱动盘'}}</button>
             <button type="button" class="warehouse-add" @click="openCreateModal">
               <span aria-hidden="true">＋</span><span>添加驱动盘</span>
             </button>
@@ -25,13 +27,20 @@
             {{ showAllSets ? '收起套装' : '全部 ' + availableSets.length + ' 套' }}
             {{ filters.sets.length ? ' · 已选 ' + filters.sets.length : '' }}
           </button>
-          <div class="warehouse-slots" role="group" aria-label="号位">
+          <div :class="{'review-slots':organize}" class="warehouse-slots" role="group" aria-label="号位">
+            <button v-if="organize" type="button" :aria-pressed="!filters.positions.length" @click="filters.positions=[]">全号位</button>
             <button v-for="pos in positions" :key="pos.value" type="button"
               :aria-pressed="!onlyUpgrades&&filters.positions.includes(pos.value)" @click="selectPosition(pos.value)">
               {{ pos.label }}<span> 号</span>
             </button>
           </div>
+          <DiscReviewPanel v-if="organize" v-model:kind="kind" v-model:wide="wide" :rows="filteredRows" :all="inventory.discs" :guards="guards"
+            :reviews="reviews" :waiting="waiting" :busy="busy" :error="markError" @apply="apply" />
         </section>
+        <div v-if="message || markError || busy" class="review-message" role="status">
+          {{busy?'正在保存…':markError || message}}
+          <button v-if="undo && !busy" type="button" class="warehouse-clear" @click="revert">撤销上次标记</button>
+        </div>
 
         <div v-if="actor" class="disk-legend">
           <label>按角色看
@@ -41,15 +50,15 @@
           </label>
           <span class="disk-key"><i class="disk-good"></i>有效副词条</span>
           <span class="disk-key"><i class="disk-max"></i>已满级</span>
-          <button v-if="upgrades.size" type="button" class="disk-find" data-testid="only-upgrades"
+          <button v-if="!organize && upgrades.size" type="button" class="disk-find" data-testid="only-upgrades"
             :aria-pressed="onlyUpgrades" @click="onlyUpgrades=!onlyUpgrades">
             {{ onlyUpgrades?'返回原筛选':'只看强化' }} · {{ upgrades.size }} 张
           </button>
-          <button v-if="nextUpgrade" type="button" class="disk-find" data-testid="locate-upgrade" @click="locateUpgrade">
+          <button v-if="!organize && nextUpgrade" type="button" class="disk-find" data-testid="locate-upgrade" @click="locateUpgrade">
             <span>{{ nextUpgrade.disc.position }} 号 {{ nextUpgrade.disc.set_name }} {{discId(nextUpgrade.disc.id)}} · +{{nextUpgrade.disc.level}} → +{{ nextUpgrade.next }}</span>
             <strong>定位 ↓</strong>
           </button>
-          <span v-else class="text-xs opacity-75">{{ subjectError || claimWarning || (!advice ? '正在核对角色…' :
+          <span v-else-if="!organize" class="text-xs opacity-75">{{ subjectError || claimWarning || (!advice ? '正在核对角色…' :
             advice.diagnosis?.status==='review' ? '先核对角色与穿戴' :
             advice.diagnosis?.status==='preview' ? '试算中，暂不标记强化' : '当前没有推荐强化的盘') }}</span>
         </div>
@@ -57,9 +66,11 @@
 
         <div class="warehouse-grid" ref="grid">
           <DriveDiskCard
-            v-for="disk in filteredAndSortedDisks"
+            v-for="disk in visibleDiscs"
             :key="disk.id"
             :disk="disk"
+            :reason="organize ? reviews.get(disk.id)?.reason : undefined"
+            :protected-by="waiting || guards.get(disk.id)" :busy="busy"
             :highlight-stats="advice?.active"
             :upgrade="upgrades.get(disk.id)"
             @edit="openEditModal"
@@ -68,6 +79,8 @@
           />
         </div>
 
+        <button v-if="visibleDiscs.length<filteredAndSortedDisks.length" class="warehouse-clear mx-auto block my-4"
+          type="button" @click="limit+=60">继续显示 · 还有 {{filteredAndSortedDisks.length-visibleDiscs.length}} 张</button>
         <!-- 空状态 -->
         <div v-if="filteredAndSortedDisks.length === 0" class="flex flex-col items-center justify-center min-h-100 text-base-content/50 text-xl">
           <div class="text-6xl mb-4">🔍</div>
@@ -96,6 +109,9 @@
 
 <script setup lang="ts">
 import './inventory.css'
+import DiscReviewPanel from '../components/business/DiscReviewPanel.vue'
+import {protectedDiscs,type MarkChange} from '../services/disc-marks'
+import {reviewDiscs,type ReviewKind} from '../workbench/disc-review'
 import { ref, computed, onMounted, watch, nextTick } from 'vue';
 import { useDiscPlan } from '../workbench/use-disc-plan'
 import { choices,discId } from '../workbench/inventory'
@@ -116,8 +132,10 @@ const showEditModal = ref(false);
 const editingDiskId = ref<string | null>(null);
 
 // 筛选条件
-const { inventory, actor, actorId, s, advice, resume, subjectError, claimWarning } = useDiscPlan()
-watch(actor, a => {
+const { inventory, actor, actorId, s, advice, resume, subjectError, claimWarning, checking, evidence } = useDiscPlan()
+const busy=ref(false)
+watch(actor, (a,previous) => {
+  if(busy.value && a && previous?.id===a.id)return
   if (a) actorId.value = a.id
   s.value = a ? choices(a) : undefined
 }, { immediate: true })
@@ -186,8 +204,45 @@ const availableSets = computed(() => {
   return Array.from(setNames).sort();
 });
 
+const organize=ref(false)
+const kind=ref<ReviewKind>('trash')
+const wide=ref(false)
+const limit=ref(60)
+const message=ref('')
+const markError=ref('')
+const undo=ref<()=>Promise<void>>()
+const waiting=computed(()=>claimWarning.value || subjectError.value ||
+  (checking.value || actor.value && !advice.value ? '正在核对穿戴与选盘…' : ''))
+const guards=computed(()=>{
+  const map=saveStore.currentRawSave ? protectedDiscs(saveStore.currentRawSave) : new Map<string,string>()
+  for(const id of evidence.value?.discs.keys()??[])map.set(id,'历史穿戴待核对')
+  for(const id of Object.values(s.value?.pinned??{}))map.set(id,'当前固定盘')
+  const plan=advice.value
+  for(const d of plan?.cards??[])if(!map.has(d.id))map.set(d.id,'当前选盘方案')
+  for(const d of plan?.upgrades?.target??[])if(!map.has(d.id))map.set(d.id,'强化目标')
+  for(const row of plan?.trials??[])map.set(row.disc.id,'试升候选')
+  return map
+})
+const reviews=computed(()=>reviewDiscs(inventory.value.discs,guards.value,wide.value))
+let previousSlots:DriveDiskPosition[]=[]
+function toggleReview(){
+  onlyUpgrades.value=false
+  if(!organize.value){
+    previousSlots=filters.value.positions
+    filters.value.positions=[]
+    wide.value=false
+    kind.value='trash'
+  }else filters.value.positions=previousSlots
+  organize.value=!organize.value
+}
+watch(()=>saveStore.currentRawSave,()=>{
+  undo.value=undefined
+  message.value=''
+  markError.value=''
+  if(!busy.value)wide.value=false
+})
 // 筛选和排序后的驱动盘
-const filteredAndSortedDisks = computed(() => {
+const filteredRows = computed(() => {
   if(onlyUpgrades.value&&upgrades.value.size)return [...upgrades.value.values()].map(row=>row.disc)
   let result = [...allDisks.value];
 
@@ -222,6 +277,11 @@ const filteredAndSortedDisks = computed(() => {
 
   return result;
 });
+
+const filteredAndSortedDisks=computed(()=>organize.value
+  ? filteredRows.value.filter(d=>reviews.value.get(d.id)?.kind===kind.value) : filteredRows.value)
+watch([kind,wide,filters,organize],()=>{limit.value=60},{deep:true})
+const visibleDiscs=computed(()=>organize.value?filteredAndSortedDisks.value.slice(0,limit.value):filteredAndSortedDisks.value)
 
 // 选择部位（单选模式）
 function selectPosition(position: DriveDiskPosition) {
@@ -289,14 +349,34 @@ function handleDeleted() {
   closeEditModal();
 }
 
-// 处理锁定状态更新
-async function handleUpdateLocked(diskId: string, locked: boolean) {
-  await saveStore.updateDriveDiskLocked(diskId, locked);
+function handleUpdateLocked(id:string,locked:boolean){
+  return apply([{id,mark:locked?'lock':'clear'}])
 }
-
-// 处理弃置状态更新
-async function handleUpdateTrash(diskId: string, trash: boolean) {
-  await saveStore.updateDriveDiskTrash(diskId, trash);
+function handleUpdateTrash(id:string,trash:boolean){
+  return apply([{id,mark:trash?'trash':'clear'}])
+}
+async function apply(changes:MarkChange[]){
+  if(busy.value || !changes.length)return
+  markError.value=''
+  busy.value=true
+  try{
+    if(waiting.value && changes.some(c=>c.mark==='trash'))throw Error(waiting.value)
+    const reverse=await saveStore.markDiscs(changes,new Set(guards.value.keys()))
+    undo.value=reverse
+    const verb={lock:'锁定',trash:'弃置',clear:'移除标记'}[changes[0].mark]
+    message.value='已在本地'+verb+' '+changes.length+' 张盘，游戏内未改动。'
+  }catch(e){markError.value=e instanceof Error?e.message:String(e)}
+  finally{busy.value=false}
+}
+async function revert(){
+  if(!undo.value || busy.value)return
+  busy.value=true
+  try{
+    await undo.value()
+    message.value='已撤销上次标记'
+    undo.value=undefined
+  }catch(e){markError.value=e instanceof Error?e.message:String(e)}
+  finally{busy.value=false}
 }
 
 // 生命周期
@@ -309,4 +389,9 @@ onMounted(async () => {
 </script>
 
 <style scoped>
+.warehouse-toolbar { flex-wrap:wrap }
+.review-slots { grid-template-columns:repeat(7,1fr) }
+.review-message { margin-bottom:12px; display:flex; align-items:center; flex-wrap:wrap; gap:12px; font-size:13px }
+@media(max-width:480px){ .warehouse-heading { width:100% } .review-slots button { font-size:12px } }
+
 </style>

@@ -2,6 +2,7 @@ import type { ZodDiscData, ZodWengineData, ZodCharacterData, SaveDataZod } from 
 import type { ImportResult, ImportResultCounter, ImportOptions, ParseErrorEntry } from '../model/import-result'
 import { newImportResult } from '../model/import-result'
 import { validEngineLevel } from '../model/engine-level'
+import { protectedDiscs } from './disc-marks'
 import { assessCoverage } from './scan-coverage'
 import { mergedProgress, progressFields, progressOf } from '../model/agent-progress'
 
@@ -376,6 +377,15 @@ export function mergeZodData(data: SaveDataZod, existing: SaveDataZod | undefine
     ' 张盘、'+unlinkedEngines+' 把音擎。保留原归属，暂不借用。')
   if(scanner&&result.wengines.notInImport&&input.wengines.length)
     notices.push('本次未见的 '+result.wengines.notInImport+' 条旧音擎记录仍保留。合并数量不代表实物总数。')
+  const protectedIds=protectedDiscs({characters,discs:discs.items})
+  let restored=0
+  for(const [i,d] of discs.items.entries()){
+    if(!d.trash || !protectedIds.has(d.id))continue
+    // Partial scans may share the old row. Never mutate the original on preview.
+    discs.items[i]={...d,trash:false}
+    restored++
+  }
+  if(restored)notices.push(restored+' 张盘已锁定、已固定或有穿戴记录，已取消冲突的弃置标记。')
   result.notices = [...new Set(notices)]
   const unresolved = new Map([...(old.unresolved ?? []),...(input.unresolved ?? []),...errors]
     .map(row => [JSON.stringify([row.type,row.rawData]),row]))

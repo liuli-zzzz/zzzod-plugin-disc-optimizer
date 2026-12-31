@@ -28,7 +28,6 @@ def ocr_repo_total(operation, label: str | None = None) -> int | None:
         )
         results = operation.ctx.ocr.crop_and_run_ocr(screen, title_area.rect)
         texts = list(results.keys())
-        log.info(f'{prefix}仓库页顶部 OCR: {texts}')
 
         hits: set[int] = set()
         for text in texts:

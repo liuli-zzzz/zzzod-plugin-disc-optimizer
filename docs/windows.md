@@ -6,6 +6,14 @@
 4. 选角色后查看六盘、换盘对比和强化顺序。独立版不控制游戏，不提供自动扫描。需要扫描时请使用[一条龙插件](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/releases)。
 5. 使用结束后回到命令窗口按回车停止本地服务。存档留在当前浏览器，独立版与一条龙实例的地址和存档各自独立。清理浏览数据或更换浏览器前先导出备份。
 
+## 整理驱动盘
+
+点「驱动盘 → 整理驱动盘」，选套装、号位，再复核锁定或弃置建议。默认勾选筛选范围内的所有建议，点「只选这张」可单独处理。锁定会阻止删除，弃置会排除选盘。支持撤销上次本地标记、取消标记和导出清单。所有改动只影响当前存档。
+
+要在游戏内操作，请从一条龙插件打开，按[校准和复核说明](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/blob/v0.11.1/disc_optimizer/使用说明.md#第一次用游戏内标记)执行。该功能仍在试用，建议先用一张闲盘试锁。
+
+## 启动与许可
+
 解压目录中也有同版 Python 启动脚本，可选用 Python 3.10 或更高版本运行。程序只监听本机。请勿直接打开 site/index.html。
 
-[项目主页与源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer) · [来源与许可](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/blob/v0.10.3-beta.1/disc_optimizer/NOTICE.md)
+[项目主页与源码](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer) · [来源与许可](https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/blob/v0.11.1/disc_optimizer/NOTICE.md)

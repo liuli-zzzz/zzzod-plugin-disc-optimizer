@@ -39,8 +39,11 @@ class DiscOptimizerFactory(ApplicationFactory):
         self.ctx = ctx
 
     def create_application(self, instance_idx: int, group_id: str):
-        from .scan_once import take_scan
+        from .scan_once import take_scan, MarkOptions
         options = take_scan(self.ctx, instance_idx)
+        if isinstance(options, MarkOptions):
+            from .scanner.drive_disk.mark_app import MarkApp
+            return MarkApp(self.ctx, instance_idx, options)
         if options is not None:
             from .scanner.app import InventoryScanApp
             return InventoryScanApp(self.ctx, options)

@@ -73,7 +73,7 @@
 
       <div class="modal-action">
         <button class="btn" @click="$emit('cancel')">取消</button>
-        <button class="btn btn-error" :disabled="!disk" @click="handleDelete">删除</button>
+        <button class="btn btn-error" :disabled="!disk || !!deleteReason" :title="deleteReason" @click="handleDelete">{{ deleteReason || '删除' }}</button>
         <button class="btn btn-primary" :disabled="!canSave" @click="handleSave">保存</button>
       </div>
     </div>
@@ -84,6 +84,7 @@
 </template>
 
 <script setup lang="ts">
+import { protectedDiscs } from '../../services/disc-marks'
 import { computed, ref, watch } from 'vue';
 import { useSaveStore } from '../../stores/save.store';
 import type { DriveDisk } from '../../model/drive-disk';
@@ -211,7 +212,10 @@ async function handleSave() {
   emit('saved');
 }
 
+const deleteReason = computed(()=>disk.value && saveStore.currentRawSave
+  ? protectedDiscs(saveStore.currentRawSave).get(disk.value.id) : undefined)
 async function handleDelete() {
+  if(deleteReason.value || !window.confirm('确定从本地存档删除此盘？若只想排除选盘，请使用卡片上的弃置标记。'))return
   if (!disk.value) return;
   errorMessage.value = null;
   const ok = await saveStore.deleteDriveDisk(disk.value.id);

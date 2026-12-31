@@ -27,12 +27,12 @@
 
      <dialog class="modal" :class="{ 'modal-open': showAnnouncement }">
       <div class="modal-box">
-        <h3 class="font-bold text-lg">绝区零驱动盘优化器 · 社区版</h3>
+        <h3 class="font-bold text-lg">绝区零驱动盘优化器 · 社区版 {{ releaseVersion }}</h3>
         <div class="mt-3 text-sm text-base-content/80 leading-relaxed">
           <p>3.4 正式服数据。模型仅供选盘比较，导入、计算和保存均在本机进行。清理网站数据前请导出备份。</p>
           <p class="mt-3">基于 <a class="link" target="_blank" rel="noreferrer" href="https://github.com/kawayiYokami/zzz_optimizer">kawayiYokami / zzz_optimizer</a>，遵循 AGPL-3.0。技术数据参考 Nanoka 3.4。游戏相关名称及图像归原权利人所有。</p>
           <p class="mt-3">扫描器原作 kawayiYokami，由 <a class="link" target="_blank" rel="noreferrer" href="https://github.com/idk500/zzzod-plugin-inventory-scan">idk500 拆分维护</a>，沿用 GPL-3.0。感谢绝区零一条龙提供自动化和 OCR 支持。</p>
-          <p class="mt-3"><a class="link" target="_blank" rel="noreferrer" href="https://github.com/liuli-zzzz/zzzod-plugin-disc-optimizer/tree/v0.10.3-beta.1">本版源码与署名</a> · 非官方社区工具，游戏素材归各自权利人所有。</p>
+          <p class="mt-3"><a class="link" target="_blank" rel="noreferrer" :href="projectUrl + '/tree/v' + releaseVersion">本版源码与署名</a> · 非官方社区工具，游戏素材归各自权利人所有。</p>
           <p class="mt-3" v-if="space">当前空间为{{space}}。各实例的浏览器存档互相隔离。</p>
         </div>
         <div class="modal-action">
@@ -70,6 +70,7 @@
 </template>
 
 <script setup lang="ts">
+import { version as releaseVersion, homepage as projectUrl } from '../../../disc_optimizer/plugin.json';
 import { ref, computed, onMounted, watch, defineAsyncComponent } from 'vue';
 import DriveWorkbench from './views/DriveWorkbench.vue';
 import ScanEntry from './components/business/ScanEntry.vue';

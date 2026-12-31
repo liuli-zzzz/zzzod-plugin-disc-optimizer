@@ -79,6 +79,12 @@ class DriveDiskScanApp(ZOperation):
         self._pages: DiscPages = DiscPages()
         self._grid_width: int | None = None
 
+    def _grid_click(self, point):
+        return self.ctx.controller.click(point)
+
+    def _grid_drag(self, end, start):
+        return self.ctx.controller.drag_to(end=end, start=start, timing=PAGE_DRAG_TIMING)
+
     def _disc_limit_reached(self) -> bool:
         """按已交给 OCR 的格数限量，避免等待后台识别时重复提交末页。"""
         return (
@@ -261,7 +267,7 @@ class DriveDiskScanApp(ZOperation):
                 return self.round_retry('驱动盘网格暂未就绪', wait=0.25)
             return self.round_success('网格为空')
 
-        if self.ctx.controller.click(self.grid_rows[0][0]) is False:
+        if self._grid_click(self.grid_rows[0][0]) is False:
             return self.round_retry('首格未选中', wait=0.2)
         if not sleep_interruptible(self.ctx, 0.1):
             return self.round_fail('人工结束')
@@ -292,7 +298,7 @@ class DriveDiskScanApp(ZOperation):
             self._need_select_first = False
             start_row = self.grid_rows[self.current_row_idx]
             if start_row:
-                if self.ctx.controller.click(start_row[0]) is False:
+                if self._grid_click(start_row[0]) is False:
                     self._need_select_first = True
                     return self.round_retry('翻页后首格未选中', wait=0.2)
                 if not sleep_interruptible(self.ctx, 0.15):
@@ -364,7 +370,7 @@ class DriveDiskScanApp(ZOperation):
 
             target = current_row[next_col]
             log.debug(f'[点击] 同行，点击({self.current_row_idx},{next_col})')
-            if self.ctx.controller.click(target) is False:
+            if self._grid_click(target) is False:
                 return self.round_fail('同行点击失败，终止以免重复读取')
             self.current_col_idx = next_col
             if self.cache_type == 'drive_disk' and not sleep_interruptible(self.ctx, 0.12):
@@ -407,7 +413,7 @@ class DriveDiskScanApp(ZOperation):
         if should_continue_in_page:
             target = self.grid_rows[next_row][0]
             log.debug(f'[点击] 换行，点击({next_row},0)')
-            if self.ctx.controller.click(target) is False:
+            if self._grid_click(target) is False:
                 return self.round_fail('换行点击失败，终止以免重复读取')
             self.current_row_idx = next_row
             self.current_col_idx = 0
@@ -453,9 +459,7 @@ class DriveDiskScanApp(ZOperation):
             f'[{self.op_name}] 第 {self._scroll_rounds} 次拖拽翻页(第4行->第2行): '
             f'({row4_cell.x:.0f},{row4_cell.y:.0f}) -> ({drag_end.x:.0f},{drag_end.y:.0f})'
         )
-        self.ctx.controller.drag_to(
-            end=drag_end, start=row4_cell, timing=PAGE_DRAG_TIMING
-        )
+        self._grid_drag(drag_end, row4_cell)
         self.ctx.controller.mouse_move(Point(0, 0))
         if not sleep_interruptible(self.ctx, 0.45):
             return self.round_fail('人工结束')
@@ -470,7 +474,7 @@ class DriveDiskScanApp(ZOperation):
                 log.info(f'[{self.op_name}] 拖拽后画面未移动(帧差 {diff:.2f})，已到底部，继续扫完最后一行')
                 self._at_bottom = True
                 target = self.grid_rows[3][0]
-                self.ctx.controller.click(target)
+                self._grid_click(target)
                 self.current_row_idx = 3
                 self.current_col_idx = 0
                 if not sleep_interruptible(self.ctx, 0.15):

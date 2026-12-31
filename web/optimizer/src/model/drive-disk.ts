@@ -192,7 +192,7 @@ export class DriveDisk {
   /**
    * 将 PropertyType 转换为键名
    */
-  private propertyTypeToKey(propType: PropertyType): string {
+  propertyTypeToKey(propType: PropertyType): string {
     return statKeys[propType] || '';
   }
 
@@ -669,7 +669,7 @@ export class DriveDisk {
     disk.ownerUncertain = zodData.ownerUncertain === true;
     disk.equipped_agent = disk.ownerUncertain ? null : zodData.location || null;
     disk.locked = zodData.lock ?? false;
-    disk.trash = zodData.trash ?? false;
+    disk.trash = !disk.locked && (zodData.trash ?? false);
     disk._dataLoader = dataLoader;
     disk._detailsLoaded = false;
 

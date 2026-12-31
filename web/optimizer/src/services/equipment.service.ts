@@ -90,6 +90,8 @@ class EquipmentService {
 
     // 调用 Agent 类的 equipDriveDisk 方法（自动根据驱动盘位置装备）
     if (diskId) {
+      const target = rawSave.discs?.find(d=>d.id===diskId)
+      if (!target || target.trash || target.ownerUncertain) return false
       agent.equipDriveDisk(diskId);
 
       // 更新 rawSave 中的驱动盘 location

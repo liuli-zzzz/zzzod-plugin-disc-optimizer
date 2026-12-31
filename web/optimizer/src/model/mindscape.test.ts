@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import { readMindscapes } from './mindscape'
 
 function load(path: string) {
-  return JSON.parse(readFileSync('public/game-data/' + path + '.json','utf8'))
+  return JSON.parse(readFileSync('../../disc_optimizer/site/game-data/' + path + '.json','utf8'))
 }
 
 describe('影画只读资料', () => {
